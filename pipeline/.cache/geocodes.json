@@ -238,7 +238,7 @@
   },
   "Mariatorget 10, Sankt Pauls Kyrkan, Stockholm, Sweden": {
     "value": null,
-    "fetchedAt": 1795784813875
+    "fetchedAt": 1796048734973
   },
   "Mötesplats Mariatorget, Stockholm, Sweden": {
     "value": {
@@ -444,7 +444,7 @@
   },
   "Bibliotekslabbet, Stockholm, Sweden": {
     "value": null,
-    "fetchedAt": 1795784829269
+    "fetchedAt": 1796048763755
   },
   "Hamngatan 4, Stockholm, Sweden": {
     "value": {
@@ -514,11 +514,11 @@
   },
   "Medborgareplatsen 4, Stockholm, Sweden": {
     "value": null,
-    "fetchedAt": 1795784815134
+    "fetchedAt": 1796048736370
   },
   "Sensus Studieförbund, Stockholm, Sweden": {
     "value": null,
-    "fetchedAt": 1795784816759
+    "fetchedAt": 1796048737590
   },
   "Smedsuddsvägen 23, Stockholm, Sweden": {
     "value": {
@@ -1128,7 +1128,7 @@
   },
   "Fartyget Vieille Montagne, Stockholm, Sweden": {
     "value": null,
-    "fetchedAt": 1795090080862
+    "fetchedAt": 1796048744452
   },
   "Täby, Stockholm, Sweden": {
     "value": {
@@ -1238,7 +1238,7 @@
   },
   "Tel: 08-751 09 65 - Stjärntorget 2, Stockholm, Sweden": {
     "value": null,
-    "fetchedAt": 1795784827980
+    "fetchedAt": 1796048754653
   },
   "La Botanica, Stockholm, Sweden": {
     "value": {
@@ -1612,7 +1612,7 @@
   },
   "Ankdamsgatan 46, Stockholm, Sweden": {
     "value": null,
-    "fetchedAt": 1795784830498
+    "fetchedAt": 1796048765176
   },
   "Solnahallen, Solna, Stockholm, Sweden": {
     "value": {
@@ -1781,7 +1781,7 @@
   },
   "St Eriksgatan 84, Stockholm, Sweden": {
     "value": null,
-    "fetchedAt": 1795784818515
+    "fetchedAt": 1796048738917
   },
   "Påfågeln, Stockholm, Sweden": {
     "value": {
@@ -2334,7 +2334,7 @@
   },
   "Söder Mälarstrand kajplats 15, 118 20 Stockholm, Stockholm, Sweden": {
     "value": null,
-    "fetchedAt": 1795090079275
+    "fetchedAt": 1796048743091
   },
   "Narvavägen 17, Stockholm, Sweden": {
     "value": {
@@ -2582,14 +2582,14 @@
       "latitude": 59.3182033,
       "longitude": 18.0713838
     },
-    "fetchedAt": 1793006567982
+    "fetchedAt": 1796048732313
   },
   "Roslagsgatan 62, Stockholm, Sweden": {
     "value": {
       "latitude": 59.3507377,
       "longitude": 18.0559325
     },
-    "fetchedAt": 1793006566479
+    "fetchedAt": 1796048733550
   },
   "Odengatan 80, Stockholm, Sweden": {
     "value": {
@@ -3202,7 +3202,7 @@
   },
   "Sergels torg, Galleriet Vällingby, Stockholm, Sweden": {
     "value": null,
-    "fetchedAt": 1795784802677
+    "fetchedAt": 1796048730527
   },
   "Torekällberget, Stockholm, Sweden": {
     "value": {
@@ -3334,7 +3334,7 @@
   },
   "stermalmsgatan 20, Stockholm, Sweden": {
     "value": null,
-    "fetchedAt": 1795784819778
+    "fetchedAt": 1796048740233
   },
   "Kungstensgatan 17, Stockholm, Sweden": {
     "value": {
@@ -3477,11 +3477,11 @@
   },
   "Katarina Kyrkogårds Södra Sida, Stockholm, Sweden": {
     "value": null,
-    "fetchedAt": 1795784824519
+    "fetchedAt": 1796048751952
   },
   "Benhuset, Stockholm, Sweden": {
     "value": null,
-    "fetchedAt": 1795784826114
+    "fetchedAt": 1796048753151
   },
   "Södermalm, Stockholm, Sweden": {
     "value": {
@@ -3936,7 +3936,7 @@
   },
   "Sergels torg, Extern scen, Stockholm, Sweden": {
     "value": null,
-    "fetchedAt": 1795784821589
+    "fetchedAt": 1796048741577
   },
   "slussen, Stockholm, Sweden": {
     "value": {
@@ -4036,7 +4036,7 @@
   },
   "regrundsgatan 3, Stockholm, Sweden": {
     "value": null,
-    "fetchedAt": 1795784799287
+    "fetchedAt": 1796048726584
   },
   "Öregrundsgatan 3, Stockholm, Sweden": {
     "value": {
@@ -4167,7 +4167,7 @@
   },
   "Hötorget: 1, 8, 15, 22 & 29 november, Stockholm, Sweden": {
     "value": null,
-    "fetchedAt": 1795784801040
+    "fetchedAt": 1796048728076
   },
   "Roslagsgatan 56, Stockholm, Sweden": {
     "value": {
@@ -4435,7 +4435,7 @@
   },
   "Regereringsgatan 74, Stockholm, Sweden": {
     "value": null,
-    "fetchedAt": 1795784823186
+    "fetchedAt": 1796048745823
   },
   "Nalen Restaurang, Stockholm, Sweden": {
     "value": {
