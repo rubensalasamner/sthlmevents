@@ -2402,7 +2402,7 @@
       "latitude": 59.3349658,
       "longitude": 18.0741982
     },
-    "fetchedAt": 1789729881741
+    "fetchedAt": 1796055586440
   },
   "Djurgårdsvägen 6, Stockholm, Sweden": {
     "value": {
@@ -3645,7 +3645,7 @@
   },
   "✨️ Click here to see all the markets and loppis happening this weekend in Stockholm ( 26 & 27 April) ✨️, Stockholm, Sweden": {
     "value": null,
-    "fetchedAt": 1793006529094
+    "fetchedAt": 1796055583489
   },
   "Katarinavägen 19, Stockholm, Sweden": {
     "value": {
@@ -3828,14 +3828,14 @@
       "latitude": 59.3344006,
       "longitude": 18.0679575
     },
-    "fetchedAt": 1793011063612
+    "fetchedAt": 1796055588030
   },
   "Eriksbergsgatan 10, Stockholm, Sweden": {
     "value": {
       "latitude": 59.3402363,
       "longitude": 18.0688334
     },
-    "fetchedAt": 1793011064915
+    "fetchedAt": 1796055591214
   },
   "Kammakargatan 52, Stockholm, Sweden": {
     "value": {
@@ -3849,14 +3849,14 @@
       "latitude": 59.3329719,
       "longitude": 18.0822375
     },
-    "fetchedAt": 1793011067626
+    "fetchedAt": 1796055598891
   },
   "Söder Mälarstrand 71d, Stockholm, Sweden": {
     "value": {
-      "latitude": 59.3206973,
-      "longitude": 18.0448951
+      "latitude": 59.3206088,
+      "longitude": 18.0437702
     },
-    "fetchedAt": 1793011069009
+    "fetchedAt": 1796055584882
   },
   "Sockenvägen, Stockholm, Sweden, Stockholm, Sweden": {
     "value": null,
@@ -4692,5 +4692,12 @@
       "longitude": 17.8979108
     },
     "fetchedAt": 1795955720384
+  },
+  "Kyrkvägen 26, Stockholm, Sweden": {
+    "value": {
+      "latitude": 59.4943153,
+      "longitude": 18.0574216
+    },
+    "fetchedAt": 1796055589659
   }
 }
