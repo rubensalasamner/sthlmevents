@@ -238,7 +238,7 @@
   },
   "Mariatorget 10, Sankt Pauls Kyrkan, Stockholm, Sweden": {
     "value": null,
-    "fetchedAt": 1796048734973
+    "fetchedAt": 1796359734150
   },
   "Mötesplats Mariatorget, Stockholm, Sweden": {
     "value": {
@@ -444,7 +444,7 @@
   },
   "Bibliotekslabbet, Stockholm, Sweden": {
     "value": null,
-    "fetchedAt": 1796048763755
+    "fetchedAt": 1796359743684
   },
   "Hamngatan 4, Stockholm, Sweden": {
     "value": {
@@ -1238,7 +1238,7 @@
   },
   "Tel: 08-751 09 65 - Stjärntorget 2, Stockholm, Sweden": {
     "value": null,
-    "fetchedAt": 1796048754653
+    "fetchedAt": 1796359742351
   },
   "La Botanica, Stockholm, Sweden": {
     "value": {
@@ -1612,7 +1612,7 @@
   },
   "Ankdamsgatan 46, Stockholm, Sweden": {
     "value": null,
-    "fetchedAt": 1796048765176
+    "fetchedAt": 1796359745096
   },
   "Solnahallen, Solna, Stockholm, Sweden": {
     "value": {
@@ -1781,7 +1781,7 @@
   },
   "St Eriksgatan 84, Stockholm, Sweden": {
     "value": null,
-    "fetchedAt": 1796048738917
+    "fetchedAt": 1796359732607
   },
   "Påfågeln, Stockholm, Sweden": {
     "value": {
@@ -3202,7 +3202,7 @@
   },
   "Sergels torg, Galleriet Vällingby, Stockholm, Sweden": {
     "value": null,
-    "fetchedAt": 1796048730527
+    "fetchedAt": 1796359724233
   },
   "Torekällberget, Stockholm, Sweden": {
     "value": {
@@ -3334,7 +3334,7 @@
   },
   "stermalmsgatan 20, Stockholm, Sweden": {
     "value": null,
-    "fetchedAt": 1796048740233
+    "fetchedAt": 1796359735585
   },
   "Kungstensgatan 17, Stockholm, Sweden": {
     "value": {
@@ -3477,11 +3477,11 @@
   },
   "Katarina Kyrkogårds Södra Sida, Stockholm, Sweden": {
     "value": null,
-    "fetchedAt": 1796048751952
+    "fetchedAt": 1796359739748
   },
   "Benhuset, Stockholm, Sweden": {
     "value": null,
-    "fetchedAt": 1796048753151
+    "fetchedAt": 1796359740972
   },
   "Södermalm, Stockholm, Sweden": {
     "value": {
@@ -3645,7 +3645,7 @@
   },
   "✨️ Click here to see all the markets and loppis happening this weekend in Stockholm ( 26 & 27 April) ✨️, Stockholm, Sweden": {
     "value": null,
-    "fetchedAt": 1796055583489
+    "fetchedAt": 1796359719839
   },
   "Katarinavägen 19, Stockholm, Sweden": {
     "value": {
@@ -3936,7 +3936,7 @@
   },
   "Sergels torg, Extern scen, Stockholm, Sweden": {
     "value": null,
-    "fetchedAt": 1796048741577
+    "fetchedAt": 1796359737040
   },
   "slussen, Stockholm, Sweden": {
     "value": {
@@ -4036,7 +4036,7 @@
   },
   "regrundsgatan 3, Stockholm, Sweden": {
     "value": null,
-    "fetchedAt": 1796048726584
+    "fetchedAt": 1796359721270
   },
   "Öregrundsgatan 3, Stockholm, Sweden": {
     "value": {
@@ -4167,7 +4167,7 @@
   },
   "Hötorget: 1, 8, 15, 22 & 29 november, Stockholm, Sweden": {
     "value": null,
-    "fetchedAt": 1796048728076
+    "fetchedAt": 1796359722788
   },
   "Roslagsgatan 56, Stockholm, Sweden": {
     "value": {
@@ -4435,7 +4435,7 @@
   },
   "Regereringsgatan 74, Stockholm, Sweden": {
     "value": null,
-    "fetchedAt": 1796048745823
+    "fetchedAt": 1796359738495
   },
   "Nalen Restaurang, Stockholm, Sweden": {
     "value": {
@@ -4740,5 +4740,31 @@
   "Meddelas senare, Stockholm, Sweden": {
     "value": null,
     "fetchedAt": 1796267269958
+  },
+  "Regeringsgatan 10, Stockholm, Sweden": {
+    "value": {
+      "latitude": 59.3402181,
+      "longitude": 18.065846
+    },
+    "fetchedAt": 1796359725520
+  },
+  "Vegatatan 17, Stockholm, Sweden": {
+    "value": null,
+    "fetchedAt": 1796359726945
+  },
+  "PygmÃ©teatern, Stockholm, Sweden": {
+    "value": null,
+    "fetchedAt": 1796359728160
+  },
+  "Stortorget 20, 111 29 Stockholm, Sweden, Stockholm, Sweden": {
+    "value": null,
+    "fetchedAt": 1796359729596
+  },
+  "Kaffekoppen, Stockholm, Sweden": {
+    "value": {
+      "latitude": 59.3333714,
+      "longitude": 17.9240684
+    },
+    "fetchedAt": 1796359731025
   }
 }
