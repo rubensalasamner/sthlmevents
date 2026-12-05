@@ -270,7 +270,7 @@
   },
   "Mårtendalsgatan 2-8, Stockholm, Sweden": {
     "value": null,
-    "fetchedAt": 1796162280963
+    "fetchedAt": 1796474212999
   },
   "Fryshuset, Klubben, Stockholm, Sweden": {
     "value": null,
@@ -348,7 +348,7 @@
   },
   "Husby, Husby Galleri, Stockholm, Sweden": {
     "value": null,
-    "fetchedAt": 1796162274570
+    "fetchedAt": 1796474208809
   },
   "Husby, Stockholm, Sweden": {
     "value": {
@@ -1128,7 +1128,7 @@
   },
   "Fartyget Vieille Montagne, Stockholm, Sweden": {
     "value": null,
-    "fetchedAt": 1796048744452
+    "fetchedAt": 1796474205958
   },
   "Täby, Stockholm, Sweden": {
     "value": {
@@ -1142,7 +1142,7 @@
       "latitude": 59.3425028,
       "longitude": 17.9291627
     },
-    "fetchedAt": 1793878197816
+    "fetchedAt": 1796474207270
   },
   "Fredsgatan 2, Stockholm, Sweden": {
     "value": {
@@ -2334,7 +2334,7 @@
   },
   "Söder Mälarstrand kajplats 15, 118 20 Stockholm, Stockholm, Sweden": {
     "value": null,
-    "fetchedAt": 1796048743091
+    "fetchedAt": 1796474204692
   },
   "Narvavägen 17, Stockholm, Sweden": {
     "value": {
@@ -2377,7 +2377,7 @@
   },
   "Mårtendalsgatan 2, Stockholm, Sweden": {
     "value": null,
-    "fetchedAt": 1796162279617
+    "fetchedAt": 1796474211478
   },
   "Körbärsvägen 9, Stockholm, Sweden": {
     "value": null,
@@ -4092,14 +4092,14 @@
       "latitude": 59.3462246,
       "longitude": 18.0673383
     },
-    "fetchedAt": 1793878194859
+    "fetchedAt": 1796474202285
   },
   "Dag Hammarskjölds väg 14, Stockholm, Sweden": {
     "value": {
       "latitude": 59.33266,
       "longitude": 18.1023985
     },
-    "fetchedAt": 1793878196261
+    "fetchedAt": 1796474203452
   },
   "Zinkens Väg 20, Stockholm, Sweden": {
     "value": {
@@ -4185,7 +4185,7 @@
   },
   "rsta Torg 5, Stockholm, Sweden": {
     "value": null,
-    "fetchedAt": 1796162283767
+    "fetchedAt": 1796474214605
   },
   "Årsta Torg 5, Stockholm, Sweden": {
     "value": {
@@ -4460,15 +4460,15 @@
   },
   "Knutssongatan 2, Stockholm, Sweden": {
     "value": null,
-    "fetchedAt": 1796162285132
+    "fetchedAt": 1796474215853
   },
   "Torkel Knutssongatan 2, Stockholm, Sweden": {
     "value": null,
-    "fetchedAt": 1796162286329
+    "fetchedAt": 1796474217037
   },
   "Münchenbryggeriet Mässhallen, Stockholm, Sweden": {
     "value": null,
-    "fetchedAt": 1796162287725
+    "fetchedAt": 1796474218239
   },
   "Kungsgatan 24, Stockholm, Sweden": {
     "value": {
@@ -4669,7 +4669,7 @@
   },
   "A house Ark, Stockholm, Sweden": {
     "value": null,
-    "fetchedAt": 1796162289197
+    "fetchedAt": 1796474219765
   },
   "Lilla Essingen, Kungsholmen, Stockholm, Sweden, Stockholm, Sweden": {
     "value": null,
@@ -4716,7 +4716,7 @@
   },
   "Norrtullsgan 37, Stockholm, Sweden": {
     "value": null,
-    "fetchedAt": 1796162277051
+    "fetchedAt": 1796474210338
   },
   "Norrmalmskyrkan, Stockholm, Sweden": {
     "value": {
@@ -4727,15 +4727,15 @@
   },
   "Fryshuset Klubben, Stockholm, Sweden": {
     "value": null,
-    "fetchedAt": 1796162290595
+    "fetchedAt": 1796474221333
   },
   "Drottning Kristinas väg 51 eller Malvinas väg 9, Stockholm, Sweden": {
     "value": null,
-    "fetchedAt": 1796162292048
+    "fetchedAt": 1796474222666
   },
   "Kungliga Tekniska Högskolan Reaktorhallen, Stockholm, Sweden": {
     "value": null,
-    "fetchedAt": 1796162293247
+    "fetchedAt": 1796474223852
   },
   "Meddelas senare, Stockholm, Sweden": {
     "value": null,
