@@ -238,7 +238,7 @@
   },
   "Mariatorget 10, Sankt Pauls Kyrkan, Stockholm, Sweden": {
     "value": null,
-    "fetchedAt": 1796359734150
+    "fetchedAt": 1796652769647
   },
   "Mötesplats Mariatorget, Stockholm, Sweden": {
     "value": {
@@ -444,7 +444,7 @@
   },
   "Bibliotekslabbet, Stockholm, Sweden": {
     "value": null,
-    "fetchedAt": 1796359743684
+    "fetchedAt": 1796652786713
   },
   "Hamngatan 4, Stockholm, Sweden": {
     "value": {
@@ -1238,7 +1238,7 @@
   },
   "Tel: 08-751 09 65 - Stjärntorget 2, Stockholm, Sweden": {
     "value": null,
-    "fetchedAt": 1796359742351
+    "fetchedAt": 1796652782568
   },
   "La Botanica, Stockholm, Sweden": {
     "value": {
@@ -1612,7 +1612,7 @@
   },
   "Ankdamsgatan 46, Stockholm, Sweden": {
     "value": null,
-    "fetchedAt": 1796359745096
+    "fetchedAt": 1796652788038
   },
   "Solnahallen, Solna, Stockholm, Sweden": {
     "value": {
@@ -3074,7 +3074,7 @@
   },
   "stgötagatan 12, Stockholm, Sweden": {
     "value": null,
-    "fetchedAt": 1795529774074
+    "fetchedAt": 1796652771111
   },
   "Östgötagatan 12, 116 25 Stockholm, Sweden, Stockholm, Sweden": {
     "value": null,
@@ -3202,7 +3202,7 @@
   },
   "Sergels torg, Galleriet Vällingby, Stockholm, Sweden": {
     "value": null,
-    "fetchedAt": 1796359724233
+    "fetchedAt": 1796652784078
   },
   "Torekällberget, Stockholm, Sweden": {
     "value": {
@@ -3334,7 +3334,7 @@
   },
   "stermalmsgatan 20, Stockholm, Sweden": {
     "value": null,
-    "fetchedAt": 1796359735585
+    "fetchedAt": 1796652781248
   },
   "Kungstensgatan 17, Stockholm, Sweden": {
     "value": {
@@ -3477,11 +3477,11 @@
   },
   "Katarina Kyrkogårds Södra Sida, Stockholm, Sweden": {
     "value": null,
-    "fetchedAt": 1796359739748
+    "fetchedAt": 1796652778428
   },
   "Benhuset, Stockholm, Sweden": {
     "value": null,
-    "fetchedAt": 1796359740972
+    "fetchedAt": 1796652779837
   },
   "Södermalm, Stockholm, Sweden": {
     "value": {
@@ -3645,7 +3645,7 @@
   },
   "✨️ Click here to see all the markets and loppis happening this weekend in Stockholm ( 26 & 27 April) ✨️, Stockholm, Sweden": {
     "value": null,
-    "fetchedAt": 1796359719839
+    "fetchedAt": 1796652765171
   },
   "Katarinavägen 19, Stockholm, Sweden": {
     "value": {
@@ -4036,7 +4036,7 @@
   },
   "regrundsgatan 3, Stockholm, Sweden": {
     "value": null,
-    "fetchedAt": 1796359721270
+    "fetchedAt": 1796652766594
   },
   "Öregrundsgatan 3, Stockholm, Sweden": {
     "value": {
@@ -4134,14 +4134,14 @@
       "latitude": 59.316393,
       "longitude": 18.0755267
     },
-    "fetchedAt": 1794048112591
+    "fetchedAt": 1796652772666
   },
   "Holländargatan 14, Stockholm, Sweden": {
     "value": {
-      "latitude": 59.3377235,
-      "longitude": 18.0594749
+      "latitude": 59.3394835,
+      "longitude": 18.0576144
     },
-    "fetchedAt": 1794048114206
+    "fetchedAt": 1796652785308
   },
   "Stora Nygatan 28, Stockholm, Sweden": {
     "value": {
@@ -4167,7 +4167,7 @@
   },
   "Hötorget: 1, 8, 15, 22 & 29 november, Stockholm, Sweden": {
     "value": null,
-    "fetchedAt": 1796359722788
+    "fetchedAt": 1796652768203
   },
   "Roslagsgatan 56, Stockholm, Sweden": {
     "value": {
@@ -4435,7 +4435,7 @@
   },
   "Regereringsgatan 74, Stockholm, Sweden": {
     "value": null,
-    "fetchedAt": 1796359738495
+    "fetchedAt": 1796652774132
   },
   "Nalen Restaurang, Stockholm, Sweden": {
     "value": {
@@ -4604,11 +4604,11 @@
   },
   "Tyska brinken 34, 111 27 Stockholm, Sweden, Stockholm, Sweden": {
     "value": null,
-    "fetchedAt": 1795613431877
+    "fetchedAt": 1796652775553
   },
   "Movitz Pub & Restaurang, Stockholm, Sweden": {
     "value": null,
-    "fetchedAt": 1795613433149
+    "fetchedAt": 1796652776956
   },
   "Strandvägen 6, Stockholm, Sweden": {
     "value": {
