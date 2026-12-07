@@ -2889,7 +2889,7 @@
       "latitude": 59.3460384,
       "longitude": 18.0382
     },
-    "fetchedAt": 1793624175513
+    "fetchedAt": 1796660969160
   },
   "Kvarngatan 8b, Stockholm, Sweden": {
     "value": {
@@ -3993,14 +3993,14 @@
       "latitude": 59.3398045,
       "longitude": 18.0378893
     },
-    "fetchedAt": 1793624177046
+    "fetchedAt": 1796660977910
   },
   "Skeppargatan 22, Stockholm, Sweden": {
     "value": {
       "latitude": 59.334001,
       "longitude": 18.0830512
     },
-    "fetchedAt": 1793624178655
+    "fetchedAt": 1796660979120
   },
   "Bakluckeloppisen Liljeholmstorget, Stockholm, Sweden": {
     "value": null,
@@ -4018,7 +4018,7 @@
       "latitude": 59.3439977,
       "longitude": 18.0586538
     },
-    "fetchedAt": 1793624182963
+    "fetchedAt": 1796660973726
   },
   "Dialoggatan 2, Stockholm, Sweden": {
     "value": {
@@ -4032,7 +4032,7 @@
       "latitude": 59.3318165,
       "longitude": 18.0841744
     },
-    "fetchedAt": 1793624185633
+    "fetchedAt": 1796660975377
   },
   "regrundsgatan 3, Stockholm, Sweden": {
     "value": null,
@@ -4791,5 +4791,26 @@
       "longitude": 18.0386561
     },
     "fetchedAt": 1796560654587
+  },
+  "Polhemsgatan 20a, Stockholm, Sweden": {
+    "value": {
+      "latitude": 59.3294333,
+      "longitude": 18.036216
+    },
+    "fetchedAt": 1796660970769
+  },
+  "Järnvägsgatan 30, Stockholm, Sweden": {
+    "value": {
+      "latitude": 59.3059557,
+      "longitude": 18.1206029
+    },
+    "fetchedAt": 1796660972412
+  },
+  "Nackagatan 6, Stockholm, Sweden": {
+    "value": {
+      "latitude": 59.3107701,
+      "longitude": 18.0974712
+    },
+    "fetchedAt": 1796660976696
   }
 }
