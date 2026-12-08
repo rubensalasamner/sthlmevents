@@ -509,3 +509,83 @@ export function buildBubblePngDataUri(
 ): string {
   return buildBubblePng(label, backgroundColor, uiScale).uri;
 }
+
+const DOT_RING = '#F2F5F9';
+
+/**
+ * Quiet event mark: filled category/fav/selected disc with a frost ring.
+ * Center-anchored — no tip, no text (titles live in the sheet).
+ */
+export function buildEventDotPng(
+  fillHex: string,
+  options: { selected?: boolean; uiScale?: number } = {},
+): BubblePng {
+  const uiScale = options.uiScale ?? 1;
+  const selected = options.selected ?? false;
+  const radius = Math.round((selected ? 9 : 7) * uiScale);
+  const ring = selected
+    ? Math.max(2, Math.round(2.5 * uiScale))
+    : Math.max(1, Math.round(1.5 * uiScale));
+  const pad = Math.max(2, Math.round(2 * uiScale));
+  const size = (radius + ring + pad) * 2;
+  const cx = Math.floor(size / 2);
+  const cy = cx;
+  const rgba = new Uint8Array(size * size * 4);
+  const [fr, fg, fb] = parseHexColor(fillHex);
+  const [rr, rg, rb] = parseHexColor(DOT_RING);
+  const [sr, sg, sb] = parseHexColor(SHADOW);
+
+  fillCircle(rgba, size, size, cx + 1, cy + 1, radius + ring, sr, sg, sb, 45);
+  fillCircle(rgba, size, size, cx, cy, radius + ring, rr, rg, rb);
+  fillCircle(rgba, size, size, cx, cy, radius, fr, fg, fb);
+
+  return { uri: encodePng(rgba, size, size), width: size, height: size };
+}
+
+/**
+ * Zoomed-out cluster: amber count disc. Same center anchor as event dots.
+ */
+export function buildClusterDotPng(
+  count: number,
+  fillHex: string,
+  uiScale = 1,
+): BubblePng {
+  const label = count > 99 ? '99+' : String(Math.max(0, Math.floor(count)));
+  const fontScale = Math.max(2, Math.round(2.2 * uiScale));
+  const metrics = lineMetrics(label, fontScale);
+  const contentPad = Math.round(8 * uiScale);
+  const radius = Math.max(
+    Math.round(14 * uiScale),
+    Math.ceil(Math.max(metrics.textWidth, metrics.lineHeight) / 2) + contentPad,
+  );
+  const ring = Math.max(1, Math.round(1.5 * uiScale));
+  const pad = Math.max(2, Math.round(2 * uiScale));
+  const size = (radius + ring + pad) * 2;
+  const cx = Math.floor(size / 2);
+  const cy = cx;
+  const rgba = new Uint8Array(size * size * 4);
+  const fill = parseHexColor(fillHex);
+  const ink = contrastInk(fillHex);
+  const [rr, rg, rb] = parseHexColor(DOT_RING);
+  const [sr, sg, sb] = parseHexColor(SHADOW);
+
+  fillCircle(rgba, size, size, cx + 1, cy + 1, radius + ring, sr, sg, sb, 45);
+  fillCircle(rgba, size, size, cx, cy, radius + ring, rr, rg, rb);
+  fillCircle(rgba, size, size, cx, cy, radius, fill[0], fill[1], fill[2]);
+
+  const xStart = cx - Math.floor(metrics.textWidth / 2);
+  const yStart = cy - Math.floor(metrics.lineHeight / 2);
+  drawLabelAt(
+    rgba,
+    size,
+    size,
+    metrics.chars,
+    fontScale,
+    metrics.textWidth,
+    xStart,
+    yStart,
+    ink,
+  );
+
+  return { uri: encodePng(rgba, size, size), width: size, height: size };
+}

@@ -1,12 +1,34 @@
 import assert from 'node:assert/strict';
 import { describe, test } from 'node:test';
 
-import { activeFilterFacets, filterSummaryLabel } from './filter-label.js';
+import {
+  activeFilterFacets,
+  categoryFilterLabel,
+  filterSummaryLabel,
+} from './filter-label.js';
+
+describe('categoryFilterLabel', () => {
+  test('empty set is blank (All)', () => {
+    assert.equal(categoryFilterLabel(new Set()), '');
+  });
+
+  test('joins multiple types in stable order', () => {
+    assert.equal(
+      categoryFilterLabel(new Set(['nightlife', 'music'])),
+      'Music · Nightlife',
+    );
+  });
+});
 
 describe('activeFilterFacets', () => {
   test('omits date and skips defaults', () => {
     assert.deepEqual(
-      activeFilterFacets({ category: 'all', nearMe: false, nearRadiusKm: null, query: '' }),
+      activeFilterFacets({
+        categories: new Set(),
+        nearMe: false,
+        nearRadiusKm: null,
+        query: '',
+      }),
       [],
     );
   });
@@ -14,7 +36,7 @@ describe('activeFilterFacets', () => {
   test('lists category, near, and query', () => {
     assert.deepEqual(
       activeFilterFacets({
-        category: 'music',
+        categories: new Set(['music']),
         nearMe: true,
         nearRadiusKm: 2,
         query: 'jazz',
@@ -33,7 +55,7 @@ describe('filterSummaryLabel', () => {
     assert.match(
       filterSummaryLabel({
         dateRange: 'weekend',
-        category: 'all',
+        categories: new Set(),
         nearMe: false,
         nearRadiusKm: null,
         query: '',

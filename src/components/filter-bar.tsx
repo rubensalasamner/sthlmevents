@@ -26,23 +26,23 @@ export function FilterBar({ onPress, hideDate = false }: FilterBarProps) {
   const theme = useTheme();
   const {
     dateRange,
-    category,
+    categories,
     nearMe,
     nearRadiusKm,
     query,
     isActive,
-    setCategory,
+    clearCategories,
     setNearMe,
     setNearRadiusKm,
     setQuery,
   } = useFilters();
 
-  const facets = activeFilterFacets({ category, nearMe, nearRadiusKm, query });
+  const facets = activeFilterFacets({ categories, nearMe, nearRadiusKm, query });
   const leading = hideDate ? 'Filters' : dateRangeHeading(dateRange);
-  const a11y = filterSummaryLabel({ dateRange, category, nearMe, nearRadiusKm, query });
+  const a11y = filterSummaryLabel({ dateRange, categories, nearMe, nearRadiusKm, query });
 
   const clearFacet = (id: (typeof facets)[number]['id']) => {
-    if (id === 'category') setCategory('all');
+    if (id === 'category') clearCategories();
     else if (id === 'near') {
       setNearMe(false);
       setNearRadiusKm(null);

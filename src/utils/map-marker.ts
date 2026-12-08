@@ -21,11 +21,21 @@ export const MAP_TITLE_MAX_CHARS = 18;
 /** Discrete size steps so zoom doesn't rebuild icons every frame. */
 export type MapBubbleSizeTier = 'sm' | 'md' | 'lg';
 
-/** Pixel scale for PNG bubbles — bumped for readability on dark basemap. */
+/** Pixel scale for legacy frost-pill bubbles (kept for tests / fallback). */
 export const MAP_BUBBLE_SCALE: Record<MapBubbleSizeTier, number> = {
   sm: 1.55,
   md: 1.9,
   lg: 2.25,
+};
+
+/**
+ * Quiet-dot marker language (city = clusters, neighbourhood+ = category dots).
+ * Smaller than pill scales — dots should not cover the basemap.
+ */
+export const MAP_DOT_SCALE: Record<MapBubbleSizeTier, number> = {
+  sm: 1,
+  md: 1.15,
+  lg: 1.3,
 };
 
 export type MapBubbleContent = {
@@ -50,6 +60,11 @@ export function mapBubbleSizeTier(zoom: number): MapBubbleSizeTier {
   if (zoom >= 15.5) return 'lg';
   if (zoom >= MAP_TITLE_ZOOM) return 'md';
   return 'sm';
+}
+
+/** Same zoom tiers as pills — shared so density + icon scale stay aligned. */
+export function mapDotSizeTier(zoom: number): MapBubbleSizeTier {
+  return mapBubbleSizeTier(zoom);
 }
 
 export function truncateMapTitle(title: string, maxChars = MAP_TITLE_MAX_CHARS): string {

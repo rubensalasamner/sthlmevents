@@ -179,8 +179,8 @@ function NativeEventMap({
   useEffect(() => {
     pinsRef.current = pins;
   }, [pins]);
-  const { showTitles, uiScale } = useBubbleMode(camera.zoom, events.length);
-  const bubbleIcons = usePinIcons(pins, showTitles, uiScale, favoriteIds, selectedId);
+  const { uiScale } = useBubbleMode(camera.zoom, events.length);
+  const bubbleIcons = usePinIcons(pins, uiScale, favoriteIds, selectedId);
 
   // Camera placement is owned entirely by the `cameraPosition` prop (derived from
   // origin). Imperative `setCameraPosition` is reserved for cluster-tap zoom, where
@@ -231,7 +231,8 @@ function NativeEventMap({
             coordinates: pin.point,
             icon,
             showCallout: false as const,
-            anchor: { x: 0.5, y: 1 },
+            // Dots/clusters are center-anchored (pills used bottom tip = y:1).
+            anchor: { x: 0.5, y: 0.5 },
             zIndex: selected ? 10 : 0,
           },
         ];

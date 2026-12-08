@@ -50,12 +50,13 @@ export function FilterSheet({
   resultCount,
 }: FilterSheetProps) {
   const {
-    category,
+    categories,
     dateRange,
     source,
     nearMe,
     nearRadiusKm,
-    setCategory,
+    toggleCategory,
+    clearCategories,
     setDateRange,
     setSource,
     setNearMe,
@@ -137,18 +138,21 @@ export function FilterSheet({
         </Section>
 
         <Section title="What">
+          <ThemedText type="meta" themeColor="textSecondary" style={styles.whatHint}>
+            Pick one or more · match any
+          </ThemedText>
           <View style={styles.wrapChips}>
             <CategoryPill
               label="All"
-              selected={category === 'all'}
-              onPress={() => setCategory('all')}
+              selected={categories.size === 0}
+              onPress={clearCategories}
             />
             {EVENT_CATEGORIES.filter((c) => c !== 'other').map((value) => (
               <CategoryPill
                 key={value}
                 label={formatCategory(value)}
-                selected={category === value}
-                onPress={() => setCategory(value)}
+                selected={categories.has(value)}
+                onPress={() => toggleCategory(value)}
               />
             ))}
           </View>
@@ -222,6 +226,9 @@ const styles = StyleSheet.create({
   sectionLabel: {
     letterSpacing: 0.08,
     textTransform: 'uppercase',
+  },
+  whatHint: {
+    marginTop: -Spacing.one,
   },
   dateGrid: {
     flexDirection: 'row',

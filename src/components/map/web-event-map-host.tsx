@@ -19,7 +19,7 @@ const STOCKHOLM = { latitude: 59.3293, longitude: 18.0686 };
 
 /**
  * Web selection + pin pipeline, mirroring the native EventMap: same pin
- * clustering, same bubble icons (as data-URIs), same camera model. Camera
+ * clustering, quiet-dot icons (as data-URIs), same camera model. Camera
  * placement follows the origin prop; cluster taps push a one-shot camera focus.
  */
 export function WebEventMapHost({
@@ -60,8 +60,8 @@ export function WebEventMapHost({
   useEffect(() => {
     pinsRef.current = pins;
   }, [pins]);
-  const { showTitles, uiScale } = useBubbleMode(camera.zoom, events.length);
-  const iconUrls = usePinIconUrls(pins, showTitles, uiScale, favoriteIds, selectedId);
+  const { uiScale } = useBubbleMode(camera.zoom, events.length);
+  const iconUrls = usePinIconUrls(pins, uiScale, favoriteIds, selectedId);
 
   const cameraPosition = useMemo(
     () => ({

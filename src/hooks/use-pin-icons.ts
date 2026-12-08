@@ -1,38 +1,21 @@
 import type { ImageRef } from 'expo-image';
 import { useEffect, useState } from 'react';
 
-import { Colors } from '@/constants/theme';
-import { CATEGORY_BADGE_COLORS } from '@/utils/category-colors';
-import { loadBubbleIcon } from '@/utils/map-bubble-icon';
 import type { MapPin } from '@/utils/map-density';
-import { mapBubbleContent } from '@/utils/map-marker';
+import { loadPinIcon, pinIconSignature } from '@/utils/map-pin-icon';
 
-function pinSignature(
-  pin: MapPin,
-  showTitle: boolean,
-  uiScale: number,
-  favoriteIds: ReadonlySet<string>,
-  selectedId: string | null,
-): string {
-  if (pin.kind === 'cluster') {
-    return `${pin.id}:${pin.count}:${uiScale}`;
-  }
-  const content = mapBubbleContent(pin.event, { showTitle });
-  const favorite = favoriteIds.has(pin.event.id) ? '1' : '0';
-  const selected = pin.event.id === selectedId ? '1' : '0';
-  return `${pin.id}:${content.primary}|${content.secondary ?? ''}:${pin.event.category}:${favorite}:${selected}:${uiScale}`;
-}
-
+/**
+ * Native pin icons — quiet dots / count clusters (no title text on the map).
+ */
 export function usePinIcons(
   pins: readonly MapPin[],
-  showTitle: boolean,
   uiScale: number,
   favoriteIds: ReadonlySet<string>,
   selectedId: string | null,
 ) {
   const [icons, setIcons] = useState<ReadonlyMap<string, ImageRef>>(new Map());
   const signature = pins
-    .map((pin) => pinSignature(pin, showTitle, uiScale, favoriteIds, selectedId))
+    .map((pin) => pinIconSignature(pin, uiScale, favoriteIds, selectedId))
     .join('||');
 
   useEffect(() => {
@@ -43,22 +26,7 @@ export function usePinIcons(
       await Promise.all(
         pins.map(async (pin) => {
           try {
-            if (pin.kind === 'cluster') {
-              next.set(
-                pin.id,
-                await loadBubbleIcon({ primary: String(pin.count) }, Colors.dark.accent, uiScale),
-              );
-              return;
-            }
-            const selected = pin.event.id === selectedId;
-            const scale = selected ? uiScale * 1.35 : uiScale;
-            const color = selected
-              ? Colors.dark.accent
-              : favoriteIds.has(pin.event.id)
-                ? Colors.dark.favorite
-                : CATEGORY_BADGE_COLORS[pin.event.category];
-            const content = mapBubbleContent(pin.event, { showTitle });
-            next.set(pin.id, await loadBubbleIcon(content, color, scale));
+            next.set(pin.id, await loadPinIcon(pin, uiScale, favoriteIds, selectedId));
           } catch {
             // Leave marker without a custom icon if the PNG fails to decode.
           }

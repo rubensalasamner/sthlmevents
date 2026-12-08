@@ -1,14 +1,18 @@
 import { useMemo } from 'react';
 
-import { MAP_BUBBLE_SCALE, mapBubbleSizeTier, MAP_TITLE_MAX_EVENTS, MAP_TITLE_ZOOM } from '@/utils/map-marker';
+import { MAP_DOT_SCALE, mapDotSizeTier } from '@/utils/map-marker';
 
-/** Shared native/web: when titles unlock and which bubble scale applies. */
-export function useBubbleMode(zoom: number, totalEvents: number) {
+/**
+ * Shared native/web marker mode. Titles stay in the sheet — map marks are
+ * quiet dots / count clusters sized by zoom tier.
+ */
+export function useBubbleMode(zoom: number, _totalEvents = 0) {
   return useMemo(
     () => ({
-      showTitles: totalEvents <= MAP_TITLE_MAX_EVENTS || zoom >= MAP_TITLE_ZOOM,
-      uiScale: MAP_BUBBLE_SCALE[mapBubbleSizeTier(zoom)],
+      /** Always false for the quiet-dot language; kept for call-site stability. */
+      showTitles: false as const,
+      uiScale: MAP_DOT_SCALE[mapDotSizeTier(zoom)],
     }),
-    [zoom, totalEvents],
+    [zoom],
   );
 }

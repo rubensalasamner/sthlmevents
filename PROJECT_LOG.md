@@ -359,11 +359,13 @@ konton först efter caption-probe (ingen OCR som default).
   quality → id. Band: programme → outOfTown → longRunning (>30 dagar).
   Tier inom band: upcoming (startsAt) → ongoing (endsAt snarast) → past.
   Syfte: "händer nu" överst, månads-långa events längst ner.
-- **Kartmarkörer v2 (2026-10-26)**: quiet dots — city zoom = amber count-
-  clusters; neighbourhood+ = kategori-/fav-/selected-dots utan text. Titlar
-  bor i sheet/peek. Center-anchor. Kod: `map-pin-icon` + `buildEventDotPng` /
-  `buildClusterDotPng`. Frost-pills (`buildBubblePng`) kvar som legacy/test.
-  Lab: `docs/design/map-marker-lab.canvas.tsx` (hybrid A).
+- **Kartmarkörer v2 (2026-10-26, ship 2026-12-08)**: quiet dots — city zoom =
+  amber count-clusters; neighbourhood+ = kategori-/fav-/selected-dots utan
+  text. Titlar bor i sheet/peek. Center-anchor. Kod: `map-pin-icon` +
+  `buildEventDotPng` / `buildClusterDotPng`. Frost-pills kvar som legacy/test.
+- **What-filter multi OR (2026-12-08)**: filter sheet What = toggle-set
+  (tom = All), max 3 typer, OR-match. Vibes oförändrad (soft). Lab:
+  `docs/design/what-filter-multi.canvas.tsx`.
 - **Dedup**: normaliserad titel + Stockholm-lokal dag; rikaste data vinner.
   Facebook-vs-loppiskartan: noll kollisioner hittills (olika eventtyper).
 - **Snapshot**: minifierad JSON, appen läser via `StaticEventSource` vid

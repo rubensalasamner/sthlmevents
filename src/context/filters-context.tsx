@@ -8,11 +8,19 @@ import {
 } from 'react';
 
 import type { SourceFilterValue } from '@/components/source-filter';
-import type { CategoryFilterValue, NearRadiusKm } from '@/types/filters';
+import type { EventCategory } from '@/types/event';
+import {
+  emptyCategoryFilter,
+  isCategoryFilterActive,
+  setSingleCategoryFilter,
+  toggleCategoryFilter,
+  type CategoryFilterSet,
+  type NearRadiusKm,
+} from '@/types/filters';
 import { defaultDateRange, type DateRangeValue } from '@/utils/date-range';
 
 export type FiltersState = {
-  category: CategoryFilterValue;
+  categories: CategoryFilterSet;
   query: string;
   dateRange: DateRangeValue;
   source: SourceFilterValue;
@@ -21,9 +29,16 @@ export type FiltersState = {
 };
 
 type FiltersContextValue = FiltersState & {
-  /** Contextual date default at session start (weekend Thu–Sun, else today). */
+  /** Contextual date default at session start (weekend Fri–Sun, else week). */
   contextualDateDefault: DateRangeValue;
-  setCategory: (value: CategoryFilterValue) => void;
+  /** Replace the whole What set (agenda drill-down / restore). */
+  setCategories: (value: CategoryFilterSet) => void;
+  /** Toggle one type (OR). No-op when already at cap and adding. */
+  toggleCategory: (value: EventCategory) => void;
+  /** Clear What → All types. */
+  clearCategories: () => void;
+  /** Convenience: hard-filter to exactly one type (rail See all). */
+  setCategory: (value: EventCategory | 'all') => void;
   setQuery: (value: string) => void;
   setDateRange: (value: DateRangeValue) => void;
   setSource: (value: SourceFilterValue) => void;
@@ -31,7 +46,7 @@ type FiltersContextValue = FiltersState & {
   setNearRadiusKm: (value: NearRadiusKm) => void;
   /** True when any filter deviates from its contextual default. */
   isActive: boolean;
-  /** DEV source chips — unlocked by 5 taps on the Home heading. */
+  /** DEV source chips — unlocked by long-press on the Filters title. */
   devSourcesUnlocked: boolean;
   toggleDevSources: () => void;
   reset: () => void;
@@ -40,15 +55,15 @@ type FiltersContextValue = FiltersState & {
 const FiltersContext = createContext<FiltersContextValue | null>(null);
 
 /**
- * Shared filter state for the Discover list and the Map screen so both
- * present the same selection (weekend + food filters the pins too).
+ * Shared filter state for Home, Explore and Agenda so both present the same
+ * selection (weekend + types filters the pins too).
  */
 export function FiltersProvider({ children }: { children: ReactNode }) {
   // Freeze the contextual default for this session so Thursday→Friday midnight
   // doesn't silently rewrite the user's current selection mid-browse.
   const contextualDateDefault = useMemo(() => defaultDateRange(new Date()), []);
 
-  const [category, setCategory] = useState<CategoryFilterValue>('all');
+  const [categories, setCategories] = useState<CategoryFilterSet>(emptyCategoryFilter);
   const [query, setQuery] = useState('');
   const [dateRange, setDateRange] = useState<DateRangeValue>(contextualDateDefault);
   const [source, setSource] = useState<SourceFilterValue>('all');
@@ -59,14 +74,26 @@ export function FiltersProvider({ children }: { children: ReactNode }) {
     if (__DEV__) setDevSourcesUnlocked((open) => !open);
   }, []);
 
+  const toggleCategory = useCallback((value: EventCategory) => {
+    setCategories((current) => toggleCategoryFilter(current, value));
+  }, []);
+
+  const clearCategories = useCallback(() => {
+    setCategories(emptyCategoryFilter());
+  }, []);
+
+  const setCategory = useCallback((value: EventCategory | 'all') => {
+    setCategories(value === 'all' ? emptyCategoryFilter() : setSingleCategoryFilter(value));
+  }, []);
+
   const isActive =
-    category !== 'all' ||
+    isCategoryFilterActive(categories) ||
     dateRange !== contextualDateDefault ||
     source !== 'all' ||
     nearMe;
 
   const reset = useCallback(() => {
-    setCategory('all');
+    setCategories(emptyCategoryFilter());
     setQuery('');
     setDateRange(contextualDateDefault);
     setSource('all');
@@ -76,13 +103,16 @@ export function FiltersProvider({ children }: { children: ReactNode }) {
 
   const value = useMemo<FiltersContextValue>(
     () => ({
-      category,
+      categories,
       query,
       dateRange,
       source,
       nearMe,
       nearRadiusKm,
       contextualDateDefault,
+      setCategories,
+      toggleCategory,
+      clearCategories,
       setCategory,
       setQuery,
       setDateRange,
@@ -95,13 +125,16 @@ export function FiltersProvider({ children }: { children: ReactNode }) {
       reset,
     }),
     [
-      category,
+      categories,
       query,
       dateRange,
       source,
       nearMe,
       nearRadiusKm,
       contextualDateDefault,
+      toggleCategory,
+      clearCategories,
+      setCategory,
       isActive,
       devSourcesUnlocked,
       toggleDevSources,

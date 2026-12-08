@@ -33,7 +33,7 @@ const FilteredEventsContext = createContext<FilteredEventsValue | null>(null);
  */
 export function FilteredEventsProvider({ children }: { children: ReactNode }) {
   const { data: events, loading, error, reload } = useEvents();
-  const { category, query, dateRange, source, nearMe, nearRadiusKm } = useFilters();
+  const { categories, query, dateRange, source, nearMe, nearRadiusKm } = useFilters();
   const now = useMemo(() => new Date(), []);
   const { location, loading: locating, error: locationError } = useUserLocation(nearMe);
   const { categories: interestCategories } = useInterests();
@@ -43,7 +43,7 @@ export function FilteredEventsProvider({ children }: { children: ReactNode }) {
   const deferredAffinityKeys = useDeferredValue(keyScores);
   const deferredAffinitySnapshot = useDeferredValue(affinitySnapshot);
   const deferredQuery = useDeferredValue(query);
-  const deferredCategory = useDeferredValue(category);
+  const deferredCategories = useDeferredValue(categories);
   const deferredSource = useDeferredValue(source);
   const deferredDateRange = useDeferredValue(dateRange);
   const deferredNearMe = useDeferredValue(nearMe);
@@ -52,7 +52,7 @@ export function FilteredEventsProvider({ children }: { children: ReactNode }) {
 
   const listPending =
     deferredQuery !== query ||
-    deferredCategory !== category ||
+    deferredCategories !== categories ||
     deferredSource !== source ||
     deferredDateRange !== dateRange ||
     deferredNearMe !== nearMe ||
@@ -61,14 +61,14 @@ export function FilteredEventsProvider({ children }: { children: ReactNode }) {
 
   const baseFiltered = useMemo(() => {
     let result = searchEvents(events, deferredQuery);
-    if (deferredCategory !== 'all') {
-      result = result.filter((event) => event.category === deferredCategory);
+    if (deferredCategories.size > 0) {
+      result = result.filter((event) => deferredCategories.has(event.category));
     }
     if (deferredSource !== 'all') {
       result = result.filter((event) => event.source === deferredSource);
     }
     return result;
-  }, [events, deferredQuery, deferredCategory, deferredSource]);
+  }, [events, deferredQuery, deferredCategories, deferredSource]);
 
   const feedEvents = useMemo(() => {
     const { primary, secondary } = splitByDateRange(baseFiltered, deferredDateRange, now);

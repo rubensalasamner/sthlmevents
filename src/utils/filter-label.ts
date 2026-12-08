@@ -1,4 +1,9 @@
-import type { CategoryFilterValue, NearRadiusKm } from '@/types/filters';
+import type { EventCategory } from '@/types/event';
+import {
+  isCategoryFilterActive,
+  type CategoryFilterSet,
+  type NearRadiusKm,
+} from '@/types/filters';
 import { dateRangeHeading, type DateRangeValue } from '@/utils/date-range';
 import { formatCategory } from '@/utils/format';
 
@@ -7,21 +12,44 @@ export type FilterFacet = {
   label: string;
 };
 
+const CATEGORY_ORDER: readonly EventCategory[] = [
+  'music',
+  'nightlife',
+  'market',
+  'popup',
+  'art',
+  'theatre',
+  'comedy',
+  'food',
+  'family',
+  'shopping',
+  'sports',
+  'other',
+];
+
+/** Stable label for one or more What types (e.g. "Music · Nightlife"). */
+export function categoryFilterLabel(categories: CategoryFilterSet): string {
+  if (!isCategoryFilterActive(categories)) return '';
+  const ordered = CATEGORY_ORDER.filter((c) => categories.has(c));
+  return ordered.map(formatCategory).join(' · ');
+}
+
 /** Facets beyond the date window — date lives in the Home title / sheet When section. */
 export function activeFilterFacets({
-  category,
+  categories,
   nearMe,
   nearRadiusKm,
   query,
 }: {
-  category: CategoryFilterValue;
+  categories: CategoryFilterSet;
   nearMe: boolean;
   nearRadiusKm: NearRadiusKm;
   query: string;
 }): FilterFacet[] {
   const facets: FilterFacet[] = [];
-  if (category !== 'all') {
-    facets.push({ id: 'category', label: formatCategory(category) });
+  const categoryLabel = categoryFilterLabel(categories);
+  if (categoryLabel) {
+    facets.push({ id: 'category', label: categoryLabel });
   }
   if (nearMe) {
     facets.push({ id: 'near', label: nearRadiusKm ? `≤ ${nearRadiusKm} km` : 'Near me' });
@@ -36,17 +64,20 @@ export function activeFilterFacets({
 /** Full summary for a11y / map when the date isn’t shown as a page title. */
 export function filterSummaryLabel({
   dateRange,
-  category,
+  categories,
   nearMe,
   nearRadiusKm,
   query,
 }: {
   dateRange: DateRangeValue;
-  category: CategoryFilterValue;
+  categories: CategoryFilterSet;
   nearMe: boolean;
   nearRadiusKm: NearRadiusKm;
   query: string;
 }): string {
-  const parts = [dateRangeHeading(dateRange), ...activeFilterFacets({ category, nearMe, nearRadiusKm, query }).map((f) => f.label)];
+  const parts = [
+    dateRangeHeading(dateRange),
+    ...activeFilterFacets({ categories, nearMe, nearRadiusKm, query }).map((f) => f.label),
+  ];
   return parts.join(' · ');
 }

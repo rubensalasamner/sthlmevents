@@ -14,6 +14,7 @@ import { useFilters } from '@/context/filters-context';
 import { useFilteredEvents } from '@/context/filtered-events-context';
 import { useTheme } from '@/hooks/use-theme';
 import { EVENT_CATEGORIES, type EventCategory } from '@/types/event';
+import { emptyCategoryFilter, setSingleCategoryFilter } from '@/types/filters';
 import { agendaDays, groupAgenda } from '@/utils/agenda-groups';
 
 function parseCategory(value: string | string[] | undefined): EventCategory | undefined {
@@ -27,18 +28,23 @@ function parseCategory(value: string | string[] | undefined): EventCategory | un
  * Home and Explore aren't silently left filtered.
  */
 function useAgendaScope(category: EventCategory | undefined) {
-  const { category: current, setCategory, setQuery } = useFilters();
+  const { categories: current, setCategories, setQuery } = useFilters();
   const currentRef = useRef(current);
   currentRef.current = current;
 
   useEffect(() => {
     const previous = currentRef.current;
-    if (category) setCategory(category);
+    if (category) setCategories(setSingleCategoryFilter(category));
     return () => {
       setQuery('');
-      if (category && currentRef.current === category) setCategory(previous);
+      if (!category) return;
+      const stillScoped =
+        currentRef.current.size === 1 && currentRef.current.has(category);
+      if (stillScoped) {
+        setCategories(previous.size > 0 ? previous : emptyCategoryFilter());
+      }
     };
-  }, [category, setCategory, setQuery]);
+  }, [category, setCategories, setQuery]);
 }
 
 export default function AgendaScreen() {

@@ -4,6 +4,7 @@ import { useGoogleMapsLoader } from '@/hooks/use-google-maps-loader';
 import type { CameraMoveEvent } from '@/hooks/use-map-camera';
 import type { GeoPoint } from '@/utils/geo';
 import type { MapPin } from '@/utils/map-density';
+import type { PinIconAsset } from '@/utils/map-pin-icon';
 
 type GoogleMapLike = {
   addListener: (event: string, handler: (payload: unknown) => void) => void;
@@ -21,8 +22,8 @@ type GoogleMarkerLike = {
 type WebEventMapProps = {
   cameraPosition: { coordinates: GeoPoint; zoom: number };
   pins: readonly MapPin[];
-  /** Pin id → PNG data-URI bubble (same assets as native markers). */
-  icons: ReadonlyMap<string, string>;
+  /** Pin id → quiet-dot / cluster PNG (same assets as native markers). */
+  icons: ReadonlyMap<string, PinIconAsset>;
   selectedId: string | null;
   onPinClick: (id: string | undefined) => void;
   onMapClick: () => void;
@@ -32,10 +33,8 @@ type WebEventMapProps = {
 const MIN_ZOOM = 3;
 
 /**
- * Web map strategy — Google Maps JS API. Pins reuse the same PNG bubble icons
- * as native markers, so visual parity is free; clustering/selection flow through
- * the same callbacks as native. Markers are rebuilt per pin-set change, mirroring
- * the native prop-driven marker model.
+ * Web map strategy — Google Maps JS API. Pins reuse the same quiet-dot PNGs
+ * as native markers; clustering/selection flow through the same callbacks.
  */
 export function WebEventMap({
   cameraPosition,
@@ -101,8 +100,10 @@ export function WebEventMap({
     // eslint-disable-next-line react-hooks/exhaustive-deps
   }, [maps]);
 
-  // Marker sync — rebuild on pins change; icons read through the ref so icon
-  // updates apply on the next pin pass (pins change with every camera move).
+  // Marker sync — rebuild when pins, selection, or icon bitmaps change.
+  const iconSignature = [...icons.entries()]
+    .map(([id, asset]) => `${id}:${asset.width}x${asset.height}:${asset.uri.length}`)
+    .join('|');
   useEffect(() => {
     const map = mapRef.current;
     if (!map || !maps) return;
@@ -111,18 +112,27 @@ export function WebEventMap({
     ) => GoogleMarkerLike;
     for (const marker of markersRef.current) marker.setMap(null);
     markersRef.current = pins.map((pin) => {
-      const iconUrl = handlersRef.current.icons.get(pin.id) ?? null;
-      const selected = pin.kind === 'event' && pin.event.id === handlersRef.current.selectedId;
+      const asset = icons.get(pin.id) ?? null;
+      const selected = pin.kind === 'event' && pin.event.id === selectedId;
       const marker = new MarkerCtor({
         position: { lat: pin.point.latitude, lng: pin.point.longitude },
         map,
-        ...(iconUrl ? { icon: { url: iconUrl, anchor: { x: 0.5, y: 1 } } } : {}),
+        ...(asset
+          ? {
+              icon: {
+                url: asset.uri,
+                scaledSize: { width: asset.width, height: asset.height },
+                anchor: { x: asset.width / 2, y: asset.height / 2 },
+              },
+            }
+          : {}),
         zIndex: selected ? 10 : 0,
       });
       marker.addListener('click', () => handlersRef.current.onPinClick(pin.id));
       return marker;
     });
-  }, [maps, pins]);
+    // eslint-disable-next-line react-hooks/exhaustive-deps -- iconSignature stands in for icons
+  }, [maps, pins, selectedId, iconSignature]);
 
   // Camera follows the prop (origin changes from focus/userLocation/cluster zoom).
   useEffect(() => {

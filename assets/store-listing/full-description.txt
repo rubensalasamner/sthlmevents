@@ -1,0 +1,21 @@
+sthlmevents helps you find what’s on in Stockholm — concerts, culture, markets, nightlife, exhibitions, and more — without jumping between a dozen ticket sites.
+
+Browse a magazine-style home feed for this weekend or the week ahead. Explore events on a map, filter by interest, and save the ones you care about. Open directions or tickets when you’re ready to go.
+
+WHAT YOU GET
+• Curated Stockholm event listings from many public sources, refreshed regularly
+• Home feed for this weekend / this week
+• Map explore with event pins
+• Saved list for favourites
+• Optional “near me” sorting (location permission only when you ask for it)
+• Local reminders for events you save (optional notifications)
+• Add to calendar when you want it on your schedule
+
+NO ACCOUNT NEEDED
+Favourites and preferences stay on your device. There is no sign-in and no ads.
+
+WHO IT’S FOR
+Locals and visitors who want a clear view of Stockholm’s cultural calendar in one app.
+
+Privacy policy: https://sthlmevents.vercel.app/privacy
+More about the app: https://sthlmevents.vercel.app/about
