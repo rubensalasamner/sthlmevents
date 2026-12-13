@@ -3074,7 +3074,7 @@
   },
   "stgötagatan 12, Stockholm, Sweden": {
     "value": null,
-    "fetchedAt": 1796652771111
+    "fetchedAt": 1797186381516
   },
   "Östgötagatan 12, 116 25 Stockholm, Sweden, Stockholm, Sweden": {
     "value": null,
@@ -3234,7 +3234,7 @@
       "latitude": 59.3251699,
       "longitude": 18.0707795
     },
-    "fetchedAt": 1794569548916
+    "fetchedAt": 1797186380321
   },
   "Various places in Stockholm, Stockholm, Sweden": {
     "value": null,
@@ -3559,10 +3559,10 @@
   },
   "Valborgsmässovägen 34, Stockholm, Sweden": {
     "value": {
-      "latitude": 59.2995931,
-      "longitude": 17.998632
+      "latitude": 59.2995615,
+      "longitude": 17.9985487
     },
-    "fetchedAt": 1792311655091
+    "fetchedAt": 1797186379101
   },
   "Skogskyrkogården, Stockholm, Sweden": {
     "value": {
