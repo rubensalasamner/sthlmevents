@@ -3013,7 +3013,7 @@
   },
   "Stockholm, ni är fantastiska! 💙💛, Stockholm, Sweden": {
     "value": null,
-    "fetchedAt": 1794830548618
+    "fetchedAt": 1797284854465
   },
   "APLACE Studio., Stockholm, Sweden": {
     "value": null,
@@ -3645,7 +3645,7 @@
   },
   "✨️ Click here to see all the markets and loppis happening this weekend in Stockholm ( 26 & 27 April) ✨️, Stockholm, Sweden": {
     "value": null,
-    "fetchedAt": 1796652765171
+    "fetchedAt": 1797284855886
   },
   "Katarinavägen 19, Stockholm, Sweden": {
     "value": {
@@ -4174,7 +4174,7 @@
       "latitude": 59.3502206,
       "longitude": 18.0564294
     },
-    "fetchedAt": 1794230906962
+    "fetchedAt": 1797284857079
   },
   "Humlegårdsgatan 6, Stockholm, Sweden": {
     "value": {
@@ -4460,15 +4460,15 @@
   },
   "Knutssongatan 2, Stockholm, Sweden": {
     "value": null,
-    "fetchedAt": 1797019545319
+    "fetchedAt": 1797284845612
   },
   "Torkel Knutssongatan 2, Stockholm, Sweden": {
     "value": null,
-    "fetchedAt": 1797019554204
+    "fetchedAt": 1797284847232
   },
   "Münchenbryggeriet Mässhallen, Stockholm, Sweden": {
     "value": null,
-    "fetchedAt": 1797019555589
+    "fetchedAt": 1797284848834
   },
   "Kungsgatan 24, Stockholm, Sweden": {
     "value": {
@@ -4669,7 +4669,7 @@
   },
   "A house Ark, Stockholm, Sweden": {
     "value": null,
-    "fetchedAt": 1797019564682
+    "fetchedAt": 1797284850315
   },
   "Lilla Essingen, Kungsholmen, Stockholm, Sweden, Stockholm, Sweden": {
     "value": null,
@@ -4731,11 +4731,11 @@
   },
   "Drottning Kristinas väg 51 eller Malvinas väg 9, Stockholm, Sweden": {
     "value": null,
-    "fetchedAt": 1797019572982
+    "fetchedAt": 1797284851628
   },
   "Kungliga Tekniska Högskolan Reaktorhallen, Stockholm, Sweden": {
     "value": null,
-    "fetchedAt": 1797019574377
+    "fetchedAt": 1797284852896
   },
   "Meddelas senare, Stockholm, Sweden": {
     "value": null,
@@ -4912,5 +4912,16 @@
       "longitude": 17.9116924
     },
     "fetchedAt": 1797278449564
+  },
+  "Nybrogatan 43, Stockholm, Sweden": {
+    "value": {
+      "latitude": 59.3368682,
+      "longitude": 18.0788866
+    },
+    "fetchedAt": 1797284842275
+  },
+  "Butiken stänger den 31 december och just nu har de 70 % rabatt på allt i butik. Passa på!, Stockholm, Sweden": {
+    "value": null,
+    "fetchedAt": 1797284844033
   }
 }
