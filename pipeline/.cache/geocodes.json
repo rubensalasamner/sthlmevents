@@ -238,7 +238,7 @@
   },
   "Mariatorget 10, Sankt Pauls Kyrkan, Stockholm, Sweden": {
     "value": null,
-    "fetchedAt": 1796928919080
+    "fetchedAt": 1797278430537
   },
   "Mötesplats Mariatorget, Stockholm, Sweden": {
     "value": {
@@ -444,7 +444,7 @@
   },
   "Bibliotekslabbet, Stockholm, Sweden": {
     "value": null,
-    "fetchedAt": 1796928924213
+    "fetchedAt": 1797278458704
   },
   "Hamngatan 4, Stockholm, Sweden": {
     "value": {
@@ -514,11 +514,11 @@
   },
   "Medborgareplatsen 4, Stockholm, Sweden": {
     "value": null,
-    "fetchedAt": 1796048736370
+    "fetchedAt": 1797278431918
   },
   "Sensus Studieförbund, Stockholm, Sweden": {
     "value": null,
-    "fetchedAt": 1796048737590
+    "fetchedAt": 1797278433286
   },
   "Smedsuddsvägen 23, Stockholm, Sweden": {
     "value": {
@@ -529,7 +529,7 @@
   },
   "Stora Essingens bibliotek, Stockholm, Sweden": {
     "value": null,
-    "fetchedAt": 1796560633283
+    "fetchedAt": 1797278436395
   },
   "Östberga bibliotek, Stockholm, Sweden": {
     "value": {
@@ -1238,7 +1238,7 @@
   },
   "Tel: 08-751 09 65 - Stjärntorget 2, Stockholm, Sweden": {
     "value": null,
-    "fetchedAt": 1796928921630
+    "fetchedAt": 1797278454083
   },
   "La Botanica, Stockholm, Sweden": {
     "value": {
@@ -1612,7 +1612,7 @@
   },
   "Ankdamsgatan 46, Stockholm, Sweden": {
     "value": null,
-    "fetchedAt": 1796928925535
+    "fetchedAt": 1797278460036
   },
   "Solnahallen, Solna, Stockholm, Sweden": {
     "value": {
@@ -1897,7 +1897,7 @@
   },
   "Bottom floor of Kulturhuset, Sergels Torg, Stockholm, Sweden": {
     "value": null,
-    "fetchedAt": 1796741769338
+    "fetchedAt": 1797278434765
   },
   "Kafé Plattan, Stockholm, Sweden": {
     "value": {
@@ -3334,7 +3334,7 @@
   },
   "stermalmsgatan 20, Stockholm, Sweden": {
     "value": null,
-    "fetchedAt": 1796928917632
+    "fetchedAt": 1797278450888
   },
   "Kungstensgatan 17, Stockholm, Sweden": {
     "value": {
@@ -3477,11 +3477,11 @@
   },
   "Katarina Kyrkogårds Södra Sida, Stockholm, Sweden": {
     "value": null,
-    "fetchedAt": 1796928911018
+    "fetchedAt": 1797278437634
   },
   "Benhuset, Stockholm, Sweden": {
     "value": null,
-    "fetchedAt": 1796928912333
+    "fetchedAt": 1797278439010
   },
   "Södermalm, Stockholm, Sweden": {
     "value": {
@@ -4036,7 +4036,7 @@
   },
   "regrundsgatan 3, Stockholm, Sweden": {
     "value": null,
-    "fetchedAt": 1796928906282
+    "fetchedAt": 1797278427552
   },
   "Öregrundsgatan 3, Stockholm, Sweden": {
     "value": {
@@ -4167,7 +4167,7 @@
   },
   "Hötorget: 1, 8, 15, 22 & 29 november, Stockholm, Sweden": {
     "value": null,
-    "fetchedAt": 1796928907816
+    "fetchedAt": 1797278429106
   },
   "Roslagsgatan 56, Stockholm, Sweden": {
     "value": {
@@ -4285,7 +4285,7 @@
       "latitude": 59.3290522,
       "longitude": 18.045121
     },
-    "fetchedAt": 1794653755784
+    "fetchedAt": 1797278452255
   },
   "Hornsgatan 65, Stockholm, Sweden": {
     "value": {
@@ -4299,7 +4299,7 @@
       "latitude": 59.332622,
       "longitude": 18.0734543
     },
-    "fetchedAt": 1794653760601
+    "fetchedAt": 1797278461498
   },
   "Vaxholm, Sweden, Stockholm, Sweden": {
     "value": null,
@@ -4901,5 +4901,16 @@
       "longitude": 18.0681248
     },
     "fetchedAt": 1797101819298
+  },
+  "Rotebro, Sollentuna, Sweden, Stockholm, Sweden": {
+    "value": null,
+    "fetchedAt": 1797278448111
+  },
+  "Rotebro, Stockholm, Sweden": {
+    "value": {
+      "latitude": 59.4765285,
+      "longitude": 17.9116924
+    },
+    "fetchedAt": 1797278449564
   }
 }
