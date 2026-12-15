@@ -15,7 +15,7 @@
   },
   "Tranströmerbiblioteket, Stockholm, Sweden": {
     "value": null,
-    "fetchedAt": 1797101779410
+    "fetchedAt": 1797378498125
   },
   "Sköndals bibliotek, Stockholm, Sweden": {
     "value": {
@@ -71,7 +71,7 @@
       "latitude": 59.3367568,
       "longitude": 18.06991
     },
-    "fetchedAt": 1794742349604
+    "fetchedAt": 1797378640682
   },
   "Mosebacke Torg 1-3, Stockholm, Sweden": {
     "value": {
@@ -82,7 +82,7 @@
   },
   "Sergels torg, Galleri 5, Stockholm, Sweden": {
     "value": null,
-    "fetchedAt": 1797101756460
+    "fetchedAt": 1797378532041
   },
   "Sergels torg, Stockholm, Sweden": {
     "value": {
@@ -93,11 +93,11 @@
   },
   "Sergels torg, Galleri 3, Stockholm, Sweden": {
     "value": null,
-    "fetchedAt": 1797101772591
+    "fetchedAt": 1797378540455
   },
   "Skärholmen, Skärisbiografen, Stockholm, Sweden": {
     "value": null,
-    "fetchedAt": 1797101766148
+    "fetchedAt": 1797378595378
   },
   "Skärholmen, Stockholm, Sweden": {
     "value": {
@@ -108,7 +108,7 @@
   },
   "Sergels torg, Lilla Kilen, Stockholm, Sweden": {
     "value": null,
-    "fetchedAt": 1797101763436
+    "fetchedAt": 1797378536352
   },
   "Sergels torg, Kulturbiblioteket, Stockholm, Sweden": {
     "value": null,
@@ -187,11 +187,11 @@
   },
   "Kungsholmens bibliotek Internationella biblioteket, Stockholm, Sweden": {
     "value": null,
-    "fetchedAt": 1797101781203
+    "fetchedAt": 1797378499468
   },
   "Östermalms bibliotek, Fältöversten, Stockholm, Sweden": {
     "value": null,
-    "fetchedAt": 1797101778207
+    "fetchedAt": 1797378496823
   },
   "Högdalens bibliotek, Stockholm, Sweden": {
     "value": {
@@ -202,7 +202,7 @@
   },
   "Kulturbiblioteket, Kulturhuset, Stockholm, Sweden": {
     "value": null,
-    "fetchedAt": 1797101806571
+    "fetchedAt": 1797378650944
   },
   "Gröndals bibliotek, Stockholm, Sweden": {
     "value": {
@@ -234,7 +234,7 @@
       "latitude": 59.3230293,
       "longitude": 18.1172799
     },
-    "fetchedAt": 1794742255336
+    "fetchedAt": 1797378518738
   },
   "Mariatorget 10, Sankt Pauls Kyrkan, Stockholm, Sweden": {
     "value": null,
@@ -245,21 +245,21 @@
       "latitude": 59.3177076,
       "longitude": 18.0621247
     },
-    "fetchedAt": 1794742294737
+    "fetchedAt": 1797378523120
   },
   "Riddargatan 13, Stockholm, Sweden": {
     "value": {
       "latitude": 59.334712,
       "longitude": 18.08023
     },
-    "fetchedAt": 1794742245757
+    "fetchedAt": 1797378524656
   },
   "Sveavägen 41, Stockholm, Sweden": {
     "value": {
       "latitude": 59.3387806,
       "longitude": 18.0601582
     },
-    "fetchedAt": 1794742300614
+    "fetchedAt": 1797378520261
   },
   "Hammarby Slussväg 2, Stockholm, Sweden": {
     "value": {
@@ -270,7 +270,7 @@
   },
   "Mårtendalsgatan 2-8, Stockholm, Sweden": {
     "value": null,
-    "fetchedAt": 1797019561207
+    "fetchedAt": 1797378639164
   },
   "Fryshuset, Klubben, Stockholm, Sweden": {
     "value": null,
@@ -281,21 +281,21 @@
       "latitude": 59.3393782,
       "longitude": 18.0344854
     },
-    "fetchedAt": 1794742284913
+    "fetchedAt": 1797378526255
   },
   "Mariatorget 3, Stockholm, Sweden": {
     "value": {
       "latitude": 59.3182086,
       "longitude": 18.063613
     },
-    "fetchedAt": 1794742339834
+    "fetchedAt": 1797378609151
   },
   "Södermannagatan 27, Stockholm, Sweden": {
     "value": {
       "latitude": 59.3121139,
       "longitude": 18.0813057
     },
-    "fetchedAt": 1794742254094
+    "fetchedAt": 1797378554738
   },
   "Husby, Husby, Stockholm, Sweden": {
     "value": {
@@ -306,11 +306,11 @@
   },
   "Sergels torg, Stora scenen, Stockholm, Sweden": {
     "value": null,
-    "fetchedAt": 1797101755146
+    "fetchedAt": 1797378530681
   },
   "Sergels torg, Marionetteatern, Stockholm, Sweden": {
     "value": null,
-    "fetchedAt": 1797101777049
+    "fetchedAt": 1797378599624
   },
   "Parkteatern, Sergels torg, Stockholm, Sweden": {
     "value": null,
@@ -332,23 +332,23 @@
   },
   "Sergels torg, Soppteatern / Kafé Klara, Stockholm, Sweden": {
     "value": null,
-    "fetchedAt": 1797101767289
+    "fetchedAt": 1797378537632
   },
   "Sergels torg, Klarabiografen, Stockholm, Sweden": {
     "value": null,
-    "fetchedAt": 1797101760421
+    "fetchedAt": 1797378534802
   },
   "Sergels torg, Konstverkstan, Stockholm, Sweden": {
     "value": null,
-    "fetchedAt": 1797101770752
+    "fetchedAt": 1797378538961
   },
   "Sergels torg, Hörsalen, Stockholm, Sweden": {
     "value": null,
-    "fetchedAt": 1797101785485
+    "fetchedAt": 1797378533298
   },
   "Husby, Husby Galleri, Stockholm, Sweden": {
     "value": null,
-    "fetchedAt": 1797019540952
+    "fetchedAt": 1797378561851
   },
   "Husby, Stockholm, Sweden": {
     "value": {
@@ -366,7 +366,7 @@
   },
   "Hagagatan, 113 48 Stockholm, Sweden, Stockholm, Sweden": {
     "value": null,
-    "fetchedAt": 1797101795801
+    "fetchedAt": 1797378630495
   },
   "Hammarby Slussväg 17, Stockholm, Sweden": {
     "value": {
@@ -440,7 +440,7 @@
   },
   "Husby bibliotek, Stockholm, Sweden": {
     "value": null,
-    "fetchedAt": 1797101809099
+    "fetchedAt": 1797378604772
   },
   "Bibliotekslabbet, Stockholm, Sweden": {
     "value": null,
@@ -455,18 +455,18 @@
   },
   "Läs mer på www.blidosundsbolaget.se, Stockholm, Sweden": {
     "value": null,
-    "fetchedAt": 1797101782464
+    "fetchedAt": 1797378502121
   },
   "Ångfartyget Blidösund, Stockholm, Sweden": {
     "value": null,
-    "fetchedAt": 1797101783607
+    "fetchedAt": 1797378503598
   },
   "Reimersholmsgatan 5, Stockholm, Sweden": {
     "value": {
       "latitude": 59.3182747,
       "longitude": 18.0252266
     },
-    "fetchedAt": 1794742244443
+    "fetchedAt": 1797378529153
   },
   "Torsgatan 19, Stockholm, Stockholm, Sweden": {
     "value": {
@@ -480,14 +480,14 @@
       "latitude": 59.3326125,
       "longitude": 18.1202498
     },
-    "fetchedAt": 1794742209946
+    "fetchedAt": 1797378517193
   },
   "Mariatorget 1a, Stockholm, Sweden": {
     "value": {
       "latitude": 59.3187543,
       "longitude": 18.0633476
     },
-    "fetchedAt": 1794742249679
+    "fetchedAt": 1797378512796
   },
   "Ekonomiska museet och Historiska museet, Narvavägen 17, Stockholm, Sweden": {
     "value": null,
@@ -499,11 +499,11 @@
   },
   "Sergels torg, Klarascenen, Stockholm, Sweden": {
     "value": null,
-    "fetchedAt": 1797101759277
+    "fetchedAt": 1797378557776
   },
   "Sergels torg, Lilla scenen, Stockholm, Sweden": {
     "value": null,
-    "fetchedAt": 1797101757726
+    "fetchedAt": 1797378541779
   },
   "Holländargatan 1, Stockholm, Sweden": {
     "value": {
@@ -568,14 +568,14 @@
       "latitude": 59.3153683,
       "longitude": 18.0369757
     },
-    "fetchedAt": 1794742376568
+    "fetchedAt": 1797378549204
   },
   "Kungsgatan 29, Stockholm, Sweden": {
     "value": {
       "latitude": 59.3358041,
       "longitude": 18.0667227
     },
-    "fetchedAt": 1794742296051
+    "fetchedAt": 1797378506473
   },
   "Slottsbacken 3, Stockholm, Sweden": {
     "value": {
@@ -586,11 +586,11 @@
   },
   "Skärholmen, Skärholmen Foajén, Stockholm, Sweden": {
     "value": null,
-    "fetchedAt": 1797101788542
+    "fetchedAt": 1797378559294
   },
   "Sergels torg, Lava, Stockholm, Sweden": {
     "value": null,
-    "fetchedAt": 1797101773797
+    "fetchedAt": 1797378582213
   },
   "Kungsträdgården, Stockholm, Sweden": {
     "value": {
@@ -643,35 +643,35 @@
       "latitude": 59.3358588,
       "longitude": 18.0811956
     },
-    "fetchedAt": 1794742393570
+    "fetchedAt": 1797378589575
   },
   "Travbanevägen, Stockholm, Sweden": {
     "value": {
       "latitude": 59.3617048,
       "longitude": 17.939975
     },
-    "fetchedAt": 1794742303508
+    "fetchedAt": 1797378500798
   },
   "Stadsgårdsterminalen, Stockholm, Sweden": {
     "value": {
       "latitude": 59.3192053,
       "longitude": 18.078691
     },
-    "fetchedAt": 1794742251300
+    "fetchedAt": 1797378575259
   },
   "Guldgränd 8, Stockholm, Sweden": {
     "value": {
       "latitude": 59.3204425,
       "longitude": 18.0692515
     },
-    "fetchedAt": 1794742270479
+    "fetchedAt": 1797378527769
   },
   "Hornstulls strand 4, Stockholm, Sweden": {
     "value": {
-      "latitude": 59.3144212,
-      "longitude": 18.0328135
+      "latitude": 59.3124136,
+      "longitude": 18.0375
     },
-    "fetchedAt": 1794742268841
+    "fetchedAt": 1797378591098
   },
   "Slöjdgatan 7, Stockholm, Sweden": {
     "value": {
@@ -693,15 +693,15 @@
   },
   "Sergels torg, Studion, Stockholm, Sweden": {
     "value": null,
-    "fetchedAt": 1797101761580
+    "fetchedAt": 1797378580948
   },
   "Sergels torg, Kilen, Stockholm, Sweden": {
     "value": null,
-    "fetchedAt": 1797101765002
+    "fetchedAt": 1797378598138
   },
   "Husby, Bio Husby, Stockholm, Sweden": {
     "value": null,
-    "fetchedAt": 1797101794432
+    "fetchedAt": 1797378626303
   },
   "Brunkebergstorg 4, Stockholm, Sweden": {
     "value": {
@@ -740,24 +740,24 @@
   },
   "Norrtullsgatan 12, Stockholm, Sweden": {
     "value": {
-      "latitude": 59.3446616,
-      "longitude": 18.0499922
+      "latitude": 59.3441368,
+      "longitude": 18.0502895
     },
-    "fetchedAt": 1788794796425
+    "fetchedAt": 1797378670092
   },
   "Kungsgatan 70, Stockholm, Sweden": {
     "value": {
       "latitude": 59.3337816,
       "longitude": 18.0560657
     },
-    "fetchedAt": 1794742273338
+    "fetchedAt": 1797378656757
   },
   "Drottninggatan 82, Stockholm, Sweden": {
     "value": {
       "latitude": 59.3354542,
       "longitude": 18.059952
     },
-    "fetchedAt": 1794742307640
+    "fetchedAt": 1797378521627
   },
   "Östra Järnvägsgatan 35, Stockholm, Sweden": {
     "value": {
@@ -775,21 +775,21 @@
       "latitude": 59.3145545,
       "longitude": 18.0718526
     },
-    "fetchedAt": 1794742421524
+    "fetchedAt": 1797378683137
   },
   "Berzelii Park, Stockholm, Sweden": {
     "value": {
       "latitude": 59.3322955,
       "longitude": 18.074694
     },
-    "fetchedAt": 1794742308802
+    "fetchedAt": 1797378655199
   },
   "Slottsbacken, Stockholm, Sweden": {
     "value": {
       "latitude": 59.3261406,
       "longitude": 18.0723024
     },
-    "fetchedAt": 1794742286076
+    "fetchedAt": 1797378615598
   },
   "Sergels Torg 3, Stockholm, Sweden": {
     "value": {
@@ -803,7 +803,7 @@
       "latitude": 59.330487,
       "longitude": 18.069345
     },
-    "fetchedAt": 1794742368496
+    "fetchedAt": 1797378677726
   },
   "Götgatan 49-51, Stockholm, Sweden": {
     "value": {
@@ -853,17 +853,17 @@
   },
   "Mosebacke Torg 1, Stockholm, Sweden": {
     "value": {
-      "latitude": 59.3180784,
-      "longitude": 18.0744647
+      "latitude": 59.3178057,
+      "longitude": 18.0747472
     },
-    "fetchedAt": 1794742211537
+    "fetchedAt": 1797378567909
   },
   "Artemisgatan 19, Stockholm, Sweden": {
     "value": {
       "latitude": 59.3556024,
       "longitude": 18.0993257
     },
-    "fetchedAt": 1794742202740
+    "fetchedAt": 1797378570969
   },
   "Skärholmen, Skärholmen Mellanscen, Stockholm, Sweden": {
     "value": null,
@@ -871,7 +871,7 @@
   },
   "Secret Restaurant Location in  Stockholm, Stockholm, Sweden": {
     "value": null,
-    "fetchedAt": 1797101797081
+    "fetchedAt": 1797378632160
   },
   "Kungstensgatan 45, 11359 Stockholm, Sweden, Stockholm, Sweden": {
     "value": null,
@@ -932,14 +932,14 @@
       "latitude": 59.3370792,
       "longitude": 18.0674961
     },
-    "fetchedAt": 1794742213190
+    "fetchedAt": 1797378616915
   },
   "Hornstulls Strand 4, Stockholm, Sweden": {
     "value": {
       "latitude": 59.3144212,
       "longitude": 18.0328135
     },
-    "fetchedAt": 1794742311742
+    "fetchedAt": 1797378579691
   },
   "Blackebergs bibliotek, Stockholm, Sweden": {
     "value": {
@@ -957,10 +957,10 @@
   },
   "David Bagares Gata 15, Stockholm, Sweden": {
     "value": {
-      "latitude": 59.3372417,
-      "longitude": 18.0678076
+      "latitude": 59.3371646,
+      "longitude": 18.0662032
     },
-    "fetchedAt": 1794742326655
+    "fetchedAt": 1797378505130
   },
   "Enskede bibliotek, Stockholm, Sweden": {
     "value": {
@@ -992,7 +992,7 @@
   },
   "Sergels torg, Lilla studion, Stockholm, Sweden": {
     "value": null,
-    "fetchedAt": 1797101807730
+    "fetchedAt": 1797378627643
   },
   "Gardet Field, Stockholm, Sweden": {
     "value": null,
@@ -1029,7 +1029,7 @@
       "latitude": 59.3411933,
       "longitude": 18.0462917
     },
-    "fetchedAt": 1794742313443
+    "fetchedAt": 1797378550438
   },
   "Döbelnsgatan 11, Stockholm, Sweden": {
     "value": {
@@ -1050,21 +1050,21 @@
       "latitude": 59.3369827,
       "longitude": 18.08902
     },
-    "fetchedAt": 1794742371024
+    "fetchedAt": 1797378643750
   },
   "Fredsgatan 12, Stockholm, Sweden": {
     "value": {
       "latitude": 59.3286831,
       "longitude": 18.0644249
     },
-    "fetchedAt": 1794742366905
+    "fetchedAt": 1797378515675
   },
   "Erstagatan 1, Stockholm, Sweden": {
     "value": {
-      "latitude": 59.3166434,
-      "longitude": 18.0905186
+      "latitude": 59.3164561,
+      "longitude": 18.0905401
     },
-    "fetchedAt": 1794742342621
+    "fetchedAt": 1797378614283
   },
   "Slakthusområdet, Stockholm, Sweden": {
     "value": {
@@ -1085,7 +1085,7 @@
       "latitude": 59.3104465,
       "longitude": 18.0708606
     },
-    "fetchedAt": 1794742365567
+    "fetchedAt": 1797378603458
   },
   "Tyghusplan 4, Stockholm, Sweden": {
     "value": {
@@ -1124,7 +1124,7 @@
       "latitude": 59.3359121,
       "longitude": 18.0592885
     },
-    "fetchedAt": 1794742315251
+    "fetchedAt": 1797378602240
   },
   "Fartyget Vieille Montagne, Stockholm, Sweden": {
     "value": null,
@@ -1167,14 +1167,14 @@
       "latitude": 59.3308997,
       "longitude": 18.0762352
     },
-    "fetchedAt": 1794742272093
+    "fetchedAt": 1797378569445
   },
   "Riddarhustorget 10, Stockholm, Sweden": {
     "value": {
       "latitude": 59.3258704,
       "longitude": 18.0658331
     },
-    "fetchedAt": 1794742299286
+    "fetchedAt": 1797378690544
   },
   "Narvavägen 13-17, Stockholm, Sweden": {
     "value": {
@@ -1223,14 +1223,14 @@
       "latitude": 59.309021,
       "longitude": 18.0823369
     },
-    "fetchedAt": 1794742369793
+    "fetchedAt": 1797378612705
   },
   "Karl XII:s Torg, Stockholm, Sweden": {
     "value": {
       "latitude": 59.3300118,
       "longitude": 18.0722204
     },
-    "fetchedAt": 1794742353975
+    "fetchedAt": 1797378610883
   },
   "Djurgårdsstrand 15, Gälarparken, Stockholm, Sweden": {
     "value": null,
@@ -1245,7 +1245,7 @@
       "latitude": 59.3707839,
       "longitude": 18.0011903
     },
-    "fetchedAt": 1794742405531
+    "fetchedAt": 1797378668506
   },
   "Exercisplan 4, Stockholm, Sweden": {
     "value": {
@@ -1259,7 +1259,7 @@
       "latitude": 59.307356,
       "longitude": 18.0748438
     },
-    "fetchedAt": 1794742302296
+    "fetchedAt": 1797378578089
   },
   "Biblioteksgatan 5, Stockholm, Sweden": {
     "value": {
@@ -1280,7 +1280,7 @@
       "latitude": 59.3352257,
       "longitude": 18.0805951
     },
-    "fetchedAt": 1794742207106
+    "fetchedAt": 1797378566578
   },
   "Norrtullsgatan 12 N, Stockholm, Sweden": {
     "value": {
@@ -1291,7 +1291,7 @@
   },
   "Sergels torg, Biokaféet, Stockholm, Sweden": {
     "value": null,
-    "fetchedAt": 1797019562589
+    "fetchedAt": 1797378653701
   },
   "115 21 Stockholm, Stockholm, Sweden": {
     "value": {
@@ -1319,7 +1319,7 @@
       "latitude": 59.3341865,
       "longitude": 18.0559142
     },
-    "fetchedAt": 1794742330852
+    "fetchedAt": 1797378556271
   },
   "Östra Järnvägsgatan 35 (Norra Bantorget), Stockholm, Stockholm, Sweden": {
     "value": null,
@@ -1341,7 +1341,7 @@
   },
   "Skärholmen, Stora Scenen Skärholmen, Stockholm, Sweden": {
     "value": null,
-    "fetchedAt": 1797101768877
+    "fetchedAt": 1797378606298
   },
   "Nils Ericsons Plan 4, Stockholm, Sweden": {
     "value": {
@@ -1390,7 +1390,7 @@
       "latitude": 59.338055,
       "longitude": 18.0679963
     },
-    "fetchedAt": 1794742401101
+    "fetchedAt": 1797378662451
   },
   "Mosebacke torg 1-3, Stockholm, Sweden": {
     "value": {
@@ -1404,7 +1404,7 @@
       "latitude": 59.3082571,
       "longitude": 18.0901104
     },
-    "fetchedAt": 1794742208723
+    "fetchedAt": 1797378508037
   },
   "Narvavägen 13 - 17, Stockholm, Sweden": {
     "value": {
@@ -1418,7 +1418,7 @@
       "latitude": 59.3324841,
       "longitude": 18.066844
     },
-    "fetchedAt": 1794742248457
+    "fetchedAt": 1797378509558
   },
   "Vinterviksvägen 60, Stockholm, Sweden": {
     "value": {
@@ -1432,14 +1432,14 @@
       "latitude": 59.3187264,
       "longitude": 18.0759812
     },
-    "fetchedAt": 1794742334123
+    "fetchedAt": 1797378618422
   },
   "Karl XII:s torg, Stockholm, Sweden": {
     "value": {
       "latitude": 59.3300118,
       "longitude": 18.0722204
     },
-    "fetchedAt": 1794742352587
+    "fetchedAt": 1797378576642
   },
   "Stora Skorstensgatan 6, Stockholm, Sweden": {
     "value": {
@@ -1492,24 +1492,24 @@
   },
   "Hamnpirsvägen 10, Stockholm, Sweden": {
     "value": {
-      "latitude": 59.3513653,
-      "longitude": 18.1117432
+      "latitude": 59.3512213,
+      "longitude": 18.1129883
     },
-    "fetchedAt": 1794742310116
+    "fetchedAt": 1797378676204
   },
   "Stallgatan 6, Stockholm, Sweden": {
     "value": {
       "latitude": 59.3308214,
       "longitude": 18.0764233
     },
-    "fetchedAt": 1794742325385
+    "fetchedAt": 1797378514187
   },
   "Svartmangatan 16, Stockholm, Sweden": {
     "value": {
       "latitude": 59.3239454,
       "longitude": 18.0724116
     },
-    "fetchedAt": 1794742332512
+    "fetchedAt": 1797378546303
   },
   "Kungsgatan 63, Stockholm, Sweden": {
     "value": {
@@ -1530,14 +1530,14 @@
       "latitude": 59.3178857,
       "longitude": 18.0388208
     },
-    "fetchedAt": 1794742345053
+    "fetchedAt": 1797378624778
   },
   "Djurgårdsvägen 68, Stockholm, Sweden": {
     "value": {
       "latitude": 59.3249254,
       "longitude": 18.0965825
     },
-    "fetchedAt": 1794742382905
+    "fetchedAt": 1797378684695
   },
   "Hornsgatan 96, Stockholm, Sweden": {
     "value": {
@@ -1551,14 +1551,14 @@
       "latitude": 59.3441015,
       "longitude": 18.0675878
     },
-    "fetchedAt": 1794742343843
+    "fetchedAt": 1797378592636
   },
   "Sergels Torg - Stockholm, Stockholm, Sweden": {
     "value": {
       "latitude": 59.3322005,
       "longitude": 18.0640284
     },
-    "fetchedAt": 1794742391956
+    "fetchedAt": 1797378588047
   },
   "Arne Beurlings Torg 5, Stockholm, Sweden": {
     "value": {
@@ -1569,10 +1569,10 @@
   },
   "Lindarängsvägen, Stockholm, Sweden": {
     "value": {
-      "latitude": 59.3394739,
-      "longitude": 18.1087334
+      "latitude": 59.3393815,
+      "longitude": 18.1214582
     },
-    "fetchedAt": 1794742415303
+    "fetchedAt": 1797378685963
   },
   "Karlbergsvägen 1-5, Stockholm, Sweden": {
     "value": {
@@ -1583,11 +1583,11 @@
   },
   "Körbärsvägen 9 nb, Stockholm, Sweden": {
     "value": null,
-    "fetchedAt": 1797101812358
+    "fetchedAt": 1797378635165
   },
   "Ccap, Stockholm, Sweden": {
     "value": null,
-    "fetchedAt": 1797101813993
+    "fetchedAt": 1797378636427
   },
   "Råsta Strandväg 1, Stockholm, Sweden": {
     "value": {
@@ -1598,17 +1598,17 @@
   },
   "Allmänna Gränd 1, Stockholm, Sweden": {
     "value": {
-      "latitude": 59.3247348,
-      "longitude": 18.0975757
+      "latitude": 59.3243097,
+      "longitude": 18.0956548
     },
-    "fetchedAt": 1794742413701
+    "fetchedAt": 1797378680597
   },
   "Rosendalsvägen, Stockholm, Sweden": {
     "value": {
-      "latitude": 59.3283197,
-      "longitude": 18.119433
+      "latitude": 59.3297918,
+      "longitude": 18.1134506
     },
-    "fetchedAt": 1794742422753
+    "fetchedAt": 1797378692084
   },
   "Ankdamsgatan 46, Stockholm, Sweden": {
     "value": null,
@@ -1619,11 +1619,11 @@
       "latitude": 59.358656,
       "longitude": 17.9885621
     },
-    "fetchedAt": 1794742420217
+    "fetchedAt": 1797378689013
   },
   "Sergels torg, Bibliotek Rum för barn, Stockholm, Sweden": {
     "value": null,
-    "fetchedAt": 1797101790177
+    "fetchedAt": 1797378560543
   },
   "Vasagatan 22, Stockholm, Sweden": {
     "value": {
@@ -1658,14 +1658,14 @@
       "latitude": 59.3103079,
       "longitude": 18.0860885
     },
-    "fetchedAt": 1794742317700
+    "fetchedAt": 1797378674845
   },
   "Lågskärsvägen 13, Stockholm, Sweden": {
     "value": {
-      "latitude": 59.2842192,
-      "longitude": 18.1134669
+      "latitude": 59.2850886,
+      "longitude": 18.1131642
     },
-    "fetchedAt": 1794742319283
+    "fetchedAt": 1797378563497
   },
   "Strandvägen 7C, Stockholm, Sweden": {
     "value": {
@@ -1686,21 +1686,21 @@
       "latitude": 59.256352,
       "longitude": 18.0814415
     },
-    "fetchedAt": 1794742237873
+    "fetchedAt": 1797378652460
   },
   "Sveavägen 114, Stockholm, Sweden": {
     "value": {
       "latitude": 59.3438099,
       "longitude": 18.0560614
     },
-    "fetchedAt": 1794742198290
+    "fetchedAt": 1797378492391
   },
   "Hälsingegatan 3, Stockholm, Sweden": {
     "value": {
       "latitude": 59.3415259,
       "longitude": 18.0435034
     },
-    "fetchedAt": 1794742239522
+    "fetchedAt": 1797378661164
   },
   "Örsvängen 10, 174 51 Sundbyberg, Stockholm, Sweden": {
     "value": {
@@ -1714,21 +1714,21 @@
       "latitude": 59.3176616,
       "longitude": 18.0551166
     },
-    "fetchedAt": 1794742199512
+    "fetchedAt": 1797378585171
   },
   "Västmannagatan 54, Stockholm, Sweden": {
     "value": {
       "latitude": 59.3415686,
       "longitude": 18.0479612
     },
-    "fetchedAt": 1794742197048
+    "fetchedAt": 1797378565004
   },
   "Samaritgränd 3, Stockholm, Sweden": {
     "value": {
       "latitude": 59.316459,
       "longitude": 18.0551227
     },
-    "fetchedAt": 1794742195821
+    "fetchedAt": 1797378607877
   },
   "Kärrtorpsplan 14, Stockholm, Sweden": {
     "value": {
@@ -1777,18 +1777,18 @@
       "latitude": 59.3114508,
       "longitude": 18.0749962
     },
-    "fetchedAt": 1794742337034
+    "fetchedAt": 1797378494008
   },
   "St Eriksgatan 84, Stockholm, Sweden": {
     "value": null,
-    "fetchedAt": 1797019543963
+    "fetchedAt": 1797378648055
   },
   "Påfågeln, Stockholm, Sweden": {
     "value": {
       "latitude": 59.3403285,
       "longitude": 18.0374329
     },
-    "fetchedAt": 1794742338253
+    "fetchedAt": 1797378649388
   },
   "Riksdalervägen 2, Stockholm, Sweden": {
     "value": {
@@ -1823,7 +1823,7 @@
       "latitude": 59.3417861,
       "longitude": 18.0477456
     },
-    "fetchedAt": 1794742359323
+    "fetchedAt": 1797378583796
   },
   "Blomstervägen 11A, Stockholm, Sweden": {
     "value": {
@@ -1844,14 +1844,14 @@
       "latitude": 59.3177873,
       "longitude": 18.0528664
     },
-    "fetchedAt": 1794742194651
+    "fetchedAt": 1797378596608
   },
   "Kristinehovsgatan 2, Stockholm, Sweden": {
     "value": {
       "latitude": 59.3182373,
       "longitude": 18.0413768
     },
-    "fetchedAt": 1792143007097
+    "fetchedAt": 1797378659678
   },
   "Tellusgången, Hägersten, Stockholm, Sweden": {
     "value": {
@@ -1969,7 +1969,7 @@
       "latitude": 59.3334111,
       "longitude": 18.0930865
     },
-    "fetchedAt": 1794742341420
+    "fetchedAt": 1797378511424
   },
   "FRYSHUSET, Stockholm, Sweden": {
     "value": {
@@ -2136,7 +2136,7 @@
   },
   "Rum för barn, Kulturhuset, Stockholm, Sweden": {
     "value": null,
-    "fetchedAt": 1797101787398
+    "fetchedAt": 1797378547673
   },
   "Barnhusgatan 12–14, Stockholm, Sweden": {
     "value": {
@@ -2207,7 +2207,7 @@
       "latitude": 59.326875,
       "longitude": 18.0818124
     },
-    "fetchedAt": 1794742320894
+    "fetchedAt": 1797378553299
   },
   "Illerbacken 5, Stockholm, Sweden": {
     "value": {
@@ -2221,7 +2221,7 @@
       "latitude": 59.3170646,
       "longitude": 18.0781301
     },
-    "fetchedAt": 1794742214497
+    "fetchedAt": 1797378573736
   },
   "Surbrunnsgatan 13, Stockholm, Sweden": {
     "value": {
@@ -2298,7 +2298,7 @@
   },
   "Uggleviksgatan 2A, Stockholm, Sweden": {
     "value": null,
-    "fetchedAt": 1797101750642
+    "fetchedAt": 1797378489350
   },
   "A-house, Uggleviksgatan 2A, Stockholm., Stockholm, Sweden": {
     "value": null,
@@ -2377,11 +2377,11 @@
   },
   "Mårtendalsgatan 2, Stockholm, Sweden": {
     "value": null,
-    "fetchedAt": 1797019559772
+    "fetchedAt": 1797378637684
   },
   "Körbärsvägen 9, Stockholm, Sweden": {
     "value": null,
-    "fetchedAt": 1797101811204
+    "fetchedAt": 1797378633625
   },
   "Turegatan 10, Stockholm, Sweden": {
     "value": {
@@ -2737,7 +2737,7 @@
   },
   "Radisson Collection Strand Hotel, Nybrokajen 9, Stockholm, Sweden": {
     "value": null,
-    "fetchedAt": 1797101803780
+    "fetchedAt": 1797378619963
   },
   "The Bar & Lounge, Stockholm, Sweden": {
     "value": {
@@ -3070,7 +3070,7 @@
       "latitude": 59.3314817,
       "longitude": 18.0581849
     },
-    "fetchedAt": 1791369271434
+    "fetchedAt": 1797378544805
   },
   "stgötagatan 12, Stockholm, Sweden": {
     "value": null,
@@ -3238,11 +3238,11 @@
   },
   "Various places in Stockholm, Stockholm, Sweden": {
     "value": null,
-    "fetchedAt": 1797101820576
+    "fetchedAt": 1797378679033
   },
   "Several cinemas in Stockholm, Stockholm, Sweden": {
     "value": null,
-    "fetchedAt": 1797101816790
+    "fetchedAt": 1797378664008
   },
   "142 60 Trångsund, Sweden, Stockholm, Sweden": {
     "value": null,
@@ -3302,14 +3302,14 @@
       "latitude": 59.3346629,
       "longitude": 18.0534616
     },
-    "fetchedAt": 1794742274993
+    "fetchedAt": 1797378572411
   },
   "Eriksgatan 84, Stockholm, Sweden": {
     "value": {
       "latitude": 59.3403831,
       "longitude": 18.0374122
     },
-    "fetchedAt": 1794742266241
+    "fetchedAt": 1797378671801
   },
   "Götgatan 49, Stockholm, Sweden": {
     "value": {
@@ -3363,7 +3363,7 @@
       "latitude": 59.3371302,
       "longitude": 18.0425517
     },
-    "fetchedAt": 1794742293526
+    "fetchedAt": 1797378645098
   },
   "Hagagatan 48, Stockholm, Sweden": {
     "value": {
@@ -3377,7 +3377,7 @@
       "latitude": 59.5184531,
       "longitude": 17.9044731
     },
-    "fetchedAt": 1794742416970
+    "fetchedAt": 1797378551806
   },
   "Borgvägen 1, Stockholm, Sweden": {
     "value": {
@@ -3388,10 +3388,10 @@
   },
   "Slupskjulsvägen 34, Stockholm, Sweden": {
     "value": {
-      "latitude": 59.3267512,
-      "longitude": 18.0843273
+      "latitude": 59.3264894,
+      "longitude": 18.0865827
     },
-    "fetchedAt": 1794742397819
+    "fetchedAt": 1797378646637
   },
   "Brunkebergstorg 6, Stockholm, Sweden": {
     "value": {
@@ -3405,7 +3405,7 @@
       "latitude": 59.33756,
       "longitude": 18.0782378
     },
-    "fetchedAt": 1794742399423
+    "fetchedAt": 1797378658114
   },
   "Söder Mälarstrand Kajplats 19, Stockholm, Sweden": {
     "value": null,
@@ -3427,10 +3427,10 @@
   },
   "Gubbängstorget 117, Stockholm, Sweden": {
     "value": {
-      "latitude": 59.2624592,
-      "longitude": 18.0841689
+      "latitude": 59.2623159,
+      "longitude": 18.0841563
     },
-    "fetchedAt": 1794742201115
+    "fetchedAt": 1797378495286
   },
   "Marcusplatsen 17, Stockholm, Sweden": {
     "value": {
@@ -3488,28 +3488,28 @@
       "latitude": 59.3159445,
       "longitude": 18.0779938
     },
-    "fetchedAt": 1794742346674
+    "fetchedAt": 1797378600902
   },
   "Jakobsbergsgatan 15, Stockholm, Sweden": {
     "value": {
       "latitude": 59.3346391,
       "longitude": 18.0698464
     },
-    "fetchedAt": 1794742287676
+    "fetchedAt": 1797378665517
   },
   "Linnégatan 18, Stockholm, Sweden": {
     "value": {
       "latitude": 59.33756,
       "longitude": 18.0782378
     },
-    "fetchedAt": 1794742390672
+    "fetchedAt": 1797378586722
   },
   "Sturegatan 4, Stockholm, Sweden": {
     "value": {
       "latitude": 59.3365159,
       "longitude": 18.0733723
     },
-    "fetchedAt": 1794742395230
+    "fetchedAt": 1797378594134
   },
   "Jarlsgatan 20, Stockholm, Sweden": {
     "value": {
@@ -3520,14 +3520,14 @@
   },
   "Upsell 545, Stockholm, Sweden": {
     "value": null,
-    "fetchedAt": 1797101817928
+    "fetchedAt": 1797378666975
   },
   "Frihamnsgatan 66, Stockholm, Sweden": {
     "value": {
       "latitude": 59.345517,
       "longitude": 18.130222
     },
-    "fetchedAt": 1794742406750
+    "fetchedAt": 1797378673302
   },
   "111 47, Stockholm, Sweden": {
     "value": {
@@ -3616,7 +3616,7 @@
   },
   "Mässhallen, Münchenbryggeriet, Stockholm, Sweden": {
     "value": null,
-    "fetchedAt": 1797101751920
+    "fetchedAt": 1797378490868
   },
   "Torsgatan 4, Stockholm, Sweden": {
     "value": {
@@ -3722,7 +3722,7 @@
       "latitude": 59.3825302,
       "longitude": 17.8980006
     },
-    "fetchedAt": 1792659352104
+    "fetchedAt": 1797378629154
   },
   "Yxkullsgatan 10, Stockholm, Sweden": {
     "value": {
@@ -4185,7 +4185,7 @@
   },
   "rsta Torg 5, Stockholm, Sweden": {
     "value": null,
-    "fetchedAt": 1797019542364
+    "fetchedAt": 1797378642247
   },
   "Årsta Torg 5, Stockholm, Sweden": {
     "value": {
@@ -4716,7 +4716,7 @@
   },
   "Norrtullsgan 37, Stockholm, Sweden": {
     "value": null,
-    "fetchedAt": 1797019558440
+    "fetchedAt": 1797378623287
   },
   "Norrmalmskyrkan, Stockholm, Sweden": {
     "value": {
@@ -4727,7 +4727,7 @@
   },
   "Fryshuset Klubben, Stockholm, Sweden": {
     "value": null,
-    "fetchedAt": 1797019575793
+    "fetchedAt": 1797378687462
   },
   "Drottning Kristinas väg 51 eller Malvinas väg 9, Stockholm, Sweden": {
     "value": null,
@@ -4739,7 +4739,7 @@
   },
   "Meddelas senare, Stockholm, Sweden": {
     "value": null,
-    "fetchedAt": 1797101822555
+    "fetchedAt": 1797378681849
   },
   "Regeringsgatan 10, Stockholm, Sweden": {
     "value": {
@@ -4783,7 +4783,7 @@
   },
   "Ryssgården, 116 46 Stockholm, Sweden, Stockholm, Sweden": {
     "value": null,
-    "fetchedAt": 1797101805025
+    "fetchedAt": 1797378621811
   },
   "Stockholms Stadsmuseum, Stockholm, Sweden": {
     "value": {
@@ -4923,5 +4923,12 @@
   "Butiken stänger den 31 december och just nu har de 70 % rabatt på allt i butik. Passa på!, Stockholm, Sweden": {
     "value": null,
     "fetchedAt": 1797284844033
+  },
+  "Hornsgatan 66, Stockholm, Sweden": {
+    "value": {
+      "latitude": 59.3186196,
+      "longitude": 18.0595765
+    },
+    "fetchedAt": 1797378543306
   }
 }
