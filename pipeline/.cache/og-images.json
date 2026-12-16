@@ -257,7 +257,7 @@
   },
   "https://judiskamuseet.se": {
     "image": null,
-    "fetchedAt": 1797101825373
+    "fetchedAt": 1797432726061
   },
   "https://stockholm.fotografiska.com/en/exhibitions/lebohang-kganye": {
     "image": "https://cdn.sanity.io/images/2xi539qp/production/ad470735c84b04d12097f410b6d5ecebbc13292c-4000x2666.png?w=1200&q=80",
@@ -1701,7 +1701,7 @@
   },
   "https://www.meetup.com/stockholm-brunch-club/events/314957027/": {
     "image": "https://secure.meetupstatic.com/photos/event/d/b/8/9/600_529676201.jpeg",
-    "fetchedAt": 1791626862878
+    "fetchedAt": 1797432725759
   },
   "https://www.meetup.com/meetup-group-cqgqwmcw/events/316375457/": {
     "image": "https://secure.meetupstatic.com/photos/event/7/6/4/7/600_535950279.jpeg",
@@ -41317,7 +41317,7 @@
   },
   "https://biblioteket.stockholm.se/evenemang/nyfiken-pa-schack-10": {
     "image": "https://biblioteket.stockholm.se/cdn/strapi/large_schack_492870e1e3.jpg",
-    "fetchedAt": 1794830621072
+    "fetchedAt": 1797432731918
   },
   "https://api.visitstockholm.com/api/public-v1/events/0e62a06e-d6fb-401f-b5e1-72fa2e5f2034/": {
     "image": null,
@@ -41405,7 +41405,7 @@
   },
   "https://kulturbiljetter.se/evenemang/9197/de-fyra-%C3%A5rstiderna/": {
     "image": "https://kulturbiljetter.se/storage/4e424001739a463d05f3-thumb2.jpg",
-    "fetchedAt": 1794830603413
+    "fetchedAt": 1797432725066
   },
   "https://kulturhusetstadsteatern.se/bibliotek/bacon-egg-tantalonika": {
     "image": "https://kulturhusetstadsteatern.se/sites/default/files/2026-10/Tantalonikab.jpg",
@@ -41597,7 +41597,7 @@
   },
   "https://kulturbiljetter.se/evenemang/9196/the-four-seasons/": {
     "image": "https://kulturbiljetter.se/storage/4e424001739a463d05f3-thumb2.jpg",
-    "fetchedAt": 1794830604763
+    "fetchedAt": 1797432725249
   },
   "https://biblioteket.stockholm.se/evenemang/fraga-en-psykolog-8": {
     "image": "https://biblioteket.stockholm.se/cdn/strapi/large_Kopia_av_Kopia_av_Bild_evenemang_hemsidan_1_ccc94f6fb7.png",
@@ -41641,7 +41641,7 @@
   },
   "https://kulturbiljetter.se/evenemang/9198/northern-neighbors/": {
     "image": "https://kulturbiljetter.se/storage/5834ac128f0ef83b9174-thumb2.jpg",
-    "fetchedAt": 1794830614929
+    "fetchedAt": 1797432729489
   },
   "https://www.tickster.com/se/sv/events/rr2fwbh5lyp2v9t/2026-12-12/raw-christmas-marten-andersson-viktor-engberg": {
     "image": "https://static.tickster.com/cdn-cgi/image/format=auto,width=960,height=540,fit=scale-down/06/1c0dd377c4406f4fc3cfa4dd1d49e8dd1864db",
@@ -41649,7 +41649,7 @@
   },
   "https://biblioteket.stockholm.se/evenemang/fraga-en-psykolog-9": {
     "image": "https://biblioteket.stockholm.se/cdn/strapi/large_Kopia_av_Kopia_av_Bild_evenemang_hemsidan_1_ccc94f6fb7.png",
-    "fetchedAt": 1794830610923
+    "fetchedAt": 1797432725266
   },
   "https://www.tickster.com/se/sv/events/p08tc4tlr4kvv43/2026-12-10/raw-christmas-isak-jansson-jorgen-sjoberg-mfl": {
     "image": null,
@@ -47513,7 +47513,7 @@
   },
   "https://artportable.com/sv/artexhibitions": {
     "image": null,
-    "fetchedAt": 1797101823750
+    "fetchedAt": 1797432724824
   },
   "https://www.meetup.com/stockholm-pub-crawl/events/316915004/": {
     "image": "https://secure.meetupstatic.com/photos/event/1/4/1/7/600_536405143.jpeg",
@@ -52745,7 +52745,7 @@
   },
   "https://biblioteket.stockholm.se/evenemang/las-for-bruno-14": {
     "image": "https://biblioteket.stockholm.se/cdn/strapi/large_Omslagsbild_foer_laeshund_Bruno_8ca1bb80e6.png",
-    "fetchedAt": 1794830597389
+    "fetchedAt": 1797432725253
   },
   "https://www.meetup.com/popper-deutsch-med-vanner/events/317056827/": {
     "image": "https://secure.meetupstatic.com/photos/event/a/b/8/f/600_534643919.jpeg",
@@ -52853,7 +52853,7 @@
   },
   "https://www.tickster.com/se/sv/events/kvhzr8u3wjynn79/2026-12-16/dubbelmusik-schubertfest": {
     "image": "https://static.tickster.com/cdn-cgi/image/format=auto,width=960,height=540,fit=scale-down/fa/5f5d108a5527bf3cd5819adfc431996a840ef9",
-    "fetchedAt": 1794830611052
+    "fetchedAt": 1797432724930
   },
   "https://secure.tickster.com/kvhzr8u3wjynn79": {
     "image": null,
@@ -52861,7 +52861,7 @@
   },
   "https://biblioteket.stockholm.se/evenemang/silent-book-club-29": {
     "image": "https://biblioteket.stockholm.se/cdn/strapi/large_Boktipsfika_hemsidan_1200x630_1dd7e6973e.jpg",
-    "fetchedAt": 1794830614791
+    "fetchedAt": 1797432729083
   },
   "https://www.ticketmaster.se/event/kyle-gordons-history-of-music-biljetter/1784964563": {
     "image": null,
@@ -52881,15 +52881,15 @@
   },
   "https://biblioteket.stockholm.se/evenemang/silent-book-club-28": {
     "image": "https://biblioteket.stockholm.se/cdn/strapi/large_Boktipsfika_hemsidan_1200x630_1dd7e6973e.jpg",
-    "fetchedAt": 1794830620405
+    "fetchedAt": 1797432731796
   },
   "https://secure.tickster.com/bj7k9f5epay6dm1": {
     "image": null,
     "fetchedAt": 1795784862536
   },
   "https://www.instagram.com/p/DfokIRzOM-_/": {
-    "image": "https://scontent-ord5-2.cdninstagram.com/v/t51.82787-15/892986635_18027811919868889_1591166227192298823_n.jpg?stp=c243.0.729.729a_dst-jpg_e35_s640x640_tt6&_nc_cat=102&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiRkVFRC5iZXN0X2ltYWdlX3VybGdlbi5DMyJ9&_nc_ohc=AMaUVsgLtlUQ7kNvwH3zsQ4&_nc_oc=Adq9d-SqafAAcxiQ_vSdP5lyOehXZgGEKgRHYZgps7mwMXJHw2qc9c45ugm1X07HOmQ&_nc_zt=23&_nc_ht=scontent-ord5-2.cdninstagram.com&_nc_gid=2eYmvBk_qXwJBAATitc9-w&_nc_ss=7c689&_nc_ct=RQosPBUKFQIAAAA&oh=00_AQQwibsFlqmClB3EytefphJLyyPHalYTpX_61WxfiT3Fcg&oe=6B00C290",
-    "fetchedAt": 1794834869252
+    "image": "https://scontent-lga3-2.cdninstagram.com/v/t51.82787-15/892986635_18027811919868889_1591166227192298823_n.jpg?stp=c243.0.729.729a_dst-jpg_e35_s640x640_tt6&_nc_cat=102&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiRkVFRC5iZXN0X2ltYWdlX3VybGdlbi5DMyJ9&_nc_ohc=IiBdBvgSPVYQ7kNvwEE-GKW&_nc_oc=AdoGOgtRqOsQvMpDcawiNmcx0cJlhvzQAVjKOozHJ_F8W2jqOrj_A7MfG2QxO2tcBAw&_nc_zt=23&_nc_ht=scontent-lga3-2.cdninstagram.com&_nc_gid=_h74rFKrxsPhXPsLO0Yo2Q&_nc_ss=7c389&_nc_ct=FQQlAhUKLDwVChUCAAAA&oh=00_AQWJ7WyBsL9JJvBQo_6mAQSNQqTaQWR-tIS1vqCwwVYbWQ&oe=6B2887D0",
+    "fetchedAt": 1797432724991
   },
   "https://www.instagram.com/p/DX8nHpYMKnX/": {
     "image": "https://scontent-ord5-2.cdninstagram.com/v/t51.82787-15/684836967_18412727779194949_6391299878781987336_n.jpg?stp=c270.0.810.810a_dst-jpg_e35_s640x640_tt6&_nc_cat=102&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiRkVFRC5iZXN0X2ltYWdlX3VybGdlbi5DMyJ9&_nc_ohc=m6BZ3nJpd5sQ7kNvwEQjjo7&_nc_oc=AdoYVWjUFW_t8x0aEF0THc56A0L_WSTHfBOsAE_Hyp7uBfb93eWhbf2nDfC7emCLYyw&_nc_zt=23&_nc_ht=scontent-ord5-2.cdninstagram.com&_nc_gid=-gPqVgnciNTmi-6ryoOuaQ&_nc_ss=7c689&_nc_ct=RQosPBUKFQIAAAA&oh=00_AQReKE8tjg1mRSO3A60QNZ-Cl5VTAAKvVKQK_aoVR-5EVw&oe=6B00EBB5",
@@ -52908,12 +52908,12 @@
     "fetchedAt": 1794834869419
   },
   "https://www.instagram.com/p/DfowvliNqy9/": {
-    "image": "https://scontent-ord5-2.cdninstagram.com/v/t51.82787-15/899463636_17996391846058167_3704622285551424883_n.jpg?stp=c331.0.993.993a_dst-jpg_e35_s640x640_tt6&_nc_cat=108&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiRkVFRC5iZXN0X2ltYWdlX3VybGdlbi5DMyJ9&_nc_ohc=MaN20F6I9hIQ7kNvwEt1Ged&_nc_oc=AdqDh02WsgHkfG7ctMCZWACz1oJjnx-zE7Q3jjZrxL-9Og3dtzmujrxvTE63zIz6McA&_nc_zt=23&_nc_ht=scontent-ord5-2.cdninstagram.com&_nc_gid=MFGwkIrOAHBWV6mk72HCng&_nc_ss=7c689&_nc_ct=RQosPBUKFQIAAAA&oh=00_AQRh-TxCT6PulIugUSi9OehvGcYmitB2oY4kfo64CZ-Etg&oe=6B00CC66",
-    "fetchedAt": 1794834869425
+    "image": "https://scontent-lga3-2.cdninstagram.com/v/t51.82787-15/899463636_17996391846058167_3704622285551424883_n.jpg?stp=c331.0.993.993a_dst-jpg_e35_s640x640_tt6&_nc_cat=108&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiRkVFRC5iZXN0X2ltYWdlX3VybGdlbi5DMyJ9&_nc_ohc=XHaGhBqjlDwQ7kNvwHG21QU&_nc_oc=Ado-Myn9Cs1oZAfEGh5k-UWgbdB68N3YhB4uIeDctg2P1cIp9CY_LmEt2Tgw-qhXBZ8&_nc_zt=23&_nc_ht=scontent-lga3-2.cdninstagram.com&_nc_gid=jsUpw2q2q2GR60u8-1wOCw&_nc_ss=7c389&_nc_ct=FQQlAhUKLDwVChUCAAAA&oh=00_AQW4HgsERYskdbQ6NIYrO80pYGn00TXqn8CKWfWRAtsk7Q&oe=6B2891A6",
+    "fetchedAt": 1797432725060
   },
   "https://www.instagram.com/p/DfpCOntNygq/": {
-    "image": "https://scontent-ord5-2.cdninstagram.com/v/t51.82787-15/903838687_17996408991058167_2841473514023604250_n.jpg?stp=c331.0.993.993a_dst-jpg_e35_s640x640_tt6&_nc_cat=110&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiRkVFRC5iZXN0X2ltYWdlX3VybGdlbi5DMyJ9&_nc_ohc=eDj_wtG5llcQ7kNvwEmzIuw&_nc_oc=AdpnDrlvlB4-tz5P4ohwsgPcKTMFwVvzGz2moocQJY38Yn0B02MngE4hfe5lBXYBQJk&_nc_zt=23&_nc_ht=scontent-ord5-2.cdninstagram.com&_nc_gid=avu_r6OOjxvjAEIY8sAwEQ&_nc_ss=7c689&_nc_ct=RQosPBUKFQIAAAA&oh=00_AQQam04a9DY_MyQjDM45LIM0DkYVrcP2BHGFM9M-sWkhKw&oe=6B00C2F9",
-    "fetchedAt": 1794834869437
+    "image": "https://scontent-lga3-3.cdninstagram.com/v/t51.82787-15/903838687_17996408991058167_2841473514023604250_n.jpg?stp=c331.0.993.993a_dst-jpg_e35_s640x640_tt6&_nc_cat=110&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiRkVFRC5iZXN0X2ltYWdlX3VybGdlbi5DMyJ9&_nc_ohc=WW_hhlZo3d8Q7kNvwG0xqem&_nc_oc=AdqMcvRlvRJPEDcG3RztfU63kXeTOuC5TcPXFD8ngt849Lb1rt2MM3GBahhWRd3BprA&_nc_zt=23&_nc_ht=scontent-lga3-3.cdninstagram.com&_nc_gid=3t2fiNBV5EWHfXyJoyjHoQ&_nc_ss=7c789&_nc_ct=FQQlAhUKLDwVChUCAAAA&oh=00_AQU-fkpGf4R1Tenz2FFMXPrqPthSMJi80KiOLxd3iPGrEQ&oe=6B288839",
+    "fetchedAt": 1797432725077
   },
   "https://www.instagram.com/p/DJgt4p3MTcQ/": {
     "image": "https://scontent-ord5-1.cdninstagram.com/v/t51.75761-15/496819114_18505195102025872_7553527756602546226_n.jpg?stp=c288.0.864.864a_dst-jpg_e35_s640x640_tt6&_nc_cat=107&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiQ0FST1VTRUxfSVRFTS5iZXN0X2ltYWdlX3VybGdlbi5DMyJ9&_nc_ohc=cApc-LpQ_6MQ7kNvwGQZezk&_nc_oc=Adq7R83SNNwL3uGqn6ZPjUNCBzkTA26BZbzl6aIlIr7rtAfxjKPXV5ahDb4IFWUg-ao&_nc_zt=23&_nc_ht=scontent-ord5-1.cdninstagram.com&_nc_gid=z2PkUa43vNaGoF53yXNZrQ&_nc_ss=7c689&_nc_ct=RQosPBUKFQIAAAA&oh=00_AQR2Cv_aKF0u5SAAiMf5f_Bpa-Y9mJkSk0LAAFMCF0z-Ag&oe=6B00B9A8",
@@ -64090,5 +64090,573 @@
   "https://biblioteket.stockholm.se/evenemang/sprakcafe-pa-svenska-2040": {
     "image": "https://biblioteket.stockholm.se/cdn/strapi//large_Sprakcafe_3c363be1ac.jpg",
     "fetchedAt": 1797378748108
+  },
+  "https://www.meetup.com/outinsthlm/events/317190057/": {
+    "image": "https://secure.meetupstatic.com/photos/event/d/f/e/b/600_531477323.jpeg",
+    "fetchedAt": 1797432724829
+  },
+  "https://www.meetup.com/bookedsthlm/events/317440050/": {
+    "image": "https://secure.meetupstatic.com/photos/event/3/6/0/5/600_536533829.jpeg",
+    "fetchedAt": 1797432725018
+  },
+  "https://www.tickster.com/se/sv/events/170l04mljua01gk/2027-04-21/livet-som-hund-pa-vikingatiden": {
+    "image": "https://static.tickster.com/cdn-cgi/image/format=auto,width=960,height=540,fit=scale-down/30/d3b79439679d7b643f0c834dcd922d77b263ad",
+    "fetchedAt": 1797432725456
+  },
+  "https://biblioteket.stockholm.se/evenemang/kreativ-torsdag-74": {
+    "image": "https://biblioteket.stockholm.se/cdn/strapi/large_Kreativ_tors_c80deee7c2.png",
+    "fetchedAt": 1797432725458
+  },
+  "https://biblioteket.stockholm.se/evenemang/jullov-i-ateljen-5": {
+    "image": "https://biblioteket.stockholm.se/cdn/strapi/large_Kopia_av_Jullov_webbpuff_1200x630_a9739b58da.png",
+    "fetchedAt": 1797432725467
+  },
+  "https://www.tickster.com/se/sv/events/f4x92vh2kujrhjd/2027-04-21/21-4-holybrune-debaser-strand": {
+    "image": "https://static.tickster.com/cdn-cgi/image/format=auto,width=960,height=540,fit=scale-down/f3/5b8d5c3a1c3e38d58505f63fb1d2c3b8f0ffb2",
+    "fetchedAt": 1797432725498
+  },
+  "https://biblioteket.stockholm.se/evenemang/kreativ-timme-for-3-6-ar-25": {
+    "image": "https://biblioteket.stockholm.se/cdn/strapi//large_Kreativ_eftermiddag_3_6_ar_ede63ba1e5.png",
+    "fetchedAt": 1797432725584
+  },
+  "https://biblioteket.stockholm.se/evenemang/hoglasning-for-familjer-41": {
+    "image": "https://biblioteket.stockholm.se/cdn/strapi/large_Hoeglaesning_1_dafb6d607c.png",
+    "fetchedAt": 1797432725603
+  },
+  "https://www.meetup.com/stockholm-fika-group/events/317836505/": {
+    "image": "https://www.meetup.com/images/fallbacks/redesign/group-cover-4-wide.jpeg",
+    "fetchedAt": 1797432725719
+  },
+  "https://biblioteket.stockholm.se/evenemang/jullovstavling-skapa-vart-nya-bokmarke-1": {
+    "image": "https://biblioteket.stockholm.se/cdn/strapi/large_juletbokmaerkstaevling_8139d8bda8.png",
+    "fetchedAt": 1797432725841
+  },
+  "https://biblioteket.stockholm.se/evenemang/basta-biblioteksklubben-75": {
+    "image": "https://biblioteket.stockholm.se/cdn/strapi/large_Kopia_av_Bild_evenemang_hemsidan_81_0fc4a36444.png",
+    "fetchedAt": 1797432725937
+  },
+  "https://biblioteket.stockholm.se/evenemang/tipspromenad-med-jultema-1": {
+    "image": "https://biblioteket.stockholm.se/cdn/strapi/large_Kopia_av_Bild_evenemang_hemsidan_79_29246f0659.png",
+    "fetchedAt": 1797432725953
+  },
+  "https://biblioteket.stockholm.se/evenemang/radgivning-om-psykisk-halsa-26": {
+    "image": "https://biblioteket.stockholm.se/cdn/strapi/large_Kopia_av_Bild_evenemang_hemsidan_80_e72554bab1.png",
+    "fetchedAt": 1797432725978
+  },
+  "https://www.meetup.com/intercambio/events/317014340/": {
+    "image": "https://secure.meetupstatic.com/photos/event/4/e/9/f/600_525500127.jpeg",
+    "fetchedAt": 1797432725985
+  },
+  "https://biblioteket.stockholm.se/evenemang/jullov-i-ateljen-1": {
+    "image": "https://biblioteket.stockholm.se/cdn/strapi/large_Kopia_av_Jullov_webbpuff_1200x630_a9739b58da.png",
+    "fetchedAt": 1797432726040
+  },
+  "https://kulturhusetstadsteatern.se/bibliotek/cloud-hotel-john-anderssons-serier-pa-engelska": {
+    "image": "https://kulturhusetstadsteatern.se/sites/default/files/2026-12/7526479e-f8f5-4930-bc2a-bd36d4b040cd%20%282%29.jpeg",
+    "fetchedAt": 1797432726427
+  },
+  "https://biblioteket.stockholm.se/evenemang/jullov-i-ateljen-6": {
+    "image": "https://biblioteket.stockholm.se/cdn/strapi/large_Kopia_av_Jullov_webbpuff_1200x630_a9739b58da.png",
+    "fetchedAt": 1797432726446
+  },
+  "https://biblioteket.stockholm.se/evenemang/extraoppet-for-familjer-med-npf-217": {
+    "image": "https://biblioteket.stockholm.se/cdn/strapi//large_6b818c33_9b51_4ffc_abe0_e8fc49b6d774_ae06eeb514.png",
+    "fetchedAt": 1797432726562
+  },
+  "https://secure.tickster.com/170l04mljua01gk": {
+    "image": null,
+    "fetchedAt": 1797432726564
+  },
+  "https://biblioteket.stockholm.se/evenemang/familjelordag-115": {
+    "image": "https://biblioteket.stockholm.se/cdn/strapi/large_Familjeloerdag_eb9ca0daee.jpg",
+    "fetchedAt": 1797432726638
+  },
+  "https://biblioteket.stockholm.se/evenemang/jullov-i-ateljen-2": {
+    "image": "https://biblioteket.stockholm.se/cdn/strapi/large_Kopia_av_Jullov_webbpuff_1200x630_a9739b58da.png",
+    "fetchedAt": 1797432726648
+  },
+  "https://biblioteket.stockholm.se/evenemang/sagolasning-17": {
+    "image": "https://biblioteket.stockholm.se/cdn/strapi/large_Kopia_av_Bild_evenemang_hemsidan_82_4fd7c70c07.png",
+    "fetchedAt": 1797432726954
+  },
+  "https://biljett.debaser.se/f4x92vh2kujrhjd": {
+    "image": null,
+    "fetchedAt": 1797432727022
+  },
+  "https://kulturhusetstadsteatern.se/bio/minotaur": {
+    "image": "https://kulturhusetstadsteatern.se/sites/default/files/2026-12/minotaur_1440x2057px.jpg",
+    "fetchedAt": 1797432727207
+  },
+  "https://biblioteket.stockholm.se/evenemang/basta-biblioteksklubben-67": {
+    "image": "https://biblioteket.stockholm.se/cdn/strapi/large_Kopia_av_Bild_evenemang_hemsidan_81_0fc4a36444.png",
+    "fetchedAt": 1797432727562
+  },
+  "https://biblioteket.stockholm.se/evenemang/sagostund-pa-svenska-39": {
+    "image": "https://biblioteket.stockholm.se/cdn/strapi//large_Sagostund_foer_familjer_SVENSKA_ba168c97c5.jpg",
+    "fetchedAt": 1797432727564
+  },
+  "https://biblioteket.stockholm.se/evenemang/rimma-ramsa-lasa-13": {
+    "image": "https://biblioteket.stockholm.se/cdn/strapi//large_bebis_a06b0ed87e.png",
+    "fetchedAt": 1797432727606
+  },
+  "https://biblioteket.stockholm.se/evenemang/kreativ-timme-for-3-6-ar-21": {
+    "image": "https://biblioteket.stockholm.se/cdn/strapi//large_Kreativ_eftermiddag_3_6_ar_ede63ba1e5.png",
+    "fetchedAt": 1797432727663
+  },
+  "https://biblioteket.stockholm.se/evenemang/fraga-en-psykolog-10": {
+    "image": "https://biblioteket.stockholm.se/cdn/strapi/large_Kopia_av_Bild_evenemang_hemsidan_80_90f2fc8a41.png",
+    "fetchedAt": 1797432727664
+  },
+  "https://biblioteket.stockholm.se/evenemang/prova-pa-rollspel-58": {
+    "image": "https://biblioteket.stockholm.se/cdn/strapi//large_prova_rollspel_36efe2e0df.png",
+    "fetchedAt": 1797432727709
+  },
+  "https://biblioteket.stockholm.se/evenemang/hoglasning-for-familjer-39": {
+    "image": "https://biblioteket.stockholm.se/cdn/strapi/large_Hoeglaesning_1_dafb6d607c.png",
+    "fetchedAt": 1797432727773
+  },
+  "https://biblioteket.stockholm.se/evenemang/en-hyllning-till-bob-dylans-musik-och-texter-1": {
+    "image": "https://biblioteket.stockholm.se/cdn/strapi/large_Dylan_hemsidan_110bfe677c.png",
+    "fetchedAt": 1797432727788
+  },
+  "https://biblioteket.stockholm.se/evenemang/sagostund-pa-finska-tarinan-aika-suomeksi-7": {
+    "image": "https://biblioteket.stockholm.se/cdn/strapi//large_Sagostund_foer_familjer_FINSKA_0bda1fb06f.jpg",
+    "fetchedAt": 1797432727847
+  },
+  "https://biblioteket.stockholm.se/evenemang/hoglasning-114": {
+    "image": "https://biblioteket.stockholm.se/cdn/strapi/large_Kopia_av_Bild_evenemang_hemsidan_83_3f4b7bde54.png",
+    "fetchedAt": 1797432727907
+  },
+  "https://biblioteket.stockholm.se/evenemang/sprakcafe-pa-finska-1": {
+    "image": "https://biblioteket.stockholm.se/cdn/strapi/large_Finskt_sprakcafe_2c4f531b9f.png",
+    "fetchedAt": 1797432727924
+  },
+  "https://biblioteket.stockholm.se/evenemang/basta-biblioteksklubben-68": {
+    "image": "https://biblioteket.stockholm.se/cdn/strapi/large_Kopia_av_Bild_evenemang_hemsidan_81_0fc4a36444.png",
+    "fetchedAt": 1797432727997
+  },
+  "https://biblioteket.stockholm.se/evenemang/syjunta-pa-bibblan-11": {
+    "image": "https://biblioteket.stockholm.se/cdn/strapi/large_syjunta_VT_27strapi_34e3580e68.png",
+    "fetchedAt": 1797432728003
+  },
+  "https://kulturhusetstadsteatern.se/bio/carlo-acutis-millennial-saint": {
+    "image": "https://kulturhusetstadsteatern.se/sites/default/files/2026-12/Carlo%20Acutis_A3_utan%20dike_webb.jpg",
+    "fetchedAt": 1797432728102
+  },
+  "https://biblioteket.stockholm.se/evenemang/fraga-en-psykolog-11": {
+    "image": "https://biblioteket.stockholm.se/cdn/strapi/large_Kopia_av_Bild_evenemang_hemsidan_80_90f2fc8a41.png",
+    "fetchedAt": 1797432728140
+  },
+  "https://biblioteket.stockholm.se/evenemang/sagolasning-19": {
+    "image": "https://biblioteket.stockholm.se/cdn/strapi/large_Kopia_av_Bild_evenemang_hemsidan_82_4fd7c70c07.png",
+    "fetchedAt": 1797432728141
+  },
+  "https://biblioteket.stockholm.se/evenemang/hoglasning-for-familjer-40": {
+    "image": "https://biblioteket.stockholm.se/cdn/strapi/large_Hoeglaesning_1_dafb6d607c.png",
+    "fetchedAt": 1797432728202
+  },
+  "https://biblioteket.stockholm.se/evenemang/bokklubben-latta-tyngden-34": {
+    "image": "https://biblioteket.stockholm.se/cdn/strapi//large_Bild_av_Keren_Socadjo_4630751b41.png",
+    "fetchedAt": 1797432728233
+  },
+  "https://biblioteket.stockholm.se/evenemang/boktips-for-foraldralediga-27": {
+    "image": "https://biblioteket.stockholm.se/cdn/strapi//large_2_fe6ca4824e.png",
+    "fetchedAt": 1797432728261
+  },
+  "https://biblioteket.stockholm.se/evenemang/hoglasning-115": {
+    "image": "https://biblioteket.stockholm.se/cdn/strapi/large_Kopia_av_Bild_evenemang_hemsidan_83_3f4b7bde54.png",
+    "fetchedAt": 1797432728323
+  },
+  "https://biblioteket.stockholm.se/evenemang/sagostund-pa-persiska-med-baharan-kazemi-10": {
+    "image": "https://biblioteket.stockholm.se/cdn/strapi/large_Baharan_2_9422b0b3e8.jpg",
+    "fetchedAt": 1797432728368
+  },
+  "https://biblioteket.stockholm.se/evenemang/sagolasning-20": {
+    "image": "https://biblioteket.stockholm.se/cdn/strapi/large_Kopia_av_Bild_evenemang_hemsidan_82_4fd7c70c07.png",
+    "fetchedAt": 1797432728404
+  },
+  "https://kulturbiljetter.se/evenemang/9379/first-date-the-musical/": {
+    "image": "https://kulturbiljetter.se/storage/eb37b52e9a5434249186-thumb2.png",
+    "fetchedAt": 1797432728450
+  },
+  "https://biblioteket.stockholm.se/evenemang/rimma-ramsa-lasa-14": {
+    "image": "https://biblioteket.stockholm.se/cdn/strapi//large_bebis_a06b0ed87e.png",
+    "fetchedAt": 1797432728470
+  },
+  "https://biblioteket.stockholm.se/evenemang/hoglasning-116": {
+    "image": "https://biblioteket.stockholm.se/cdn/strapi/large_Kopia_av_Bild_evenemang_hemsidan_83_3f4b7bde54.png",
+    "fetchedAt": 1797432728646
+  },
+  "https://kulturbiljetter.se/evenemang/9378/patrik/": {
+    "image": "https://kulturbiljetter.se/storage/bc934556ee93f1445d3f-thumb2.jpg",
+    "fetchedAt": 1797432728795
+  },
+  "https://kulturbiljetter.se/varukorg/9379/43170/first-date-the-musical/": {
+    "image": null,
+    "fetchedAt": 1797432728799
+  },
+  "https://kulturbiljetter.se/varukorg/9379/43172/first-date-the-musical/": {
+    "image": null,
+    "fetchedAt": 1797432728801
+  },
+  "https://biblioteket.stockholm.se/evenemang/jullov-i-ateljen-7": {
+    "image": "https://biblioteket.stockholm.se/cdn/strapi/large_Kopia_av_Jullov_webbpuff_1200x630_a9739b58da.png",
+    "fetchedAt": 1797432728870
+  },
+  "https://biblioteket.stockholm.se/evenemang/familjelordag-116": {
+    "image": "https://biblioteket.stockholm.se/cdn/strapi/large_Familjeloerdag_eb9ca0daee.jpg",
+    "fetchedAt": 1797432728880
+  },
+  "https://kulturbiljetter.se/varukorg/9378/43163/patrik/": {
+    "image": null,
+    "fetchedAt": 1797432728963
+  },
+  "https://biblioteket.stockholm.se/evenemang/hoglasning-113": {
+    "image": "https://biblioteket.stockholm.se/cdn/strapi/large_Kopia_av_Bild_evenemang_hemsidan_83_3f4b7bde54.png",
+    "fetchedAt": 1797432728980
+  },
+  "https://biblioteket.stockholm.se/evenemang/sagolasning-18": {
+    "image": "https://biblioteket.stockholm.se/cdn/strapi/large_Kopia_av_Bild_evenemang_hemsidan_82_4fd7c70c07.png",
+    "fetchedAt": 1797432728989
+  },
+  "https://kulturbiljetter.se/varukorg/9378/43164/patrik/": {
+    "image": null,
+    "fetchedAt": 1797432728991
+  },
+  "https://biblioteket.stockholm.se/evenemang/basta-biblioteksklubben-70": {
+    "image": "https://biblioteket.stockholm.se/cdn/strapi/large_Kopia_av_Bild_evenemang_hemsidan_81_0fc4a36444.png",
+    "fetchedAt": 1797432729002
+  },
+  "https://biblioteket.stockholm.se/evenemang/syjunta-pa-bibblan-12": {
+    "image": "https://biblioteket.stockholm.se/cdn/strapi/large_syjunta_VT_27strapi_34e3580e68.png",
+    "fetchedAt": 1797432729018
+  },
+  "https://biblioteket.stockholm.se/evenemang/radgivning-om-psykisk-halsa-21": {
+    "image": "https://biblioteket.stockholm.se/cdn/strapi/large_Kopia_av_Bild_evenemang_hemsidan_80_e72554bab1.png",
+    "fetchedAt": 1797432729027
+  },
+  "https://kulturbiljetter.se/varukorg/9379/43171/first-date-the-musical/": {
+    "image": null,
+    "fetchedAt": 1797432729136
+  },
+  "https://biblioteket.stockholm.se/evenemang/sagolasning-21": {
+    "image": "https://biblioteket.stockholm.se/cdn/strapi/large_Kopia_av_Bild_evenemang_hemsidan_82_4fd7c70c07.png",
+    "fetchedAt": 1797432729174
+  },
+  "https://kulturbiljetter.se/varukorg/9379/43173/first-date-the-musical/": {
+    "image": null,
+    "fetchedAt": 1797432729255
+  },
+  "https://www.ticketmaster.se/event/hagar-malin-hellkvist-sellen-driv-hunger-biljetter/1657259951": {
+    "image": null,
+    "fetchedAt": 1797432729267
+  },
+  "https://biblioteket.stockholm.se/evenemang/sangstund-for-0-2-ar-7": {
+    "image": "https://biblioteket.stockholm.se/cdn/strapi//large_Sang_och_saga_0_2_ar_42414bdb97.jpg",
+    "fetchedAt": 1797432729271
+  },
+  "https://biblioteket.stockholm.se/evenemang/kreativ-torsdag-75": {
+    "image": "https://biblioteket.stockholm.se/cdn/strapi/large_Kreativ_tors_c80deee7c2.png",
+    "fetchedAt": 1797432729276
+  },
+  "https://biblioteket.stockholm.se/evenemang/hoglasning-for-familjer-42": {
+    "image": "https://biblioteket.stockholm.se/cdn/strapi/large_Hoeglaesning_1_dafb6d607c.png",
+    "fetchedAt": 1797432729277
+  },
+  "https://biblioteket.stockholm.se/evenemang/bokklubben-latta-tyngden-35": {
+    "image": "https://biblioteket.stockholm.se/cdn/strapi//large_Bild_av_Keren_Socadjo_4630751b41.png",
+    "fetchedAt": 1797432729293
+  },
+  "https://www.ticketmaster.se/event/hagar-malin-hellkvist-sellen-driv-hunger-biljetter/999635666": {
+    "image": null,
+    "fetchedAt": 1797432729294
+  },
+  "https://kulturbiljetter.se/varukorg/9379/43174/first-date-the-musical/": {
+    "image": null,
+    "fetchedAt": 1797432729336
+  },
+  "https://biblioteket.stockholm.se/evenemang/hoglasning-117": {
+    "image": "https://biblioteket.stockholm.se/cdn/strapi/large_Kopia_av_Bild_evenemang_hemsidan_83_3f4b7bde54.png",
+    "fetchedAt": 1797432729391
+  },
+  "https://www.ticketmaster.se/event/hagar-malin-hellkvist-sellen-driv-hunger-biljetter/1089392822": {
+    "image": null,
+    "fetchedAt": 1797432729467
+  },
+  "https://kulturbiljetter.se/varukorg/9378/43165/patrik/": {
+    "image": null,
+    "fetchedAt": 1797432729497
+  },
+  "https://biblioteket.stockholm.se/evenemang/kreativ-timme-for-3-6-ar-23": {
+    "image": "https://biblioteket.stockholm.se/cdn/strapi//large_Kreativ_eftermiddag_3_6_ar_ede63ba1e5.png",
+    "fetchedAt": 1797432729500
+  },
+  "https://kulturbiljetter.se/varukorg/9377/43184/s%C3%A5-mycket-blommor/": {
+    "image": null,
+    "fetchedAt": 1797432729517
+  },
+  "https://kulturbiljetter.se/varukorg/9378/43166/patrik/": {
+    "image": null,
+    "fetchedAt": 1797432729526
+  },
+  "https://biblioteket.stockholm.se/evenemang/basta-biblioteksklubben-71": {
+    "image": "https://biblioteket.stockholm.se/cdn/strapi/large_Kopia_av_Bild_evenemang_hemsidan_81_0fc4a36444.png",
+    "fetchedAt": 1797432729644
+  },
+  "https://biblioteket.stockholm.se/evenemang/radgivning-om-psykisk-halsa-22": {
+    "image": "https://biblioteket.stockholm.se/cdn/strapi/large_Kopia_av_Bild_evenemang_hemsidan_80_e72554bab1.png",
+    "fetchedAt": 1797432729651
+  },
+  "https://biblioteket.stockholm.se/evenemang/art-lounge-mala-livet-3": {
+    "image": "https://biblioteket.stockholm.se/cdn/strapi/large_Unn_testar_c8d29c49a8.png",
+    "fetchedAt": 1797432729716
+  },
+  "https://kulturbiljetter.se/varukorg/9377/43185/s%C3%A5-mycket-blommor/": {
+    "image": null,
+    "fetchedAt": 1797432729722
+  },
+  "https://biblioteket.stockholm.se/evenemang/poesitraffar-om-sonja-akesson-1": {
+    "image": "https://biblioteket.stockholm.se/cdn/strapi/large_poesi_5_afaa8826ef.png",
+    "fetchedAt": 1797432729763
+  },
+  "https://biblioteket.stockholm.se/evenemang/hoglasning-for-familjer-43": {
+    "image": "https://biblioteket.stockholm.se/cdn/strapi/large_Hoeglaesning_1_dafb6d607c.png",
+    "fetchedAt": 1797432729771
+  },
+  "https://biblioteket.stockholm.se/evenemang/kreativ-torsdag-76": {
+    "image": "https://biblioteket.stockholm.se/cdn/strapi/large_Kreativ_tors_c80deee7c2.png",
+    "fetchedAt": 1797432729793
+  },
+  "https://biblioteket.stockholm.se/evenemang/hoglasning-118": {
+    "image": "https://biblioteket.stockholm.se/cdn/strapi/large_Kopia_av_Bild_evenemang_hemsidan_83_3f4b7bde54.png",
+    "fetchedAt": 1797432729801
+  },
+  "https://biblioteket.stockholm.se/evenemang/radgivning-om-psykisk-halsa-23": {
+    "image": "https://biblioteket.stockholm.se/cdn/strapi/large_Kopia_av_Bild_evenemang_hemsidan_80_e72554bab1.png",
+    "fetchedAt": 1797432729806
+  },
+  "https://biblioteket.stockholm.se/evenemang/basta-biblioteksklubben-72": {
+    "image": "https://biblioteket.stockholm.se/cdn/strapi/large_Kopia_av_Bild_evenemang_hemsidan_81_0fc4a36444.png",
+    "fetchedAt": 1797432729874
+  },
+  "https://biblioteket.stockholm.se/evenemang/syjunta-pa-bibblan-13": {
+    "image": "https://biblioteket.stockholm.se/cdn/strapi/large_syjunta_VT_27strapi_34e3580e68.png",
+    "fetchedAt": 1797432729933
+  },
+  "https://biblioteket.stockholm.se/evenemang/stickbio-2": {
+    "image": "https://biblioteket.stockholm.se/cdn/strapi/large_Stickbio_Webbpuff_8319cf7288.png",
+    "fetchedAt": 1797432729960
+  },
+  "https://biblioteket.stockholm.se/evenemang/hoglasning-for-familjer-44": {
+    "image": "https://biblioteket.stockholm.se/cdn/strapi/large_Hoeglaesning_1_dafb6d607c.png",
+    "fetchedAt": 1797432729980
+  },
+  "https://biblioteket.stockholm.se/evenemang/boktips-for-foraldralediga-28": {
+    "image": "https://biblioteket.stockholm.se/cdn/strapi//large_2_fe6ca4824e.png",
+    "fetchedAt": 1797432729981
+  },
+  "https://biblioteket.stockholm.se/evenemang/kreativ-torsdag-77": {
+    "image": "https://biblioteket.stockholm.se/cdn/strapi/large_Kreativ_tors_c80deee7c2.png",
+    "fetchedAt": 1797432729988
+  },
+  "https://www.ticketmaster.se/event/ccap-armin-hokmi-double-bill-biljetter/1284585169": {
+    "image": null,
+    "fetchedAt": 1797432730004
+  },
+  "https://biblioteket.stockholm.se/evenemang/prova-pa-rollspel-59": {
+    "image": "https://biblioteket.stockholm.se/cdn/strapi//large_prova_rollspel_36efe2e0df.png",
+    "fetchedAt": 1797432730013
+  },
+  "https://www.ticketmaster.se/event/ccap-armin-hokmi-double-bill-biljetter/1859348900": {
+    "image": null,
+    "fetchedAt": 1797432730064
+  },
+  "https://biblioteket.stockholm.se/evenemang/hoglasning-119": {
+    "image": "https://biblioteket.stockholm.se/cdn/strapi/large_Kopia_av_Bild_evenemang_hemsidan_83_3f4b7bde54.png",
+    "fetchedAt": 1797432730065
+  },
+  "https://biblioteket.stockholm.se/evenemang/drottningdomet-rollspel-for-tjejer-ickebinara-12": {
+    "image": "https://biblioteket.stockholm.se/cdn/strapi//large_Drottningdoemet_evenemang_hemsidan_14549b7183.png",
+    "fetchedAt": 1797432730076
+  },
+  "https://kulturhusetstadsteatern.se/barn-ung/broderna-lindgren-2": {
+    "image": "https://kulturhusetstadsteatern.se/sites/default/files/2026-12/Br%C3%B6derna%20Lindgren_press.jpg",
+    "fetchedAt": 1797432730146
+  },
+  "https://biblioteket.stockholm.se/evenemang/sagolasning-24": {
+    "image": "https://biblioteket.stockholm.se/cdn/strapi/large_Kopia_av_Bild_evenemang_hemsidan_82_4fd7c70c07.png",
+    "fetchedAt": 1797432730182
+  },
+  "https://biblioteket.stockholm.se/evenemang/rimma-ramsa-lasa-16": {
+    "image": "https://biblioteket.stockholm.se/cdn/strapi//large_bebis_a06b0ed87e.png",
+    "fetchedAt": 1797432730199
+  },
+  "https://biblioteket.stockholm.se/evenemang/hoglasning-for-familjer-45": {
+    "image": "https://biblioteket.stockholm.se/cdn/strapi/large_Hoeglaesning_1_dafb6d607c.png",
+    "fetchedAt": 1797432730205
+  },
+  "https://biblioteket.stockholm.se/evenemang/kreativ-torsdag-78": {
+    "image": "https://biblioteket.stockholm.se/cdn/strapi/large_Kreativ_tors_c80deee7c2.png",
+    "fetchedAt": 1797432730251
+  },
+  "https://biblioteket.stockholm.se/evenemang/svenska-med-baby-228": {
+    "image": "https://biblioteket.stockholm.se/cdn/strapi//large_Svenska_med_baby_c3fe40ad9a.jpg",
+    "fetchedAt": 1797432730286
+  },
+  "https://biblioteket.stockholm.se/evenemang/hoglasning-for-familjer-46": {
+    "image": "https://biblioteket.stockholm.se/cdn/strapi/large_Hoeglaesning_1_dafb6d607c.png",
+    "fetchedAt": 1797432730323
+  },
+  "https://biblioteket.stockholm.se/evenemang/hoglasning-120": {
+    "image": "https://biblioteket.stockholm.se/cdn/strapi/large_Kopia_av_Bild_evenemang_hemsidan_83_3f4b7bde54.png",
+    "fetchedAt": 1797432730344
+  },
+  "https://biblioteket.stockholm.se/evenemang/kreativ-torsdag-79": {
+    "image": "https://biblioteket.stockholm.se/cdn/strapi/large_Kreativ_tors_c80deee7c2.png",
+    "fetchedAt": 1797432730345
+  },
+  "https://biblioteket.stockholm.se/evenemang/poesitraffar-om-sonja-akesson-2": {
+    "image": "https://biblioteket.stockholm.se/cdn/strapi/large_poesi_5_afaa8826ef.png",
+    "fetchedAt": 1797432730385
+  },
+  "https://biblioteket.stockholm.se/evenemang/hoglasning-121": {
+    "image": "https://biblioteket.stockholm.se/cdn/strapi/large_Kopia_av_Bild_evenemang_hemsidan_83_3f4b7bde54.png",
+    "fetchedAt": 1797432730420
+  },
+  "https://biblioteket.stockholm.se/evenemang/sangstund-for-0-2-ar-8": {
+    "image": "https://biblioteket.stockholm.se/cdn/strapi//large_Sang_och_saga_0_2_ar_42414bdb97.jpg",
+    "fetchedAt": 1797432730451
+  },
+  "https://www.tickster.com/se/sv/events/bgyd47dv30gl8gh/2027-03-25/allsang-i-hjorthagen": {
+    "image": "https://static.tickster.com/cdn-cgi/image/format=auto,width=960,height=540,fit=scale-down/2b/800a86a633c95b4e93ca9f84244163a348b14b",
+    "fetchedAt": 1797432730584
+  },
+  "https://www.tickster.com/se/sv/events/25j7ev9t0cf4ab9/2027-04-24/himmelska-bilder-att-lasa-en-kyrka": {
+    "image": "https://static.tickster.com/cdn-cgi/image/format=auto,width=960,height=540,fit=scale-down/c5/bcf701093cb9150f6a73c449531ee13bb31fec",
+    "fetchedAt": 1797432730699
+  },
+  "https://kulturhusetstadsteatern.se/teater/warlord10000": {
+    "image": "https://kulturhusetstadsteatern.se/sites/default/files/2026-12/Bild2_forlangd_warlord10000_SaraRumar_press.jpg",
+    "fetchedAt": 1797432730882
+  },
+  "https://biblioteket.stockholm.se/evenemang/jullov-i-ateljen-3": {
+    "image": "https://biblioteket.stockholm.se/cdn/strapi/large_Kopia_av_Jullov_webbpuff_1200x630_a9739b58da.png",
+    "fetchedAt": 1797432730884
+  },
+  "https://www.tickster.com/se/sv/events/ku864knxjdhdwgy/2027-04-22/allsang-i-hjorthagen": {
+    "image": "https://static.tickster.com/cdn-cgi/image/format=auto,width=960,height=540,fit=scale-down/2b/800a86a633c95b4e93ca9f84244163a348b14b",
+    "fetchedAt": 1797432730909
+  },
+  "https://kulturhusetstadsteatern.se/barn-ung/undervattensresan": {
+    "image": "https://kulturhusetstadsteatern.se/sites/default/files/2026-12/Undervattensresan_press.jpg",
+    "fetchedAt": 1797432731024
+  },
+  "https://biblioteket.stockholm.se/evenemang/jullov-i-ateljen-8": {
+    "image": "https://biblioteket.stockholm.se/cdn/strapi/large_Kopia_av_Jullov_webbpuff_1200x630_a9739b58da.png",
+    "fetchedAt": 1797432731086
+  },
+  "https://biblioteket.stockholm.se/evenemang/rimma-ramsa-lasa-15": {
+    "image": "https://biblioteket.stockholm.se/cdn/strapi//large_bebis_a06b0ed87e.png",
+    "fetchedAt": 1797432731119
+  },
+  "https://biblioteket.stockholm.se/evenemang/sagolasning-22": {
+    "image": "https://biblioteket.stockholm.se/cdn/strapi/large_Kopia_av_Bild_evenemang_hemsidan_82_4fd7c70c07.png",
+    "fetchedAt": 1797432731119
+  },
+  "https://biblioteket.stockholm.se/evenemang/jullov-i-ateljen-4": {
+    "image": "https://biblioteket.stockholm.se/cdn/strapi/large_Kopia_av_Jullov_webbpuff_1200x630_a9739b58da.png",
+    "fetchedAt": 1797432731197
+  },
+  "https://biblioteket.stockholm.se/evenemang/sagolasning-25": {
+    "image": "https://biblioteket.stockholm.se/cdn/strapi/large_Kopia_av_Bild_evenemang_hemsidan_82_4fd7c70c07.png",
+    "fetchedAt": 1797432731310
+  },
+  "https://secure.tickster.com/bgyd47dv30gl8gh": {
+    "image": null,
+    "fetchedAt": 1797432731326
+  },
+  "https://biblioteket.stockholm.se/evenemang/basta-biblioteksklubben-74": {
+    "image": "https://biblioteket.stockholm.se/cdn/strapi/large_Kopia_av_Bild_evenemang_hemsidan_81_0fc4a36444.png",
+    "fetchedAt": 1797432731345
+  },
+  "https://secure.tickster.com/ku864knxjdhdwgy": {
+    "image": null,
+    "fetchedAt": 1797432731372
+  },
+  "https://kulturhusetstadsteatern.se/barn-ung/fem-myror-konsert-0": {
+    "image": "https://kulturhusetstadsteatern.se/sites/default/files/2026-12/Fem%20myror_press.jpg",
+    "fetchedAt": 1797432731415
+  },
+  "https://kulturhusetstadsteatern.se/barn-ung/rassel-prassel-orkester": {
+    "image": "https://kulturhusetstadsteatern.se/sites/default/files/2026-12/RASSEL%20PRASSEL%20ORKESTER%20PRESSBILD%20%28kopia%202%29_press.jpg",
+    "fetchedAt": 1797432731429
+  },
+  "https://biblioteket.stockholm.se/evenemang/radgivning-om-psykisk-halsa-25": {
+    "image": "https://biblioteket.stockholm.se/cdn/strapi/large_Kopia_av_Bild_evenemang_hemsidan_80_e72554bab1.png",
+    "fetchedAt": 1797432731456
+  },
+  "https://kulturhusetstadsteatern.se/teater/echoes-of-tomorrow": {
+    "image": "https://kulturhusetstadsteatern.se/sites/default/files/2026-12/EchoesOgTomorrow_Rosa_Anders%20Butta%20B%C3%B6rjesson_press.jpg",
+    "fetchedAt": 1797432731476
+  },
+  "https://biblioteket.stockholm.se/evenemang/hoglasning-for-familjer-37": {
+    "image": "https://biblioteket.stockholm.se/cdn/strapi/large_Hoeglaesning_1_dafb6d607c.png",
+    "fetchedAt": 1797432731560
+  },
+  "https://biblioteket.stockholm.se/evenemang/syjunta-pa-bibblan-14": {
+    "image": "https://biblioteket.stockholm.se/cdn/strapi/large_syjunta_VT_27strapi_34e3580e68.png",
+    "fetchedAt": 1797432731562
+  },
+  "https://biblioteket.stockholm.se/evenemang/sagolasning-23": {
+    "image": "https://biblioteket.stockholm.se/cdn/strapi/large_Kopia_av_Bild_evenemang_hemsidan_82_4fd7c70c07.png",
+    "fetchedAt": 1797432731640
+  },
+  "https://biblioteket.stockholm.se/evenemang/basta-biblioteksklubben-73": {
+    "image": "https://biblioteket.stockholm.se/cdn/strapi/large_Kopia_av_Bild_evenemang_hemsidan_81_0fc4a36444.png",
+    "fetchedAt": 1797432731647
+  },
+  "https://biblioteket.stockholm.se/evenemang/kreativ-timme-for-3-6-ar-24": {
+    "image": "https://biblioteket.stockholm.se/cdn/strapi//large_Kreativ_eftermiddag_3_6_ar_ede63ba1e5.png",
+    "fetchedAt": 1797432731657
+  },
+  "https://biblioteket.stockholm.se/evenemang/radgivning-om-psykisk-halsa-24": {
+    "image": "https://biblioteket.stockholm.se/cdn/strapi/large_Kopia_av_Bild_evenemang_hemsidan_80_e72554bab1.png",
+    "fetchedAt": 1797432731687
+  },
+  "https://biblioteket.stockholm.se/evenemang/drottningdomet-rollspel-for-tjejer-ickebinara-11": {
+    "image": "https://biblioteket.stockholm.se/cdn/strapi//large_Drottningdoemet_evenemang_hemsidan_14549b7183.png",
+    "fetchedAt": 1797432731727
+  },
+  "https://kulturhusetstadsteatern.se/barn-ung/nassim-al-fakir-0": {
+    "image": "https://kulturhusetstadsteatern.se/sites/default/files/2026-12/Nassim%20Al%20Fakir%20foto%20Leo%20Josefsson_press.jpg",
+    "fetchedAt": 1797432731732
+  },
+  "https://secure.tickster.com/25j7ev9t0cf4ab9": {
+    "image": null,
+    "fetchedAt": 1797432731737
+  },
+  "https://biblioteket.stockholm.se/evenemang/syjunta-pa-bibblan-9": {
+    "image": "https://biblioteket.stockholm.se/cdn/strapi/large_syjunta_VT_27strapi_34e3580e68.png",
+    "fetchedAt": 1797432731796
+  },
+  "https://biblioteket.stockholm.se/evenemang/basta-biblioteksklubben-63": {
+    "image": "https://biblioteket.stockholm.se/cdn/strapi/large_Kopia_av_Bild_evenemang_hemsidan_81_0fc4a36444.png",
+    "fetchedAt": 1797432731846
+  },
+  "https://biblioteket.stockholm.se/evenemang/basta-biblioteksklubben-69": {
+    "image": "https://biblioteket.stockholm.se/cdn/strapi/large_Kopia_av_Bild_evenemang_hemsidan_81_0fc4a36444.png",
+    "fetchedAt": 1797432731877
+  },
+  "https://biblioteket.stockholm.se/evenemang/kreativ-timme-for-3-6-ar-22": {
+    "image": "https://biblioteket.stockholm.se/cdn/strapi//large_Kreativ_eftermiddag_3_6_ar_ede63ba1e5.png",
+    "fetchedAt": 1797432731913
+  },
+  "https://biblioteket.stockholm.se/evenemang/radgivning-om-psykisk-halsa-20": {
+    "image": "https://biblioteket.stockholm.se/cdn/strapi/large_Kopia_av_Bild_evenemang_hemsidan_80_e72554bab1.png",
+    "fetchedAt": 1797432731925
+  },
+  "https://kulturhusetstadsteatern.se/konserter/mathias-zachrisson-kansloorkestern": {
+    "image": "https://kulturhusetstadsteatern.se/sites/default/files/2026-12/MATHIAS-ZACHRISSON_219%20-%20Fotograf_%20Fredrik%20Bengtsson_press.jpg",
+    "fetchedAt": 1797432731974
   }
 }

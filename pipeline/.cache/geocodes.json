@@ -112,7 +112,7 @@
   },
   "Sergels torg, Kulturbiblioteket, Stockholm, Sweden": {
     "value": null,
-    "fetchedAt": 1797101774945
+    "fetchedAt": 1797432721784
   },
   "Various locations in Stockholm, Stockholm, Sweden": {
     "value": null,
@@ -3545,10 +3545,10 @@
   },
   "Valhallavägen 105, Stockholm, Sweden": {
     "value": {
-      "latitude": 59.3444675,
-      "longitude": 18.0817243
+      "latitude": 59.3438519,
+      "longitude": 18.0809864
     },
-    "fetchedAt": 1794830587926
+    "fetchedAt": 1797432723183
   },
   "Instrumentvägen 4, Stockholm, Sweden": {
     "value": {
@@ -3694,7 +3694,7 @@
       "latitude": 59.3170019,
       "longitude": 18.0777077
     },
-    "fetchedAt": 1792572795308
+    "fetchedAt": 1797432720300
   },
   "Söder Mälarstrand 250, Stockholm, Sweden": {
     "value": {
@@ -4335,7 +4335,7 @@
       "latitude": 59.3326212,
       "longitude": 18.1157271
     },
-    "fetchedAt": 1794830589374
+    "fetchedAt": 1797432724429
   },
   "Mårtensdalsgatan 2, Stockholm, Sweden": {
     "value": {
@@ -4930,5 +4930,12 @@
       "longitude": 18.0595765
     },
     "fetchedAt": 1797378543306
+  },
+  "Hornsgatan 70, Stockholm, Sweden": {
+    "value": {
+      "latitude": 59.3185045,
+      "longitude": 18.0586561
+    },
+    "fetchedAt": 1797432718858
   }
 }
