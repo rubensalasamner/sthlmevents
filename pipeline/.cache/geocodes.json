@@ -4826,7 +4826,7 @@
   },
   "185 93 Vaxholm, Sweden, Stockholm, Sweden": {
     "value": null,
-    "fetchedAt": 1796741781215
+    "fetchedAt": 1797503499707
   },
   "Ellboda friluftsgård, Stockholm, Sweden": {
     "value": {
@@ -4937,5 +4937,16 @@
       "longitude": 18.0586561
     },
     "fetchedAt": 1797432718858
+  },
+  "Stockholm, Sweden, Stockholm, Sweden": {
+    "value": null,
+    "fetchedAt": 1797503501120
+  },
+  "Skånegatan 81, Stockholm, Sweden": {
+    "value": {
+      "latitude": 59.3128662,
+      "longitude": 18.0834354
+    },
+    "fetchedAt": 1797503502491
   }
 }
