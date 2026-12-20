@@ -266,7 +266,7 @@
       "latitude": 59.3036997,
       "longitude": 18.0771192
     },
-    "fetchedAt": 1795090082277
+    "fetchedAt": 1797759916742
   },
   "Mårtendalsgatan 2-8, Stockholm, Sweden": {
     "value": null,
@@ -796,7 +796,7 @@
       "latitude": 59.3323221,
       "longitude": 18.0657354
     },
-    "fetchedAt": 1795090083518
+    "fetchedAt": 1797759912142
   },
   "Jakobsgatan 6, Stockholm, Sweden": {
     "value": {
@@ -2551,10 +2551,10 @@
   },
   "Hornsgatan 66b, Stockholm, Sweden": {
     "value": {
-      "latitude": 59.3198307,
-      "longitude": 18.0698739
+      "latitude": 59.3159843,
+      "longitude": 18.0389006
     },
-    "fetchedAt": 1795090077765
+    "fetchedAt": 1797759907651
   },
   "Norrlandsgatan 18, Stockholm, Sweden": {
     "value": {
@@ -4998,5 +4998,27 @@
       "longitude": 18.002452
     },
     "fetchedAt": 1797673219827
+  },
+  "Se mer information nedan, Stockholm, Sweden": {
+    "value": null,
+    "fetchedAt": 1797759909354
+  },
+  "Flera olika spelplatser, Stockholm, Sweden": {
+    "value": null,
+    "fetchedAt": 1797759910630
+  },
+  "Holländargatan 17, Stockholm, Sweden": {
+    "value": {
+      "latitude": 59.3379981,
+      "longitude": 18.059081
+    },
+    "fetchedAt": 1797759913684
+  },
+  "Södermannagatan 63, Stockholm, Sweden": {
+    "value": {
+      "latitude": 59.3079352,
+      "longitude": 18.0833261
+    },
+    "fetchedAt": 1797759915219
   }
 }
