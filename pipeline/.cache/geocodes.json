@@ -238,7 +238,7 @@
   },
   "Mariatorget 10, Sankt Pauls Kyrkan, Stockholm, Sweden": {
     "value": null,
-    "fetchedAt": 1797588200323
+    "fetchedAt": 1797851587561
   },
   "Mötesplats Mariatorget, Stockholm, Sweden": {
     "value": {
@@ -444,7 +444,7 @@
   },
   "Bibliotekslabbet, Stockholm, Sweden": {
     "value": null,
-    "fetchedAt": 1797588198868
+    "fetchedAt": 1797851585918
   },
   "Hamngatan 4, Stockholm, Sweden": {
     "value": {
@@ -529,7 +529,7 @@
   },
   "Stora Essingens bibliotek, Stockholm, Sweden": {
     "value": null,
-    "fetchedAt": 1797588179274
+    "fetchedAt": 1797851565597
   },
   "Östberga bibliotek, Stockholm, Sweden": {
     "value": {
@@ -1156,7 +1156,7 @@
       "latitude": 59.331327,
       "longitude": 18.0453713
     },
-    "fetchedAt": 1795176627811
+    "fetchedAt": 1797851562644
   },
   "Sergels torg, Foajé 3, Stockholm, Sweden": {
     "value": null,
@@ -1238,7 +1238,7 @@
   },
   "Tel: 08-751 09 65 - Stjärntorget 2, Stockholm, Sweden": {
     "value": null,
-    "fetchedAt": 1797588196022
+    "fetchedAt": 1797851581475
   },
   "La Botanica, Stockholm, Sweden": {
     "value": {
@@ -1612,7 +1612,7 @@
   },
   "Ankdamsgatan 46, Stockholm, Sweden": {
     "value": null,
-    "fetchedAt": 1797588201733
+    "fetchedAt": 1797851589112
   },
   "Solnahallen, Solna, Stockholm, Sweden": {
     "value": {
@@ -2035,7 +2035,7 @@
       "latitude": 59.4714907,
       "longitude": 18.7621998
     },
-    "fetchedAt": 1792139466891
+    "fetchedAt": 1797851573519
   },
   "Torsgatan 10, Stockholm, Sweden": {
     "value": {
@@ -3013,7 +3013,7 @@
   },
   "Stockholm, ni är fantastiska! 💙💛, Stockholm, Sweden": {
     "value": null,
-    "fetchedAt": 1797588173681
+    "fetchedAt": 1797851557774
   },
   "APLACE Studio., Stockholm, Sweden": {
     "value": null,
@@ -3334,7 +3334,7 @@
   },
   "stermalmsgatan 20, Stockholm, Sweden": {
     "value": null,
-    "fetchedAt": 1797588177721
+    "fetchedAt": 1797851563901
   },
   "Kungstensgatan 17, Stockholm, Sweden": {
     "value": {
@@ -3477,11 +3477,11 @@
   },
   "Katarina Kyrkogårds Södra Sida, Stockholm, Sweden": {
     "value": null,
-    "fetchedAt": 1797588180719
+    "fetchedAt": 1797851567241
   },
   "Benhuset, Stockholm, Sweden": {
     "value": null,
-    "fetchedAt": 1797588181913
+    "fetchedAt": 1797851568796
   },
   "Södermalm, Stockholm, Sweden": {
     "value": {
@@ -3645,7 +3645,7 @@
   },
   "✨️ Click here to see all the markets and loppis happening this weekend in Stockholm ( 26 & 27 April) ✨️, Stockholm, Sweden": {
     "value": null,
-    "fetchedAt": 1797588172362
+    "fetchedAt": 1797851556246
   },
   "Katarinavägen 19, Stockholm, Sweden": {
     "value": {
@@ -4036,7 +4036,7 @@
   },
   "regrundsgatan 3, Stockholm, Sweden": {
     "value": null,
-    "fetchedAt": 1797588175001
+    "fetchedAt": 1797851559303
   },
   "Öregrundsgatan 3, Stockholm, Sweden": {
     "value": {
@@ -4449,7 +4449,7 @@
       "latitude": 59.3300118,
       "longitude": 18.0722204
     },
-    "fetchedAt": 1795176629126
+    "fetchedAt": 1797851571898
   },
   "Vasaplan 7, Stockholm, Sweden": {
     "value": {
@@ -4460,15 +4460,15 @@
   },
   "Knutssongatan 2, Stockholm, Sweden": {
     "value": null,
-    "fetchedAt": 1797588190266
+    "fetchedAt": 1797851574657
   },
   "Torkel Knutssongatan 2, Stockholm, Sweden": {
     "value": null,
-    "fetchedAt": 1797588191650
+    "fetchedAt": 1797851576230
   },
   "Münchenbryggeriet Mässhallen, Stockholm, Sweden": {
     "value": null,
-    "fetchedAt": 1797588193044
+    "fetchedAt": 1797851577884
   },
   "Kungsgatan 24, Stockholm, Sweden": {
     "value": {
@@ -4669,7 +4669,7 @@
   },
   "A house Ark, Stockholm, Sweden": {
     "value": null,
-    "fetchedAt": 1797588194516
+    "fetchedAt": 1797851580140
   },
   "Lilla Essingen, Kungsholmen, Stockholm, Sweden, Stockholm, Sweden": {
     "value": null,
@@ -4731,11 +4731,11 @@
   },
   "Drottning Kristinas väg 51 eller Malvinas väg 9, Stockholm, Sweden": {
     "value": null,
-    "fetchedAt": 1797588203286
+    "fetchedAt": 1797851590790
   },
   "Kungliga Tekniska Högskolan Reaktorhallen, Stockholm, Sweden": {
     "value": null,
-    "fetchedAt": 1797588204497
+    "fetchedAt": 1797851592325
   },
   "Meddelas senare, Stockholm, Sweden": {
     "value": null,
@@ -4922,7 +4922,7 @@
   },
   "Butiken stänger den 31 december och just nu har de 70 % rabatt på allt i butik. Passa på!, Stockholm, Sweden": {
     "value": null,
-    "fetchedAt": 1797588176541
+    "fetchedAt": 1797851561051
   },
   "Hornsgatan 66, Stockholm, Sweden": {
     "value": {
@@ -5020,5 +5020,20 @@
       "longitude": 18.0833261
     },
     "fetchedAt": 1797759915219
+  },
+  "Stockholmsvägen 2, Stockholm, Sweden": {
+    "value": {
+      "latitude": 59.2865382,
+      "longitude": 18.088038
+    },
+    "fetchedAt": 1797851570157
+  },
+  "Stadsgården, Tegelvikshamn, Stockholm, Sweden": {
+    "value": null,
+    "fetchedAt": 1797851583027
+  },
+  "Birka Gotland, Stockholm, Sweden": {
+    "value": null,
+    "fetchedAt": 1797851584342
   }
 }
