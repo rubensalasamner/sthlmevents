@@ -4167,7 +4167,7 @@
   },
   "Hötorget: 1, 8, 15, 22 & 29 november, Stockholm, Sweden": {
     "value": null,
-    "fetchedAt": 1797278429106
+    "fetchedAt": 1797855974316
   },
   "Roslagsgatan 56, Stockholm, Sweden": {
     "value": {
@@ -4360,10 +4360,10 @@
   },
   "Drottninggatan 92, Stockholm, Sweden": {
     "value": {
-      "latitude": 59.3326531,
-      "longitude": 18.0626317
+      "latitude": 59.3370452,
+      "longitude": 18.0582658
     },
-    "fetchedAt": 1794834865996
+    "fetchedAt": 1797855976792
   },
   "Rödabergsgatan 11, Stockholm, Sweden": {
     "value": {
@@ -5035,5 +5035,30 @@
   "Birka Gotland, Stockholm, Sweden": {
     "value": null,
     "fetchedAt": 1797851584342
+  },
+  "Jakobsbergsgatan 16, Stockholm, Sweden": {
+    "value": {
+      "latitude": 59.3348892,
+      "longitude": 18.0707314
+    },
+    "fetchedAt": 1797855968687
+  },
+  "Popup-butiken hittar du bredvid Nike på SQO., Stockholm, Sweden": {
+    "value": null,
+    "fetchedAt": 1797855971386
+  },
+  "Stora Nygatan 36, Stockholm, Sweden": {
+    "value": {
+      "latitude": 59.3237434,
+      "longitude": 18.0698769
+    },
+    "fetchedAt": 1797855972995
+  },
+  "Skogängsvägen 59, Stockholm, Sweden": {
+    "value": {
+      "latitude": 59.3822457,
+      "longitude": 17.9031482
+    },
+    "fetchedAt": 1797855975571
   }
 }
