@@ -1897,14 +1897,14 @@
   },
   "Bottom floor of Kulturhuset, Sergels Torg, Stockholm, Sweden": {
     "value": null,
-    "fetchedAt": 1797278434765
+    "fetchedAt": 1798023240270
   },
   "Kafé Plattan, Stockholm, Sweden": {
     "value": {
       "latitude": 59.3319164,
       "longitude": 18.0644231
     },
-    "fetchedAt": 1795004088284
+    "fetchedAt": 1798023241537
   },
   "Narvavägen 13, Stockholm, Sweden": {
     "value": {
@@ -2983,7 +2983,7 @@
       "latitude": 59.3322005,
       "longitude": 18.0640284
     },
-    "fetchedAt": 1795348808639
+    "fetchedAt": 1798023249532
   },
   "Sveavägen 17, Stockholm, Sweden": {
     "value": {
@@ -5001,11 +5001,11 @@
   },
   "Se mer information nedan, Stockholm, Sweden": {
     "value": null,
-    "fetchedAt": 1797759909354
+    "fetchedAt": 1798023246711
   },
   "Flera olika spelplatser, Stockholm, Sweden": {
     "value": null,
-    "fetchedAt": 1797759910630
+    "fetchedAt": 1798023248246
   },
   "Holländargatan 17, Stockholm, Sweden": {
     "value": {
@@ -5082,5 +5082,19 @@
       "longitude": 18.0186228
     },
     "fetchedAt": 1797936437390
+  },
+  "Kommunalvägen 28A, Stockholm, Sweden": {
+    "value": {
+      "latitude": 59.2390141,
+      "longitude": 17.9886017
+    },
+    "fetchedAt": 1798023243335
+  },
+  "Kornhamnstorg 59B, Stockholm, Sweden": {
+    "value": {
+      "latitude": 59.3224693,
+      "longitude": 18.0719838
+    },
+    "fetchedAt": 1798023244688
   }
 }
