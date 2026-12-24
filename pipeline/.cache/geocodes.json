@@ -2459,7 +2459,7 @@
       "latitude": 59.3142373,
       "longitude": 18.0727889
     },
-    "fetchedAt": 1795441147321
+    "fetchedAt": 1798109738300
   },
   "Sjötullsbacken 8, Stockholm, Sweden": {
     "value": {
@@ -5096,5 +5096,12 @@
       "longitude": 18.0719838
     },
     "fetchedAt": 1798023244688
+  },
+  "Norra Agnegatan 45, Stockholm, Sweden": {
+    "value": {
+      "latitude": 59.3328175,
+      "longitude": 18.0431001
+    },
+    "fetchedAt": 1798109736937
   }
 }
