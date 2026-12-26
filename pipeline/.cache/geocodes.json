@@ -2929,7 +2929,7 @@
       "latitude": 59.3229315,
       "longitude": 18.005623
     },
-    "fetchedAt": 1790935382034
+    "fetchedAt": 1798281385050
   },
   "Sankt Paulsgatan 39A, Stockholm, Sweden": {
     "value": {
@@ -3821,7 +3821,7 @@
       "latitude": 59.3324647,
       "longitude": 18.0284888
     },
-    "fetchedAt": 1795613458586
+    "fetchedAt": 1798281388873
   },
   "Regeringsgatan 48, Stockholm, Sweden": {
     "value": {
@@ -5117,5 +5117,19 @@
       "longitude": 18.0683187
     },
     "fetchedAt": 1798196756909
+  },
+  "Södra Agnegatan 27, Stockholm, Sweden": {
+    "value": {
+      "latitude": 59.3296486,
+      "longitude": 18.0414762
+    },
+    "fetchedAt": 1798281386308
+  },
+  "Kungsgatan 39, Stockholm, Sweden": {
+    "value": {
+      "latitude": 59.3359555,
+      "longitude": 18.0673118
+    },
+    "fetchedAt": 1798281387619
   }
 }
