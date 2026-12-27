@@ -2072,7 +2072,7 @@
       "latitude": 59.3193166,
       "longitude": 18.0722002
     },
-    "fetchedAt": 1795176619624
+    "fetchedAt": 1798368225198
   },
   "Mäster Pers gränd 17, Stockholm, Sweden": {
     "value": {
@@ -5001,11 +5001,11 @@
   },
   "Se mer information nedan, Stockholm, Sweden": {
     "value": null,
-    "fetchedAt": 1798023246711
+    "fetchedAt": 1798368228240
   },
   "Flera olika spelplatser, Stockholm, Sweden": {
     "value": null,
-    "fetchedAt": 1798023248246
+    "fetchedAt": 1798368229766
   },
   "Holländargatan 17, Stockholm, Sweden": {
     "value": {
@@ -5131,5 +5131,19 @@
       "longitude": 18.0673118
     },
     "fetchedAt": 1798281387619
+  },
+  "ARENAVÄGEN 71, Stockholm, Sweden": {
+    "value": {
+      "latitude": 59.2921725,
+      "longitude": 18.081861
+    },
+    "fetchedAt": 1798368226789
+  },
+  "Sankt Eriksgatan 46, Stockholm, Sweden": {
+    "value": {
+      "latitude": 59.335129,
+      "longitude": 18.0332988
+    },
+    "fetchedAt": 1798368230928
   }
 }
