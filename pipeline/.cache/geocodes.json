@@ -4783,7 +4783,7 @@
   },
   "Ryssgården, 116 46 Stockholm, Sweden, Stockholm, Sweden": {
     "value": null,
-    "fetchedAt": 1797673190343
+    "fetchedAt": 1798544319418
   },
   "Stockholms Stadsmuseum, Stockholm, Sweden": {
     "value": {
@@ -5156,5 +5156,12 @@
   "Sheraton Hotell, Tegelbacken 6, 111 52 Stockholm. 1 tr., Stockholm, Sweden": {
     "value": null,
     "fetchedAt": 1798465613305
+  },
+  "Kronofogdevägen 42, Stockholm, Sweden": {
+    "value": {
+      "latitude": 59.3834381,
+      "longitude": 17.8879201
+    },
+    "fetchedAt": 1798544317621
   }
 }

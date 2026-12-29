@@ -9,7 +9,7 @@
   },
   "https://comedynation.se": {
     "image": null,
-    "fetchedAt": 1798196817845
+    "fetchedAt": 1798544320023
   },
   "https://historiska.se/utstallningar/ny-utstallning-vikingar-2021/": {
     "image": null,
@@ -11853,7 +11853,7 @@
   },
   "https://biljett.debaser.se/v168dh5eyfd14v8": {
     "image": null,
-    "fetchedAt": 1798023256095
+    "fetchedAt": 1798544321530
   },
   "https://www.ticketmaster.se/event/the-amazing-hits-by-kiss-biljetter/1583693521": {
     "image": null,
@@ -69693,7 +69693,7 @@
   },
   "https://secure.tickster.com/z527ny8kxhh88pa": {
     "image": null,
-    "fetchedAt": 1798281390753
+    "fetchedAt": 1798544321320
   },
   "https://allevents.in/stockholm/floor-jansen-utsÅlt-nalen-stockholm/200030574251001": {
     "image": "https://cdn-az.allevents.in/events3/banners/efc81c7193f7b4b5bb8fc93c61dd180e325258c71c7e4874baa3dd8a7e4cce4a-rimg-w1080-h1080-dc080808-gmir?v=1798195036",
@@ -69705,15 +69705,15 @@
   },
   "https://secure.tickster.com/l3fdhra14h3c65u": {
     "image": null,
-    "fetchedAt": 1798281391420
+    "fetchedAt": 1798544321692
   },
   "https://secure.tickster.com/ykn8y65ebjyfbyk": {
     "image": null,
-    "fetchedAt": 1798281391429
+    "fetchedAt": 1798544321768
   },
   "https://secure.tickster.com/nale1m3bc8wt07v": {
     "image": null,
-    "fetchedAt": 1798281391628
+    "fetchedAt": 1798544321675
   },
   "https://allevents.in/stockholm/det-strålar-en-stjärna/200031351400725": {
     "image": "https://cdn-az.allevents.in/events8/banners/5e952fcdba832fad985aa5cadd7a2e5593784ce4553e7148e1c7e255b4dc3527-rimg-w960-h640-dc780818-gmir?v=1797932664",
@@ -69733,7 +69733,7 @@
   },
   "https://secure.tickster.com/ej1lrelf6lm6c9w": {
     "image": null,
-    "fetchedAt": 1798281392933
+    "fetchedAt": 1798544323276
   },
   "https://www.meetup.com/stockholm-pub-crawl/events/317780093/": {
     "image": "https://secure.meetupstatic.com/photos/event/1/4/1/7/600_536405143.jpeg",
@@ -70154,5 +70154,153 @@
   "https://www.instagram.com/p/DhXa9g0tSO2/": {
     "image": "https://scontent-iad6-1.cdninstagram.com/v/t51.82787-15/966321451_17917057224354259_6404599769225894326_n.jpg?stp=cmp1_dst-jpg_e35_s640x640_tt6&_nc_cat=107&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiQ0xJUFMuYmVzdF9pbWFnZV91cmxnZW4uQzMifQ%3D%3D&_nc_ohc=yoQu7e-CrhQQ7kNvwHEBfKk&_nc_oc=AdqOpegN097TiXToQqSxrDW4n0numqsda9hVJEjHmTBujJjCraVB-7-egVSiURWLtnY&_nc_zt=23&_nc_ht=scontent-iad6-1.cdninstagram.com&_nc_gid=CxyrBTRR3Q_tfg_UYAcgmw&_nc_ss=7c789&_nc_ct=FQQlBhUKLDwVChUOAAAA&oh=00_AQZuba_TCcDgB7FqQ8PE7OnYp_d2SxNNvYXLxloenyh_Rw&oe=6B384055",
     "fetchedAt": 1798465616937
+  },
+  "https://ra.co/events/2618787": {
+    "image": null,
+    "fetchedAt": 1798544319547
+  },
+  "https://allevents.in/stockholm/the-black-dahlia-murder-suport-fuming-mouth-debaser-strand/200030666825229": {
+    "image": "https://cdn-az.allevents.in/events3/banners/cf6ceb32f64d302dd9a78cbb0d41177a2d3989eed53e0b39c9c9524ba8d5a303-rimg-w1200-h457-dc080808-gmir?v=1798435599",
+    "fetchedAt": 1798544319920
+  },
+  "https://www.meetup.com/gay-tantra-stockholm-group/events/317660107/": {
+    "image": "https://www.meetup.com/images/fallbacks/redesign/group-cover-5-wide.jpeg",
+    "fetchedAt": 1798544320188
+  },
+  "https://www.meetup.com/short-story-afterwork/events/317919308/": {
+    "image": "https://www.meetup.com/images/fallbacks/redesign/group-cover-3-wide.jpeg",
+    "fetchedAt": 1798544320198
+  },
+  "https://biblioteket.stockholm.se/evenemang/utstallning-are-you-there-1": {
+    "image": "https://biblioteket.stockholm.se/cdn/strapi/large_Are_You_There_evenemang_hemsidan_bb8f6747dd.png",
+    "fetchedAt": 1798544320219
+  },
+  "https://www.meetup.com/alkemiportalen/events/317966726/": {
+    "image": "https://secure.meetupstatic.com/photos/event/d/5/a/600_537723418.jpeg",
+    "fetchedAt": 1798544320220
+  },
+  "https://www.meetup.com/dance-meetup-alma-events/events/317451558/": {
+    "image": "https://secure.meetupstatic.com/photos/event/b/5/c/a/600_536506538.jpeg",
+    "fetchedAt": 1798544320231
+  },
+  "https://www.meetup.com/the-house-of-soft-beasts/events/317989041/": {
+    "image": "https://secure.meetupstatic.com/photos/event/6/9/b/7/600_537747063.jpeg",
+    "fetchedAt": 1798544320332
+  },
+  "https://www.meetup.com/speak-japanese-and-swedish-prata-japanska-och-svenska/events/317070719/": {
+    "image": "https://www.meetup.com/images/fallbacks/redesign/group-cover-4-wide.jpeg",
+    "fetchedAt": 1798544320427
+  },
+  "https://www.meetup.com/sthlm-sports-outdoors/events/317993949/": {
+    "image": "https://secure.meetupstatic.com/photos/event/8/7/9/3/600_452974707.jpeg",
+    "fetchedAt": 1798544320482
+  },
+  "https://www.meetup.com/stockholm-pub-crawl/events/317995912/": {
+    "image": "https://secure.meetupstatic.com/photos/event/1/4/1/7/600_536405143.jpeg",
+    "fetchedAt": 1798544320549
+  },
+  "https://www.meetup.com/dinner_buddies/events/317986973/": {
+    "image": "https://www.meetup.com/images/fallbacks/redesign/group-cover-1-wide.jpeg",
+    "fetchedAt": 1798544320580
+  },
+  "https://ra.co/events/2618827": {
+    "image": null,
+    "fetchedAt": 1798544320602
+  },
+  "https://ra.co/events/2618441": {
+    "image": null,
+    "fetchedAt": 1798544320648
+  },
+  "https://www.tickster.com/se/sv/events/p2x8bku5juz794z/2027-01-02/diktatorn-2-6-jan-efter-en-bok-av-ulf-stark": {
+    "image": "https://static.tickster.com/cdn-cgi/image/format=auto,width=960,height=540,fit=scale-down/2c/3949c3a238d355878f9b4485e67b4f5da7ecc3",
+    "fetchedAt": 1798544320655
+  },
+  "https://ra.co/events/2618797": {
+    "image": null,
+    "fetchedAt": 1798544320674
+  },
+  "https://allevents.in/stockholm/candlelight-coldplay-meets-imagine-dragons-stockholm/200030563980212": {
+    "image": "https://cdn-az.allevents.in/events6/banners/54344b17b28fd3a1129aa61e8db16d25849af65e91033af7c41840a0a7d898dc-rimg-w768-h768-dcb8a888-gmir?v=1788181606",
+    "fetchedAt": 1798544320687
+  },
+  "https://www.meetup.com/stockholm-sprakfika-meetup-group/events/317977983/": {
+    "image": "https://secure.meetupstatic.com/photos/event/e/8/a/3/600_537419555.jpeg",
+    "fetchedAt": 1798544320751
+  },
+  "https://biblioteket.stockholm.se/evenemang/sprakcafe-pa-svenska-1996": {
+    "image": "https://biblioteket.stockholm.se/cdn/strapi//large_large_sprakcafe_736930daf1_9a2874f422.jpg",
+    "fetchedAt": 1798544321371
+  },
+  "https://biblioteket.stockholm.se/evenemang/livsberattargrupp-14": {
+    "image": "https://biblioteket.stockholm.se/cdn/strapi/large_Hemsida_40_5a1b8111da.png",
+    "fetchedAt": 1798544321625
+  },
+  "https://www.tickster.com/se/sv/events/27w0pt21fu13f42/2027-05-26/sodermalms-svenska-standup-komedi-onsdag": {
+    "image": "https://static.tickster.com/cdn-cgi/image/format=auto,width=960,height=540,fit=scale-down/ca/3c6d59e9041bba3c51110341cd68edfd2eace3",
+    "fetchedAt": 1798544321825
+  },
+  "https://www.tickster.com/se/sv/events/2v2eh566fg5bj7p/2027-06-02/sodermalms-svenska-standup-komedi-onsdag": {
+    "image": "https://static.tickster.com/cdn-cgi/image/format=auto,width=960,height=540,fit=scale-down/ca/3c6d59e9041bba3c51110341cd68edfd2eace3",
+    "fetchedAt": 1798544322075
+  },
+  "https://www.tickster.com/se/sv/events/ggrfk1y8kxxyfh3/2027-06-16/sodermalms-svenska-standup-komedi-onsdag": {
+    "image": "https://static.tickster.com/cdn-cgi/image/format=auto,width=960,height=540,fit=scale-down/ca/3c6d59e9041bba3c51110341cd68edfd2eace3",
+    "fetchedAt": 1798544322089
+  },
+  "https://ra.co/events/2618810": {
+    "image": null,
+    "fetchedAt": 1798544322100
+  },
+  "https://biblioteket.stockholm.se/evenemang/digital-bokcirkel-arendal-av-karl-ove-knausgard-1": {
+    "image": "https://biblioteket.stockholm.se/cdn/strapi/large_Bokcirkel_Arendal_7beecc8fe6.jpg",
+    "fetchedAt": 1798544322326
+  },
+  "https://biblioteket.stockholm.se/evenemang/laxhjalp-pa-bredangs-bibliotek-126": {
+    "image": "https://biblioteket.stockholm.se/cdn/strapi//large_laexhjaelp_rm_1_51cea71dbc.jpg",
+    "fetchedAt": 1798544322331
+  },
+  "https://biblioteket.stockholm.se/evenemang/babybabbel-63": {
+    "image": "https://biblioteket.stockholm.se/cdn/strapi/large_Babybabbel_Varen_27_ad7c69cd97.png",
+    "fetchedAt": 1798544322527
+  },
+  "https://biblioteket.stockholm.se/evenemang/digital-bokcirkel-arendal-av-karl-ove-knausgard-2": {
+    "image": "https://biblioteket.stockholm.se/cdn/strapi/large_Bokcirkel_Arendal_7beecc8fe6.jpg",
+    "fetchedAt": 1798544322542
+  },
+  "https://biblioteket.stockholm.se/evenemang/kahvihetki-suomeksi-fika-pa-finska-12": {
+    "image": "https://biblioteket.stockholm.se/cdn/strapi//large_Fikastund_pa_finska_f8f53546e0.jpg",
+    "fetchedAt": 1798544322559
+  },
+  "https://biblioteket.stockholm.se/evenemang/babisbabbel-82": {
+    "image": "https://biblioteket.stockholm.se/cdn/strapi//large_hemsidan_babybabbel_392482455b.png",
+    "fetchedAt": 1798544322560
+  },
+  "https://biblioteket.stockholm.se/evenemang/after-school-9-13-ar-12": {
+    "image": "https://biblioteket.stockholm.se/cdn/strapi/large_After_School_i_ateljen_9_13_ar_1_1cfb707895.png",
+    "fetchedAt": 1798544322585
+  },
+  "https://biblioteket.stockholm.se/evenemang/kahvihetki-suomeksi-fika-pa-finska-15": {
+    "image": "https://biblioteket.stockholm.se/cdn/strapi//large_Fikastund_pa_finska_f8f53546e0.jpg",
+    "fetchedAt": 1798544322585
+  },
+  "https://www.tickster.com/se/sv/events/zz1dw1m0egalpjt/2027-06-09/sodermalms-svenska-standup-komedi-onsdag": {
+    "image": "https://static.tickster.com/cdn-cgi/image/format=auto,width=960,height=540,fit=scale-down/ca/3c6d59e9041bba3c51110341cd68edfd2eace3",
+    "fetchedAt": 1798544322830
+  },
+  "https://secure.tickster.com/2v2eh566fg5bj7p": {
+    "image": null,
+    "fetchedAt": 1798544322903
+  },
+  "https://secure.tickster.com/ggrfk1y8kxxyfh3": {
+    "image": null,
+    "fetchedAt": 1798544323032
+  },
+  "https://secure.tickster.com/27w0pt21fu13f42": {
+    "image": null,
+    "fetchedAt": 1798544323398
+  },
+  "https://secure.tickster.com/zz1dw1m0egalpjt": {
+    "image": null,
+    "fetchedAt": 1798544323744
   }
 }
