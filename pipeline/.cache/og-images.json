@@ -25,7 +25,7 @@
   },
   "http://flatenbastun.se/allmanhetens-bastupass/": {
     "image": null,
-    "fetchedAt": 1798368232005
+    "fetchedAt": 1798629388889
   },
   "https://iicstoccolma.esteri.it/sv/news/dall_istituto/2026/04/blowing-figures-into-space/": {
     "image": "https://iicstoccolma.esteri.it/wp-content/uploads/2026/04/Davide-Rivalta-Stockholm-First-Highlights-38.jpg",
@@ -41,7 +41,7 @@
   },
   "https://www.etnografiskamuseet.se/en/exhibitions/A-world-of-tales/": {
     "image": null,
-    "fetchedAt": 1798368231659
+    "fetchedAt": 1798629389369
   },
   "https://stockholm.fotografiska.com/": {
     "image": "https://cdn.sanity.io/images/2xi539qp/production/2d5584d1ca51cfd4bd7a7c28c05b3fc9266e9b56-1500x1000.jpg?w=1200&q=80",
@@ -257,7 +257,7 @@
   },
   "https://judiskamuseet.se": {
     "image": null,
-    "fetchedAt": 1798368232876
+    "fetchedAt": 1798629390234
   },
   "https://stockholm.fotografiska.com/en/exhibitions/lebohang-kganye": {
     "image": "https://cdn.sanity.io/images/2xi539qp/production/ad470735c84b04d12097f410b6d5ecebbc13292c-4000x2666.png?w=1200&q=80",
@@ -325,7 +325,7 @@
   },
   "https://polkabat.se": {
     "image": null,
-    "fetchedAt": 1797851597852
+    "fetchedAt": 1798629390182
   },
   "https://kanotcenter.com/tours/kayak-tour-stockholm-archipelago/": {
     "image": "https://kanotcenter.com/wp-content/uploads/2022/01/skargardens-kanotcenter-kayak-tour-5.jpg",
@@ -2477,7 +2477,7 @@
   },
   "https://taysta.se/vandringar/barrunda/stockholm": {
     "image": null,
-    "fetchedAt": 1798368234791
+    "fetchedAt": 1798629393827
   },
   "https://secure.tickster.com/8pucaj3kuc096k8": {
     "image": null,
@@ -11881,7 +11881,7 @@
   },
   "https://secure.tickster.com/xpj4mp6fl2z2rct": {
     "image": null,
-    "fetchedAt": 1798196849943
+    "fetchedAt": 1798629397473
   },
   "https://www.ticketmaster.se/event/kim-wilde-%7C-the-singles-tour-2027-biljetter/1086057591": {
     "image": null,
@@ -15057,7 +15057,7 @@
   },
   "https://www.drejeriet.com/service-page/sj%C3%A4lvst%C3%A4ndig-drejning?referral=service_list_widget": {
     "image": "https://static.wixstatic.com/media/735ad2_3ce6a98b82a141578871a18ce1ac7d54~mv2.jpg/v1/fit/w_6720,h_4480,al_c,q_90/735ad2_3ce6a98b82a141578871a18ce1ac7d54~mv2.jpg",
-    "fetchedAt": 1795868440841
+    "fetchedAt": 1798629389780
   },
   "https://biljett.debaser.se/kfg08bf9c0a346n": {
     "image": null,
@@ -15321,7 +15321,7 @@
   },
   "https://www.nationalmuseum.se/en/exhibitions/upcoming-exhibitions/to-the-sea": {
     "image": null,
-    "fetchedAt": 1798368234731
+    "fetchedAt": 1798629392147
   },
   "https://kulturbiljetter.se/varukorg/9096/41834/in-memoriam/": {
     "image": null,
@@ -19489,7 +19489,7 @@
   },
   "https://www.stockholmadventures.com/kayaking/stockholm-winter-city-kayak-tour/": {
     "image": "https://www.stockholmadventures.com/wp-content/uploads/sites/3906/2022/11/winter-kayak-scaled.jpg?w=700&h=700&zoom=2",
-    "fetchedAt": 1795955743353
+    "fetchedAt": 1798629389914
   },
   "https://tix.kulturhusetstadsteatern.se/sv/buyingflow/tickets/32590/134464/": {
     "image": "https://tix.kulturhusetstadsteatern.se/sv/buyingflow/tickets/32590/134464/Kulturhuset%20Stadsteatern",
@@ -19597,7 +19597,7 @@
   },
   "https://www.stockholmadventures.com/ice-skating/day-on-ice-guided-tour/": {
     "image": "https://www.stockholmadventures.com/wp-content/uploads/sites/3906/2020/03/A-Day-On-The-Ice-Guided-Tour-image-1.jpg?w=700&h=700&zoom=2",
-    "fetchedAt": 1795955776845
+    "fetchedAt": 1798629391232
   },
   "https://www.pushplaytheatre.se": {
     "image": null,
@@ -19640,8 +19640,8 @@
     "fetchedAt": 1790762434416
   },
   "https://debaser.se/events/funeral": {
-    "image": "https://admin.debaser.se/uploads/img/30330_20260929105346.jpeg",
-    "fetchedAt": 1795955778377
+    "image": null,
+    "fetchedAt": 1798629393481
   },
   "https://tix.kulturhusetstadsteatern.se/sv/buyingflow/tickets/32884/135370/": {
     "image": "https://tix.kulturhusetstadsteatern.se/sv/buyingflow/tickets/32884/135370/Kulturhuset%20Stadsteatern",
@@ -19661,7 +19661,7 @@
   },
   "https://www.stockholmadventures.com/nature-adventures-stockholm/snowshoe-adventure/": {
     "image": "https://www.stockholmadventures.com/wp-content/uploads/sites/3906/2020/03/Snow-shoeing_20180303-7-of-18-copy.jpg?w=700&h=700&zoom=2",
-    "fetchedAt": 1795955777004
+    "fetchedAt": 1798629392048
   },
   "https://tix.kulturhusetstadsteatern.se/sv/buyingflow/tickets/32884/135361/": {
     "image": "https://tix.kulturhusetstadsteatern.se/sv/buyingflow/tickets/32884/135361/Kulturhuset%20Stadsteatern",
@@ -23572,8 +23572,8 @@
     "fetchedAt": 1792139513810
   },
   "https://kulturhusetstadsteatern.se/teater/kabare-andreas-t": {
-    "image": "https://kulturhusetstadsteatern.se/sites/default/files/2024-12/kabare-andreas-t-203-2_press.jpg",
-    "fetchedAt": 1795955780939
+    "image": null,
+    "fetchedAt": 1798629397565
   },
   "https://api.visitstockholm.com/api/public-v1/events/7749bc23-0fd6-43de-9618-374c8836df8e/": {
     "image": null,
@@ -46540,8 +46540,8 @@
     "fetchedAt": 1797186385798
   },
   "https://www.swehockey.se/beijer-hockey-games/": {
-    "image": null,
-    "fetchedAt": 1798368240094
+    "image": "https://www.swehockey.se/media/tysnbrgo/sif_gul_nyhet_800.jpg",
+    "fetchedAt": 1798629397757
   },
   "https://fb.me/e/7cUQIKXD4": {
     "image": "https://lookaside.fbsbx.com/lookaside/crawler/media/?media_id=1832298744616603",
@@ -48044,28 +48044,28 @@
     "fetchedAt": 1796359751054
   },
   "https://debaser.se/events/new-wave-of-death-metal---impurity-swe-xorsist-swe-cryptorium-swe-malformed-fin-azatoth-fin-disguised-malignance-fin": {
-    "image": "https://admin.debaser.se/uploads/img/29809_20261029072715.png",
-    "fetchedAt": 1795955777036
+    "image": null,
+    "fetchedAt": 1798629392165
   },
   "https://www.ticketmaster.se/event/carmen--ballet-flamenco-de-catalunya-tickets/1358383701?language=en-us": {
     "image": null,
     "fetchedAt": 1798460824848
   },
   "https://kulturhusetstadsteatern.se/teater/vannaminne": {
-    "image": "https://kulturhusetstadsteatern.se/sites/default/files/2026-01/Lanseringsbild-vannaliteter-041_press.jpg",
-    "fetchedAt": 1795955778436
+    "image": null,
+    "fetchedAt": 1798629391620
   },
   "https://www.sjohistoriska.se": {
     "image": "https://www.sjohistoriska.se/globalassets/sjohistoriska-museet/bilder/start/sjohistoriska_logo_blue.png",
-    "fetchedAt": 1795955779666
+    "fetchedAt": 1798629395358
   },
   "https://www.tickster.com/se/sv/events/ppkuycnvu3nldta/2027-02-12/yttling-jazz-sodra-teatern": {
     "image": "https://static.tickster.com/cdn-cgi/image/format=auto,width=960,height=540,fit=scale-down/30/28cbf1b2143cd6f04a2e2ef929b4b036c63819",
-    "fetchedAt": 1795955780878
+    "fetchedAt": 1798629397881
   },
   "https://kulturhusetstadsteatern.se/teater/sven-inte-sven": {
-    "image": "https://kulturhusetstadsteatern.se/sites/default/files/2026-03/SVEN%2C%20inte%20SVEN%20illustration%20%28utan%20ram%2C%20st%C3%A5ende%29_press.jpg",
-    "fetchedAt": 1795955779704
+    "image": null,
+    "fetchedAt": 1798629388896
   },
   "https://www.ticketmaster.se/event/torka-aldrig-tarar-utan-handskar-biljetter/926514769": {
     "image": null,
@@ -48077,7 +48077,7 @@
   },
   "https://www.tickster.com/se/sv/events/d2xalb07wne4px3/2027-03-05/bunt-b-k-stockholm": {
     "image": "https://static.tickster.com/cdn-cgi/image/format=auto,width=960,height=540,fit=scale-down/26/6b31c1ca29e6112c811b5dde918f00dabdf2e3",
-    "fetchedAt": 1795955783550
+    "fetchedAt": 1798629400370
   },
   "https://www.ticketmaster.se/event/maffia-comedy-superweekend-ann-westin-mfl-biljetter/177039605": {
     "image": null,
@@ -48089,11 +48089,11 @@
   },
   "https://www.tickster.com/se/sv/events/ag8xy5d9u174xvw/2027-02-13/balnatt-i-wien-wienerbal-2027": {
     "image": "https://static.tickster.com/cdn-cgi/image/format=auto,width=960,height=540,fit=scale-down/f6/b8ee8e7bd6673b99f46c4d32c8d5a7617e7676",
-    "fetchedAt": 1795955781180
+    "fetchedAt": 1798629398308
   },
   "https://www.tickster.com/se/sv/events/l1r73haf8a5x3be/2027-04-03/det-stora-monstret": {
     "image": "https://static.tickster.com/cdn-cgi/image/format=auto,width=960,height=540,fit=scale-down/08/27a5d80470d46e64c3b4d2b0efb9510d2b9216",
-    "fetchedAt": 1795955786891
+    "fetchedAt": 1798629401206
   },
   "https://secure.tickster.com/ppkuycnvu3nldta": {
     "image": null,
@@ -48113,7 +48113,7 @@
   },
   "https://www.tickster.com/se/sv/events/2z4z3c68kjv787w/2027-04-22/sync24-x-aes-dana": {
     "image": "https://static.tickster.com/cdn-cgi/image/format=auto,width=960,height=540,fit=scale-down/b4/522722276c207f06067ce9b8e83724aedcc867",
-    "fetchedAt": 1795955789222
+    "fetchedAt": 1798629401555
   },
   "https://www.ticketmaster.se/event/maffia-comedy-superweekend-ann-westin-mfl-biljetter/1391136993": {
     "image": null,
@@ -48133,11 +48133,11 @@
   },
   "https://biblioteket.stockholm.se/evenemang/advokatjour-653": {
     "image": "https://biblioteket.stockholm.se/cdn/strapi//large_Juridiskradgivningwebb_3afeb1a5a7.png",
-    "fetchedAt": 1795955779464
+    "fetchedAt": 1798629394675
   },
   "https://www.tickster.com/se/sv/events/mwcungvkpw7f7gm/2027-03-06/dance-your-heart-out-stockholm": {
     "image": "https://static.tickster.com/cdn-cgi/image/format=auto,width=960,height=540,fit=scale-down/7d/311a6f3d172951977d3dacb8b3034ac2e0cbf0",
-    "fetchedAt": 1795955783916
+    "fetchedAt": 1798629400424
   },
   "https://www.ticketmaster.se/event/torka-aldrig-tarar-utan-handskar-biljetter/1712901449": {
     "image": null,
@@ -48145,7 +48145,7 @@
   },
   "https://www.tickster.com/se/sv/events/l63dmhlfzfvtgye/2027-05-08/paranormal-festival": {
     "image": "https://static.tickster.com/cdn-cgi/image/format=auto,width=960,height=540,fit=scale-down/f0/34ff8168aa1cf62bf89d08b4c4361fb3dfadfb",
-    "fetchedAt": 1795955794417
+    "fetchedAt": 1798629402135
   },
   "https://biblioteket.stockholm.se/evenemang/pepparkakor-mat-och-maltidens-mening-1": {
     "image": "https://biblioteket.stockholm.se/cdn/strapi/large_mat_program_93a2da424f.png",
@@ -48153,7 +48153,7 @@
   },
   "https://biblioteket.stockholm.se/evenemang/hang-pa-bibblan-283": {
     "image": "https://biblioteket.stockholm.se/cdn/strapi//large_Kalender_HT_25_Haeng_pa_bibblan_c6efd09b72.jpg",
-    "fetchedAt": 1795955779470
+    "fetchedAt": 1798629394930
   },
   "https://secure.tickster.com/2z4z3c68kjv787w": {
     "image": null,
@@ -48161,7 +48161,7 @@
   },
   "https://www.tickster.com/se/sv/events/326v2lmhxzv1ebw/2027-03-09/saint-etienne": {
     "image": "https://static.tickster.com/cdn-cgi/image/format=auto,width=960,height=540,fit=scale-down/03/a55ae913ef76680c4a38ae2744aaf4844c1525",
-    "fetchedAt": 1795955798307
+    "fetchedAt": 1798629405698
   },
   "https://secure.tickster.com/mwcungvkpw7f7gm": {
     "image": null,
@@ -50169,7 +50169,7 @@
   },
   "https://www.sotm.se": {
     "image": null,
-    "fetchedAt": 1797378704054
+    "fetchedAt": 1798629390378
   },
   "https://www.meetup.com/stockholm-outdoor-adventures-and-healthy-living-meetup-group/events/317256563/": {
     "image": "https://secure.meetupstatic.com/photos/event/1/7/7/3/600_534066003.jpeg",
@@ -51233,7 +51233,7 @@
   },
   "https://perjosephson.se": {
     "image": null,
-    "fetchedAt": 1797101825374
+    "fetchedAt": 1798629390852
   },
   "https://fb.me/e/5ha03Z9xe": {
     "image": "https://lookaside.fbsbx.com/lookaside/crawler/media/?media_id=2313313512854279",
@@ -52885,7 +52885,7 @@
   },
   "https://secure.tickster.com/bj7k9f5epay6dm1": {
     "image": null,
-    "fetchedAt": 1795784862536
+    "fetchedAt": 1798629395893
   },
   "https://www.instagram.com/p/DfokIRzOM-_/": {
     "image": "https://scontent-lga3-2.cdninstagram.com/v/t51.82787-15/892986635_18027811919868889_1591166227192298823_n.jpg?stp=c243.0.729.729a_dst-jpg_e35_s640x640_tt6&_nc_cat=102&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiRkVFRC5iZXN0X2ltYWdlX3VybGdlbi5DMyJ9&_nc_ohc=IiBdBvgSPVYQ7kNvwEE-GKW&_nc_oc=AdoGOgtRqOsQvMpDcawiNmcx0cJlhvzQAVjKOozHJ_F8W2jqOrj_A7MfG2QxO2tcBAw&_nc_zt=23&_nc_ht=scontent-lga3-2.cdninstagram.com&_nc_gid=_h74rFKrxsPhXPsLO0Yo2Q&_nc_ss=7c389&_nc_ct=FQQlAhUKLDwVChUCAAAA&oh=00_AQWJ7WyBsL9JJvBQo_6mAQSNQqTaQWR-tIS1vqCwwVYbWQ&oe=6B2887D0",
@@ -56997,7 +56997,7 @@
   },
   "https://vildgavle.wordpress.com/skidlager-pa-hemmaplan-nyborjare/": {
     "image": null,
-    "fetchedAt": 1798196834478
+    "fetchedAt": 1798629389183
   },
   "https://blasarsymfonikerna.se/forestallning/nyarsgala-2026/": {
     "image": "https://blasarsymfonikerna.se/wp-content/uploads/2022/04/OG-image.jpg",
@@ -57165,7 +57165,7 @@
   },
   "https://gallerihantverket.se/event/medlemmarnas-julutstallning/": {
     "image": null,
-    "fetchedAt": 1798368232291
+    "fetchedAt": 1798629390701
   },
   "https://www.tickster.com/se/sv/events/zdvmleplkzdr01z/2026-11-28/julbord-kvall-evening-19-00": {
     "image": "https://static.tickster.com/cdn-cgi/image/format=auto,width=960,height=540,fit=scale-down/7d/21989e1d617941b41b79c0030ee84e0eaab2ca",
@@ -57632,8 +57632,8 @@
     "fetchedAt": 1795955751347
   },
   "https://marabouparken.se/karin-blomgren-alltjamt/": {
-    "image": "https://marabouparken.se/wp-content/uploads/2026/11/Karin-Blomgren-Alltjamt-wide.jpg",
-    "fetchedAt": 1795955753259
+    "image": null,
+    "fetchedAt": 1798629390671
   },
   "https://www.meetup.com/stockholm-philosophy-study-group/events/316899590/": {
     "image": "https://secure.meetupstatic.com/photos/event/c/1/d/c/600_536509628.jpeg",
@@ -57701,19 +57701,19 @@
   },
   "https://biblioteket.stockholm.se/evenemang/lust-att-skapa-lordagar-for-barn-och-deras-vuxna-22": {
     "image": "https://biblioteket.stockholm.se/cdn/strapi/large_Tisdagspyssel_e6fd3cbfc9.png",
-    "fetchedAt": 1795955782488
+    "fetchedAt": 1798629400320
   },
   "https://kulturhusetstadsteatern.se/teater/vart-behov-av-trost-ar-omattligt": {
-    "image": "https://kulturhusetstadsteatern.se/sites/default/files/2025-03/Vart-behov-av-trost-Foto-Sara-P-Borgstrom-14_press.jpg",
-    "fetchedAt": 1795955782492
+    "image": null,
+    "fetchedAt": 1798629399213
   },
   "https://kulturhusetstadsteatern.se/teater/dantes-gudomliga-komedi": {
-    "image": "https://kulturhusetstadsteatern.se/sites/default/files/2025-01/SOPPTEATERN_241108_CT11808_staende_press.jpg",
-    "fetchedAt": 1795955783796
+    "image": null,
+    "fetchedAt": 1798629388907
   },
   "https://www.tickster.com/se/sv/events/9a9wgvblkb93lvt/2027-03-26/26-3-carcass-rotten-sound-bat-debaser": {
     "image": "https://static.tickster.com/cdn-cgi/image/format=auto,width=960,height=540,fit=scale-down/bd/3b7ca69e8114b7b9c4fb20f244f1564c8e67ea",
-    "fetchedAt": 1795955786177
+    "fetchedAt": 1798629400937
   },
   "https://biljett.debaser.se/9a9wgvblkb93lvt": {
     "image": null,
@@ -57721,7 +57721,7 @@
   },
   "https://www.tickster.com/se/sv/events/jafy0bdemp3hbzw/2027-04-15/jens-ulvsand": {
     "image": "https://static.tickster.com/cdn-cgi/image/format=auto,width=960,height=540,fit=scale-down/66/9c1dbd600a339c23fbce155326021069538f2a",
-    "fetchedAt": 1795955788425
+    "fetchedAt": 1798629401455
   },
   "https://secure.tickster.com/jafy0bdemp3hbzw": {
     "image": null,
@@ -57729,7 +57729,7 @@
   },
   "https://www.tickster.com/se/sv/events/g1vt8eccg6lvhkj/2027-04-26/stallshowen-2027": {
     "image": "https://static.tickster.com/cdn-cgi/image/format=auto,width=960,height=540,fit=scale-down/ff/e7b13679769e7acae789a38b1fd12aed4330ff",
-    "fetchedAt": 1795955790747
+    "fetchedAt": 1798629401850
   },
   "https://shop.showtic.se/g1vt8eccg6lvhkj": {
     "image": null,
@@ -57737,7 +57737,7 @@
   },
   "https://www.tickster.com/se/sv/events/mzkf1f81dm0gkfw/2027-05-09/evil-dead-the-musical": {
     "image": "https://static.tickster.com/cdn-cgi/image/format=auto,width=960,height=540,fit=scale-down/5a/cc7a01b2a9fdc3354930a57076ea15824ed708",
-    "fetchedAt": 1795955791034
+    "fetchedAt": 1798629402138
   },
   "https://secure.tickster.com/mzkf1f81dm0gkfw": {
     "image": null,
@@ -57745,7 +57745,7 @@
   },
   "https://www.tickster.com/se/sv/events/e2bkklhvfztj1y2/2027-05-08/evil-dead-the-musical": {
     "image": "https://static.tickster.com/cdn-cgi/image/format=auto,width=960,height=540,fit=scale-down/5a/cc7a01b2a9fdc3354930a57076ea15824ed708",
-    "fetchedAt": 1795955794214
+    "fetchedAt": 1798629401863
   },
   "https://secure.tickster.com/e2bkklhvfztj1y2": {
     "image": null,
@@ -57753,7 +57753,7 @@
   },
   "https://www.tickster.com/se/sv/events/jzmc9ke3ct0u3d1/2027-03-28/negar-zarassi-and-dream-big-orchestra": {
     "image": "https://static.tickster.com/cdn-cgi/image/format=auto,width=960,height=540,fit=scale-down/92/768576375c1cdb407cb925876b85b807ba0283",
-    "fetchedAt": 1795955794936
+    "fetchedAt": 1798629404098
   },
   "https://secure.tickster.com/jzmc9ke3ct0u3d1": {
     "image": null,
@@ -64165,7 +64165,7 @@
   },
   "https://secure.tickster.com/170l04mljua01gk": {
     "image": null,
-    "fetchedAt": 1798368242112
+    "fetchedAt": 1798629403171
   },
   "https://biblioteket.stockholm.se/evenemang/familjelordag-115": {
     "image": "https://biblioteket.stockholm.se/cdn/strapi/large_Familjeloerdag_eb9ca0daee.jpg",
@@ -64181,7 +64181,7 @@
   },
   "https://biljett.debaser.se/f4x92vh2kujrhjd": {
     "image": null,
-    "fetchedAt": 1798368242120
+    "fetchedAt": 1798629403266
   },
   "https://kulturhusetstadsteatern.se/bio/minotaur": {
     "image": "https://kulturhusetstadsteatern.se/sites/default/files/2026-12/minotaur_1440x2057px.jpg",
@@ -64293,11 +64293,11 @@
   },
   "https://kulturbiljetter.se/varukorg/9379/43170/first-date-the-musical/": {
     "image": null,
-    "fetchedAt": 1798368236822
+    "fetchedAt": 1798629397130
   },
   "https://kulturbiljetter.se/varukorg/9379/43172/first-date-the-musical/": {
     "image": null,
-    "fetchedAt": 1798368237311
+    "fetchedAt": 1798629397423
   },
   "https://biblioteket.stockholm.se/evenemang/jullov-i-ateljen-7": {
     "image": "https://biblioteket.stockholm.se/cdn/strapi/large_Kopia_av_Jullov_webbpuff_1200x630_a9739b58da.png",
@@ -64309,7 +64309,7 @@
   },
   "https://kulturbiljetter.se/varukorg/9378/43163/patrik/": {
     "image": null,
-    "fetchedAt": 1798368237084
+    "fetchedAt": 1798629396947
   },
   "https://biblioteket.stockholm.se/evenemang/hoglasning-113": {
     "image": "https://biblioteket.stockholm.se/cdn/strapi/large_Kopia_av_Bild_evenemang_hemsidan_83_3f4b7bde54.png",
@@ -64321,7 +64321,7 @@
   },
   "https://kulturbiljetter.se/varukorg/9378/43164/patrik/": {
     "image": null,
-    "fetchedAt": 1798368237312
+    "fetchedAt": 1798629397317
   },
   "https://biblioteket.stockholm.se/evenemang/basta-biblioteksklubben-70": {
     "image": "https://biblioteket.stockholm.se/cdn/strapi/large_Kopia_av_Bild_evenemang_hemsidan_81_0fc4a36444.png",
@@ -64337,7 +64337,7 @@
   },
   "https://kulturbiljetter.se/varukorg/9379/43171/first-date-the-musical/": {
     "image": null,
-    "fetchedAt": 1798368237355
+    "fetchedAt": 1798629396877
   },
   "https://biblioteket.stockholm.se/evenemang/sagolasning-21": {
     "image": "https://biblioteket.stockholm.se/cdn/strapi/large_Kopia_av_Bild_evenemang_hemsidan_82_4fd7c70c07.png",
@@ -64345,11 +64345,11 @@
   },
   "https://kulturbiljetter.se/varukorg/9379/43173/first-date-the-musical/": {
     "image": null,
-    "fetchedAt": 1798368237650
+    "fetchedAt": 1798629397938
   },
   "https://www.ticketmaster.se/event/hagar-malin-hellkvist-sellen-driv-hunger-biljetter/1657259951": {
     "image": null,
-    "fetchedAt": 1798368237420
+    "fetchedAt": 1798629397766
   },
   "https://biblioteket.stockholm.se/evenemang/sangstund-for-0-2-ar-7": {
     "image": "https://biblioteket.stockholm.se/cdn/strapi//large_Sang_och_saga_0_2_ar_42414bdb97.jpg",
@@ -64369,11 +64369,11 @@
   },
   "https://www.ticketmaster.se/event/hagar-malin-hellkvist-sellen-driv-hunger-biljetter/999635666": {
     "image": null,
-    "fetchedAt": 1798368237403
+    "fetchedAt": 1798629397600
   },
   "https://kulturbiljetter.se/varukorg/9379/43174/first-date-the-musical/": {
     "image": null,
-    "fetchedAt": 1798368237729
+    "fetchedAt": 1798629398069
   },
   "https://biblioteket.stockholm.se/evenemang/hoglasning-117": {
     "image": "https://biblioteket.stockholm.se/cdn/strapi/large_Kopia_av_Bild_evenemang_hemsidan_83_3f4b7bde54.png",
@@ -64381,11 +64381,11 @@
   },
   "https://www.ticketmaster.se/event/hagar-malin-hellkvist-sellen-driv-hunger-biljetter/1089392822": {
     "image": null,
-    "fetchedAt": 1798368238104
+    "fetchedAt": 1798629398404
   },
   "https://kulturbiljetter.se/varukorg/9378/43165/patrik/": {
     "image": null,
-    "fetchedAt": 1798368237730
+    "fetchedAt": 1798629398291
   },
   "https://biblioteket.stockholm.se/evenemang/kreativ-timme-for-3-6-ar-23": {
     "image": "https://biblioteket.stockholm.se/cdn/strapi//large_Kreativ_eftermiddag_3_6_ar_ede63ba1e5.png",
@@ -64393,11 +64393,11 @@
   },
   "https://kulturbiljetter.se/varukorg/9377/43184/s%C3%A5-mycket-blommor/": {
     "image": null,
-    "fetchedAt": 1798368238591
+    "fetchedAt": 1798629399038
   },
   "https://kulturbiljetter.se/varukorg/9378/43166/patrik/": {
     "image": null,
-    "fetchedAt": 1798368238446
+    "fetchedAt": 1798629398979
   },
   "https://biblioteket.stockholm.se/evenemang/basta-biblioteksklubben-71": {
     "image": "https://biblioteket.stockholm.se/cdn/strapi/large_Kopia_av_Bild_evenemang_hemsidan_81_0fc4a36444.png",
@@ -64413,7 +64413,7 @@
   },
   "https://kulturbiljetter.se/varukorg/9377/43185/s%C3%A5-mycket-blommor/": {
     "image": null,
-    "fetchedAt": 1798368239083
+    "fetchedAt": 1798629399581
   },
   "https://biblioteket.stockholm.se/evenemang/poesitraffar-om-sonja-akesson-1": {
     "image": "https://biblioteket.stockholm.se/cdn/strapi/large_poesi_5_afaa8826ef.png",
@@ -64461,7 +64461,7 @@
   },
   "https://www.ticketmaster.se/event/ccap-armin-hokmi-double-bill-biljetter/1284585169": {
     "image": null,
-    "fetchedAt": 1798368239462
+    "fetchedAt": 1798629400036
   },
   "https://biblioteket.stockholm.se/evenemang/prova-pa-rollspel-59": {
     "image": "https://biblioteket.stockholm.se/cdn/strapi//large_prova_rollspel_36efe2e0df.png",
@@ -64469,7 +64469,7 @@
   },
   "https://www.ticketmaster.se/event/ccap-armin-hokmi-double-bill-biljetter/1859348900": {
     "image": null,
-    "fetchedAt": 1798368239538
+    "fetchedAt": 1798629388203
   },
   "https://biblioteket.stockholm.se/evenemang/hoglasning-119": {
     "image": "https://biblioteket.stockholm.se/cdn/strapi/large_Kopia_av_Bild_evenemang_hemsidan_83_3f4b7bde54.png",
@@ -64573,7 +64573,7 @@
   },
   "https://secure.tickster.com/bgyd47dv30gl8gh": {
     "image": null,
-    "fetchedAt": 1798368241120
+    "fetchedAt": 1798629401574
   },
   "https://biblioteket.stockholm.se/evenemang/basta-biblioteksklubben-74": {
     "image": "https://biblioteket.stockholm.se/cdn/strapi/large_Kopia_av_Bild_evenemang_hemsidan_81_0fc4a36444.png",
@@ -64581,7 +64581,7 @@
   },
   "https://secure.tickster.com/ku864knxjdhdwgy": {
     "image": null,
-    "fetchedAt": 1798368242297
+    "fetchedAt": 1798629402607
   },
   "https://kulturhusetstadsteatern.se/barn-ung/fem-myror-konsert-0": {
     "image": "https://kulturhusetstadsteatern.se/sites/default/files/2026-12/Fem%20myror_press.jpg",
@@ -64633,7 +64633,7 @@
   },
   "https://secure.tickster.com/25j7ev9t0cf4ab9": {
     "image": null,
-    "fetchedAt": 1798368242428
+    "fetchedAt": 1798629402624
   },
   "https://biblioteket.stockholm.se/evenemang/syjunta-pa-bibblan-9": {
     "image": "https://biblioteket.stockholm.se/cdn/strapi/large_syjunta_VT_27strapi_34e3580e68.png",
@@ -66525,7 +66525,7 @@
   },
   "https://secure.tickster.com/vr9hcfv6j0ban8z": {
     "image": null,
-    "fetchedAt": 1798368239947
+    "fetchedAt": 1798629400275
   },
   "https://allevents.in/stockholm/the-real-group-en-sprakande-jul-sÖdra-teatern/200031112369155": {
     "image": "https://cdn-az.allevents.in/events2/banners/f31336329180beef2f8349d94846af2f72fc3cd77a8d09d06291a1e0443b6c5a-rimg-w768-h960-dc380808-gmir?v=1795484814",
@@ -66609,7 +66609,7 @@
   },
   "https://www.ticketmaster.se/event/fredrik-benke-rydman--romeo--julia-death-of-love-biljetter/422909985": {
     "image": null,
-    "fetchedAt": 1798368232174
+    "fetchedAt": 1798629390287
   },
   "https://www.ticketmaster.se/event/fredrik-benke-rydman--romeo--julia-death-of-love-biljetter/1272155446": {
     "image": null,
@@ -66617,7 +66617,7 @@
   },
   "https://www.ticketmaster.se/event/fredrik-benke-rydman--romeo--julia-death-of-love-biljetter/216190998": {
     "image": null,
-    "fetchedAt": 1798368232786
+    "fetchedAt": 1798629390950
   },
   "https://biblioteket.stockholm.se/evenemang/sprakcafe-pa-svenska-2060": {
     "image": "https://biblioteket.stockholm.se/cdn/strapi//large_kategori_sprakcafe_2_538a8e39c9.jpg",
@@ -66625,11 +66625,11 @@
   },
   "https://www.ticketmaster.se/event/fredrik-benke-rydman--romeo--julia-death-of-love-biljetter/1256828223": {
     "image": null,
-    "fetchedAt": 1798368232970
+    "fetchedAt": 1798629391310
   },
   "https://www.ticketmaster.se/event/fredrik-benke-rydman--romeo--julia-death-of-love-biljetter/394083654": {
     "image": null,
-    "fetchedAt": 1798368232679
+    "fetchedAt": 1798629390785
   },
   "https://allevents.in/stockholm/filharmonins-dag/200030298695329": {
     "image": "https://cdn-az.allevents.in/events2/banners/a3cb51847eaeca7bbdcbfacce3de9578fafd216cc1b0b1aff2a1d997d5889a2f-rimg-w960-h666-dc080808-gmir?v=1797754932",
@@ -66637,35 +66637,35 @@
   },
   "https://www.ticketmaster.se/event/fredrik-benke-rydman--romeo--julia-death-of-love-biljetter/1224834653": {
     "image": null,
-    "fetchedAt": 1798368233030
+    "fetchedAt": 1798629391419
   },
   "https://www.ticketmaster.se/event/fredrik-benke-rydman--romeo--julia-death-of-love-biljetter/1452404976": {
     "image": null,
-    "fetchedAt": 1798368233130
+    "fetchedAt": 1798629392005
   },
   "https://www.ticketmaster.se/event/fredrik-benke-rydman--romeo--julia-death-of-love-biljetter/1868183241": {
     "image": null,
-    "fetchedAt": 1798368233464
+    "fetchedAt": 1798629392276
   },
   "https://www.ticketmaster.se/event/fredrik-benke-rydman--romeo--julia-death-of-love-biljetter/152982573": {
     "image": null,
-    "fetchedAt": 1798368234536
+    "fetchedAt": 1798629393183
   },
   "https://www.ticketmaster.se/event/fredrik-benke-rydman--romeo--julia-death-of-love-biljetter/1319569782": {
     "image": null,
-    "fetchedAt": 1798368234798
+    "fetchedAt": 1798629393649
   },
   "https://www.ticketmaster.se/event/fredrik-benke-rydman--romeo--julia-death-of-love-biljetter/1251529738": {
     "image": null,
-    "fetchedAt": 1798368234897
+    "fetchedAt": 1798629388069
   },
   "https://www.ticketmaster.se/event/fredrik-benke-rydman--romeo--julia-death-of-love-biljetter/1030305341": {
     "image": null,
-    "fetchedAt": 1798368235028
+    "fetchedAt": 1798629393765
   },
   "https://www.ticketmaster.se/event/fredrik-benke-rydman--romeo--julia-death-of-love-biljetter/794793639": {
     "image": null,
-    "fetchedAt": 1798368235818
+    "fetchedAt": 1798629394847
   },
   "https://biblioteket.stockholm.se/evenemang/babybabbel-69": {
     "image": "https://biblioteket.stockholm.se/cdn/strapi/large_hemsidan_babybabbel_3b32e23e4e.png",
@@ -66677,19 +66677,19 @@
   },
   "https://www.ticketmaster.se/event/fredrik-benke-rydman--romeo--julia-death-of-love-biljetter/1394937558": {
     "image": null,
-    "fetchedAt": 1798368235955
+    "fetchedAt": 1798629395207
   },
   "https://www.ticketmaster.se/event/fredrik-benke-rydman--romeo--julia-death-of-love-biljetter/1783771831": {
     "image": null,
-    "fetchedAt": 1798368236255
+    "fetchedAt": 1798629395332
   },
   "https://www.ticketmaster.se/event/fredrik-benke-rydman--romeo--julia-death-of-love-biljetter/603187860": {
     "image": null,
-    "fetchedAt": 1798368236582
+    "fetchedAt": 1798629396404
   },
   "https://www.ticketmaster.se/event/fredrik-benke-rydman--romeo--julia-death-of-love-biljetter/1220198140": {
     "image": null,
-    "fetchedAt": 1798368236965
+    "fetchedAt": 1798629396871
   },
   "https://biblioteket.stockholm.se/evenemang/pekboksklubb-49": {
     "image": "https://biblioteket.stockholm.se/cdn/strapi//large_pekboksklubb_33a44104c4.png",
@@ -66697,7 +66697,7 @@
   },
   "https://www.ticketmaster.se/event/fredrik-benke-rydman--romeo--julia-death-of-love-biljetter/1000541559": {
     "image": null,
-    "fetchedAt": 1798368237115
+    "fetchedAt": 1798629397107
   },
   "https://biblioteket.stockholm.se/evenemang/stickcafe-446": {
     "image": "https://biblioteket.stockholm.se/cdn/strapi/large_download_3ff8a87d9d.jpg",
@@ -66725,7 +66725,7 @@
   },
   "https://www.ticketmaster.se/event/us-and-them-part-ii-time--en-hyllningskonsert-till-pink-floyd-biljetter/1752064370": {
     "image": null,
-    "fetchedAt": 1798368238108
+    "fetchedAt": 1798629398425
   },
   "https://www.tickster.com/se/sv/events/8l1lbkax2fcxw8l/2027-02-13/storseans-med-leo-eid-stockholm": {
     "image": "https://static.tickster.com/cdn-cgi/image/format=auto,width=960,height=540,fit=scale-down/25/63e38c8577b35fc5ebee6e2b866045b1d4616e",
@@ -66737,11 +66737,11 @@
   },
   "https://www.ticketmaster.se/event/us-and-them-part-ii-time-en-hyllningskonsert-till-pink-floyd-biljetter/94567643": {
     "image": null,
-    "fetchedAt": 1798368238388
+    "fetchedAt": 1798629398706
   },
   "https://secure.tickster.com/ya5guldj7hy2xgl": {
     "image": null,
-    "fetchedAt": 1798368238098
+    "fetchedAt": 1798629398501
   },
   "https://biblioteket.stockholm.se/evenemang/stickcafe-449": {
     "image": "https://biblioteket.stockholm.se/cdn/strapi/large_download_3ff8a87d9d.jpg",
@@ -66749,7 +66749,7 @@
   },
   "https://biljett.solvalla.se/50xp1clv44kk7pg": {
     "image": null,
-    "fetchedAt": 1798368238582
+    "fetchedAt": 1798629398736
   },
   "https://biblioteket.stockholm.se/evenemang/stickcafe-450": {
     "image": "https://biblioteket.stockholm.se/cdn/strapi/large_download_3ff8a87d9d.jpg",
@@ -66777,11 +66777,11 @@
   },
   "https://secure.tickster.com/8l1lbkax2fcxw8l": {
     "image": null,
-    "fetchedAt": 1798368238736
+    "fetchedAt": 1798629399051
   },
   "https://biljett.solvalla.se/4ln5hd9gpc2t8hm": {
     "image": null,
-    "fetchedAt": 1798368239076
+    "fetchedAt": 1798629399100
   },
   "https://biblioteket.stockholm.se/evenemang/pekboksklubb-55": {
     "image": "https://biblioteket.stockholm.se/cdn/strapi//large_pekboksklubb_33a44104c4.png",
@@ -66797,11 +66797,11 @@
   },
   "https://ra.co/events/2569551": {
     "image": null,
-    "fetchedAt": 1798368240093
+    "fetchedAt": 1798629400397
   },
   "https://secure.tickster.com/xf219ft6y46n512": {
     "image": null,
-    "fetchedAt": 1798368239098
+    "fetchedAt": 1798629399608
   },
   "https://biblioteket.stockholm.se/evenemang/babybabbel-72": {
     "image": "https://biblioteket.stockholm.se/cdn/strapi/large_hemsidan_babybabbel_3b32e23e4e.png",
@@ -66845,7 +66845,7 @@
   },
   "https://biljett.solvalla.se/7r4vdxgbx92jvla": {
     "image": null,
-    "fetchedAt": 1798368239888
+    "fetchedAt": 1798629400576
   },
   "https://www.tickster.com/se/sv/events/bpbmj41pu3554hb/2027-03-20/20-3-zacke-debaser-strand": {
     "image": "https://static.tickster.com/cdn-cgi/image/format=auto,width=960,height=540,fit=scale-down/73/5be93c2fc892eeffe58f25a3f1cace019f775f",
@@ -66861,11 +66861,11 @@
   },
   "https://biljett.solvalla.se/vcjnwjdv9fe0nxx": {
     "image": null,
-    "fetchedAt": 1798368240513
+    "fetchedAt": 1798629401187
   },
   "https://secure.tickster.com/phd28bkbk91emv9": {
     "image": null,
-    "fetchedAt": 1798368240481
+    "fetchedAt": 1798629390046
   },
   "https://www.tickster.com/se/sv/events/pc35zcmty514cdj/2027-03-31/hantverkskvallar-fritt-broderi": {
     "image": "https://static.tickster.com/cdn-cgi/image/format=auto,width=960,height=540,fit=scale-down/62/bcfc353b441ef752790f8cb7092f6fca75e3fa",
@@ -66877,7 +66877,7 @@
   },
   "https://secure.tickster.com/zkvr75bj0p8cx79": {
     "image": null,
-    "fetchedAt": 1798368240911
+    "fetchedAt": 1798629401472
   },
   "https://www.tickster.com/se/sv/events/jmw9w1dvwdnuc8w/2027-04-03/lordagstrav-med-v75": {
     "image": "https://static.tickster.com/cdn-cgi/image/format=auto,width=960,height=540,fit=scale-down/69/e86c82939210cca8531f0c2cf25414a0fe69a2",
@@ -66885,7 +66885,7 @@
   },
   "https://secure.tickster.com/a4y4buca490hd71": {
     "image": null,
-    "fetchedAt": 1798368241135
+    "fetchedAt": 1798629401799
   },
   "https://www.meetup.com/sthlm-sports-outdoors/events/317865641/": {
     "image": "https://secure.meetupstatic.com/photos/event/6/f/4/b/600_532708491.jpeg",
@@ -66893,15 +66893,15 @@
   },
   "https://biljett.solvalla.se/ch1znduay21615m": {
     "image": null,
-    "fetchedAt": 1798368241533
+    "fetchedAt": 1798629402328
   },
   "https://secure.tickster.com/pc35zcmty514cdj": {
     "image": null,
-    "fetchedAt": 1798368241538
+    "fetchedAt": 1798629401898
   },
   "https://www.ticketmaster.se/event/fredrik-benke-rydman--romeo--julia-death-of-love-biljetter/596418382": {
     "image": null,
-    "fetchedAt": 1798368241798
+    "fetchedAt": 1798629402552
   },
   "https://biblioteket.stockholm.se/evenemang/sprakcafe-pa-engelska-310": {
     "image": "https://biblioteket.stockholm.se/cdn/strapi/large_England3_webb_8334373b0c.jpg",
@@ -66909,11 +66909,11 @@
   },
   "https://biljett.debaser.se/bpbmj41pu3554hb": {
     "image": null,
-    "fetchedAt": 1798368241443
+    "fetchedAt": 1798629402018
   },
   "https://biljett.solvalla.se/jmw9w1dvwdnuc8w": {
     "image": null,
-    "fetchedAt": 1798368241755
+    "fetchedAt": 1798629402060
   },
   "https://www.tickster.com/se/sv/events/c1j20vm8wn0l1f8/2027-02-17/kvallstrav": {
     "image": "https://static.tickster.com/cdn-cgi/image/format=auto,width=960,height=540,fit=scale-down/7b/026704f7f5fc34c6aa5135d7bacfb395db50f7",
@@ -66929,7 +66929,7 @@
   },
   "https://www.ticketmaster.se/event/fredrik-benke-rydman--romeo--julia-death-of-love-biljetter/606181774": {
     "image": null,
-    "fetchedAt": 1798368243034
+    "fetchedAt": 1798629403728
   },
   "https://www.tickster.com/se/sv/events/6e0gegxp83hcuuy/2027-03-18/gramelsens-son-servitoren-cervieng": {
     "image": "https://static.tickster.com/cdn-cgi/image/format=auto,width=960,height=540,fit=scale-down/24/737f9e59ab884803605ceffd26a6e86a221610",
@@ -66949,7 +66949,7 @@
   },
   "https://www.ticketmaster.se/event/fredrik-benke-rydman--romeo--julia-death-of-love-biljetter/1406477404": {
     "image": null,
-    "fetchedAt": 1798368242916
+    "fetchedAt": 1798629403375
   },
   "https://www.tickster.com/se/sv/events/f0jxag5j9p9nh88/2027-03-14/med-smak-av-kanel-svartpeppar-och-muskotnot": {
     "image": "https://static.tickster.com/cdn-cgi/image/format=auto,width=960,height=540,fit=scale-down/7d/098d6d76da316254fdd6d4ad32ac1b87184921",
@@ -66961,11 +66961,11 @@
   },
   "https://www.ticketmaster.se/event/fredrik-benke-rydman--romeo--julia-death-of-love-biljetter/443321317": {
     "image": null,
-    "fetchedAt": 1798368243137
+    "fetchedAt": 1798629403944
   },
   "https://www.ticketmaster.se/event/fredrik-benke-rydman--romeo--julia-death-of-love-biljetter/1522917287": {
     "image": null,
-    "fetchedAt": 1798368243967
+    "fetchedAt": 1798629403840
   },
   "https://biljett.fcsthlm.com/rfyugepytpb8nht": {
     "image": "https://static.tickster.com/cdn-cgi/image/format=jpeg,width=1080,fit=scale-down/eb/ad3a670ae9097a20ad288a346ce5b9dee956d5",
@@ -66973,7 +66973,7 @@
   },
   "https://biljett.solvalla.se/c1j20vm8wn0l1f8": {
     "image": null,
-    "fetchedAt": 1798368242813
+    "fetchedAt": 1798629404201
   },
   "https://biblioteket.stockholm.se/evenemang/sprakcafe-pa-svenska-2081": {
     "image": "https://biblioteket.stockholm.se/cdn/strapi//large_kategori_sprakcafe_2_538a8e39c9.jpg",
@@ -66985,7 +66985,7 @@
   },
   "https://secure.tickster.com/6e0gegxp83hcuuy": {
     "image": null,
-    "fetchedAt": 1798368243100
+    "fetchedAt": 1798629404252
   },
   "https://www.tickster.com/se/sv/events/ukj3xzdve7lhkyd/2027-02-24/stenalderns-slutfas-i-vastsverige": {
     "image": "https://static.tickster.com/cdn-cgi/image/format=auto,width=960,height=540,fit=scale-down/94/aec4d5077cb6470ec7303966d9a036e857afb0",
@@ -66993,7 +66993,7 @@
   },
   "https://biljett.solvalla.se/3mk6y4k9pcw0g6f": {
     "image": null,
-    "fetchedAt": 1798368242843
+    "fetchedAt": 1798629404171
   },
   "https://www.tickster.com/se/sv/events/n55xjzd0mylc0yl/2027-03-24/kvallstrav": {
     "image": "https://static.tickster.com/cdn-cgi/image/format=auto,width=960,height=540,fit=scale-down/5f/34e2d1eac599bc7b4758a585d5ff7ce9d48f5d",
@@ -67005,27 +67005,27 @@
   },
   "https://secure.tickster.com/xehw1pb1j8rppye": {
     "image": null,
-    "fetchedAt": 1798368244159
+    "fetchedAt": 1798629405286
   },
   "https://secure.tickster.com/f0jxag5j9p9nh88": {
     "image": null,
-    "fetchedAt": 1798368244233
+    "fetchedAt": 1798629405229
   },
   "https://secure.tickster.com/4tjycv0hc7zzgue": {
     "image": null,
-    "fetchedAt": 1798368244752
+    "fetchedAt": 1798629405377
   },
   "https://secure.tickster.com/ukj3xzdve7lhkyd": {
     "image": null,
-    "fetchedAt": 1798368244800
+    "fetchedAt": 1798629405412
   },
   "https://biljett.solvalla.se/n55xjzd0mylc0yl": {
     "image": null,
-    "fetchedAt": 1798368244965
+    "fetchedAt": 1798629403709
   },
   "https://secure.tickster.com/l1c1cbz22ku8fcn": {
     "image": null,
-    "fetchedAt": 1798368244103
+    "fetchedAt": 1798629406821
   },
   "https://www.tickster.com/se/sv/events/bkucw3y9u9yp5hr/2027-04-21/kvallstrav": {
     "image": "https://static.tickster.com/cdn-cgi/image/format=auto,width=960,height=540,fit=scale-down/9e/0a49e81b6c232be2be96bb2ff71cd78f02f3bb",
@@ -68193,7 +68193,7 @@
   },
   "https://ra.co/events/2615409": {
     "image": null,
-    "fetchedAt": 1798368232230
+    "fetchedAt": 1798629390680
   },
   "https://www.meetup.com/nordic-society/events/317145400/": {
     "image": "https://secure.meetupstatic.com/photos/event/9/3/5/b/600_535177723.jpeg",
@@ -68245,7 +68245,7 @@
   },
   "https://kulturbiljetter.se/varukorg/9177/43315/predikaren/": {
     "image": null,
-    "fetchedAt": 1798368234462
+    "fetchedAt": 1798629393298
   },
   "https://biblioteket.stockholm.se/evenemang/barnkonsert-alla-ar-barn-med-britta-persson-och-band-1": {
     "image": "https://biblioteket.stockholm.se/cdn/strapi/large_2_c4d5ee2887.png",
@@ -68253,11 +68253,11 @@
   },
   "https://secure.tickster.com/a475dp0jblw1zfb": {
     "image": null,
-    "fetchedAt": 1798368234089
+    "fetchedAt": 1798629392474
   },
   "https://shop.showtic.se/lmufbv4kbchcc57": {
     "image": null,
-    "fetchedAt": 1798368234515
+    "fetchedAt": 1798629392544
   },
   "https://www.tickster.com/se/sv/events/8mw87wd5g8j10v2/2027-01-16/oh-what-a-night": {
     "image": "https://static.tickster.com/cdn-cgi/image/format=auto,width=960,height=540,fit=scale-down/15/45689dc562196a2cd038c53ae9ba036d781507",
@@ -68273,7 +68273,7 @@
   },
   "https://shop.showtic.se/cjdyjltlg3hlrtc": {
     "image": null,
-    "fetchedAt": 1798368234277
+    "fetchedAt": 1798629393447
   },
   "https://biblioteket.stockholm.se/evenemang/classic-literature-bookclub-12": {
     "image": "https://biblioteket.stockholm.se/cdn/strapi/large_Webbkalender_ideer_5_4e5ce26c1a.png",
@@ -68289,7 +68289,7 @@
   },
   "https://shop.showtic.se/l92vmcbd0x0pmzk": {
     "image": null,
-    "fetchedAt": 1798368234881
+    "fetchedAt": 1798629392392
   },
   "https://www.eventbrite.se/e/samtal-tystnadens-sprak-tickets-2006053942343": {
     "image": "https://www.eventbrite.se/_next/image?url=https%3A%2F%2Fimg.evbuc.com%2Fhttps%253A%252F%252Fcdn.evbuc.com%252Fimages%252F1187988245%252F464814315631%252F1%252Foriginal.20260701-092655%3Fcrop%3Dfocalpoint%26fit%3Dcrop%26w%3D940%26auto%3Dformat%252Ccompress%26q%3D75%26sharp%3D10%26fp-x%3D0.5%26fp-y%3D0.5%26s%3D7de9e9a25cc413a552fbe36146a18999&w=940&q=75",
@@ -68301,7 +68301,7 @@
   },
   "https://shop.showtic.se/8mw87wd5g8j10v2": {
     "image": null,
-    "fetchedAt": 1798368234689
+    "fetchedAt": 1798629393638
   },
   "https://www.tickster.com/se/sv/events/hj2lgrtyhbl9184/2027-01-22/22-1-spela-hakan-debaser-klubben": {
     "image": "https://static.tickster.com/cdn-cgi/image/format=auto,width=960,height=540,fit=scale-down/89/da40f162ec8e95252cd32e95f2a27eb4f3340f",
@@ -68309,7 +68309,7 @@
   },
   "https://secure.tickster.com/drz23pvtwr2k1ry": {
     "image": null,
-    "fetchedAt": 1798368234585
+    "fetchedAt": 1798629393472
   },
   "https://www.tickster.com/se/sv/events/ne3nj8dg2ymtpwc/2027-01-22/oh-what-a-night": {
     "image": "https://static.tickster.com/cdn-cgi/image/format=auto,width=960,height=540,fit=scale-down/15/45689dc562196a2cd038c53ae9ba036d781507",
@@ -68321,7 +68321,7 @@
   },
   "https://shop.showtic.se/t91r9kvtkkexh7m": {
     "image": null,
-    "fetchedAt": 1798368235461
+    "fetchedAt": 1798629393961
   },
   "https://www.tickster.com/se/sv/events/6z7mhw0g3zb11rk/2027-01-23/oh-what-a-night": {
     "image": "https://static.tickster.com/cdn-cgi/image/format=auto,width=960,height=540,fit=scale-down/15/45689dc562196a2cd038c53ae9ba036d781507",
@@ -68341,7 +68341,7 @@
   },
   "https://shop.showtic.se/ne3nj8dg2ymtpwc": {
     "image": null,
-    "fetchedAt": 1798368235713
+    "fetchedAt": 1798629394732
   },
   "https://biljett.debaser.se/hj2lgrtyhbl9184": {
     "image": null,
@@ -68365,7 +68365,7 @@
   },
   "https://secure.tickster.com/6l2vravel1m9wg8": {
     "image": null,
-    "fetchedAt": 1798368235779
+    "fetchedAt": 1798629390171
   },
   "https://www.eventbrite.se/e/burns-night-an-evening-with-the-best-of-scotch-tickets-2005093666131": {
     "image": "https://www.eventbrite.se/_next/image?url=https%3A%2F%2Fimg.evbuc.com%2Fhttps%253A%252F%252Fcdn.evbuc.com%252Fimages%252F1198334838%252F2982550019086%252F1%252Foriginal.20261119-173219%3Fcrop%3Dfocalpoint%26fit%3Dcrop%26w%3D940%26auto%3Dformat%252Ccompress%26q%3D75%26sharp%3D10%26fp-x%3D0.5%26fp-y%3D0.5%26s%3D85fbd92cf69766d0a7a99e6c3bc3f66d&w=940&q=75",
@@ -68385,7 +68385,7 @@
   },
   "https://shop.showtic.se/6z7mhw0g3zb11rk": {
     "image": null,
-    "fetchedAt": 1798368235861
+    "fetchedAt": 1798629389513
   },
   "https://www.tickster.com/se/sv/events/l6n3x4dptc5gdbx/2027-01-29/oh-what-a-night": {
     "image": "https://static.tickster.com/cdn-cgi/image/format=auto,width=960,height=540,fit=scale-down/15/45689dc562196a2cd038c53ae9ba036d781507",
@@ -68405,27 +68405,27 @@
   },
   "https://biljett.debaser.se/7kwrm40zz4dp74h": {
     "image": null,
-    "fetchedAt": 1798368236199
+    "fetchedAt": 1798629389816
   },
   "https://shop.showtic.se/ntfu597hv9gxdrc": {
     "image": null,
-    "fetchedAt": 1798368236491
+    "fetchedAt": 1798629395939
   },
   "https://secure.tickster.com/5wmx2yw8ufx1cw9": {
     "image": null,
-    "fetchedAt": 1798368236541
+    "fetchedAt": 1798629395136
   },
   "https://shop.showtic.se/l6n3x4dptc5gdbx": {
     "image": null,
-    "fetchedAt": 1798368236848
+    "fetchedAt": 1798629396330
   },
   "https://secure.tickster.com/agf6cmlt1anjtbm": {
     "image": null,
-    "fetchedAt": 1798368236275
+    "fetchedAt": 1798629395904
   },
   "https://shop.showtic.se/f2ckgbhltc8f69d": {
     "image": null,
-    "fetchedAt": 1798368237014
+    "fetchedAt": 1798629396431
   },
   "https://biblioteket.stockholm.se/evenemang/stickcirkel-for-alla-aldrar-4": {
     "image": "https://biblioteket.stockholm.se/cdn/strapi/large_stickcafe2027_webb_fff13f0c5e.png",
@@ -68433,7 +68433,7 @@
   },
   "https://secure.tickster.com/z7arjbf24a1wr2z": {
     "image": null,
-    "fetchedAt": 1798368237307
+    "fetchedAt": 1798629396462
   },
   "https://biblioteket.stockholm.se/evenemang/oppen-atelje-for-8-88-aringar-4": {
     "image": "https://biblioteket.stockholm.se/cdn/strapi/large_6_9edbbf3bc6.png",
@@ -68485,7 +68485,7 @@
   },
   "https://ra.co/events/2615662": {
     "image": null,
-    "fetchedAt": 1798368239933
+    "fetchedAt": 1798629400349
   },
   "https://www.eventbrite.co.uk/e/80s-90s-over-30s-daytime-clubbing-stockholm-tickets-2006245395986": {
     "image": "https://www.eventbrite.co.uk/_next/image?url=https%3A%2F%2Fimg.evbuc.com%2Fhttps%253A%252F%252Fcdn.evbuc.com%252Fimages%252F1199472785%252F2991232144497%252F1%252Foriginal.20261209-104630%3Fw%3D940%26auto%3Dformat%252Ccompress%26q%3D75%26sharp%3D10%26s%3De17020a972a2d411b0cab69b74c0f126&w=940&q=75",
@@ -68657,11 +68657,11 @@
   },
   "https://secure.tickster.com/75p2bny08fbd367": {
     "image": null,
-    "fetchedAt": 1798368236328
+    "fetchedAt": 1798629403256
   },
   "https://secure.tickster.com/jmj90avn75vw4g9": {
     "image": null,
-    "fetchedAt": 1798368242514
+    "fetchedAt": 1798629403551
   },
   "https://biblioteket.stockholm.se/evenemang/stickcirkel-for-alla-aldrar-1": {
     "image": "https://biblioteket.stockholm.se/cdn/strapi/large_stickcafe2027_webb_fff13f0c5e.png",
@@ -68669,7 +68669,7 @@
   },
   "https://shop.showtic.se/538mwd5wlyer9yn": {
     "image": null,
-    "fetchedAt": 1798368242937
+    "fetchedAt": 1798629403516
   },
   "https://www.tickster.com/se/sv/events/w3kv4ram9tceznn/2027-01-05/utstallningsvisning-korsettkriget": {
     "image": "https://static.tickster.com/cdn-cgi/image/format=auto,width=960,height=540,fit=scale-down/e8/c2b7e4b797399422925820d531892f49b74248",
@@ -68677,7 +68677,7 @@
   },
   "https://secure.tickster.com/wvhf5nv5w1w1f2w": {
     "image": null,
-    "fetchedAt": 1798368242744
+    "fetchedAt": 1798629403738
   },
   "https://biblioteket.stockholm.se/evenemang/oppen-atelje-for-8-88-aringar-9": {
     "image": "https://biblioteket.stockholm.se/cdn/strapi/large_6_9edbbf3bc6.png",
@@ -68689,7 +68689,7 @@
   },
   "https://secure.tickster.com/cp3yjhwvezjc1bw": {
     "image": null,
-    "fetchedAt": 1798368243909
+    "fetchedAt": 1798629404739
   },
   "https://biblioteket.stockholm.se/evenemang/stickcirkel-for-alla-aldrar-3": {
     "image": "https://biblioteket.stockholm.se/cdn/strapi/large_stickcafe2027_webb_fff13f0c5e.png",
@@ -68701,11 +68701,11 @@
   },
   "https://secure.tickster.com/w3kv4ram9tceznn": {
     "image": null,
-    "fetchedAt": 1798368244086
+    "fetchedAt": 1798629404530
   },
   "https://shop.showtic.se/28deuutkbab29tv": {
     "image": null,
-    "fetchedAt": 1798368244095
+    "fetchedAt": 1798629404998
   },
   "https://allevents.in/stockholm/hits-stockholm-90s-2000s-and-2010s-│-slakthuset/200031361601644": {
     "image": "https://cdn-az.allevents.in/events3/banners/f23a8ab55a71a197d48047d0babfd5120c3a462e668909595cd9a25d4fdf1713-rimg-w960-h540-dcf8a8f8-gmir?v=1798031024",
@@ -69761,7 +69761,7 @@
   },
   "https://ra.co/events/2617633": {
     "image": null,
-    "fetchedAt": 1798368233158
+    "fetchedAt": 1798629392035
   },
   "https://allevents.in/stockholm/svenska-standupgalan/200031145409746": {
     "image": "https://cdn-az.allevents.in/events3/banners/4bcfb081efaa6f6717d8a4baacdeb96432573e1200d657aa678b8cf9dee59420-rimg-w960-h679-dc087898-gmir?v=1795740406",
@@ -69789,7 +69789,7 @@
   },
   "https://kulturbiljetter.se/varukorg/9402/43307/h%C3%B6kis-visrum-presenterar-daniel-%C3%B6stersj%C3%B6/": {
     "image": null,
-    "fetchedAt": 1798368234929
+    "fetchedAt": 1798629393568
   },
   "https://www.tickster.com/se/sv/events/nn9j35cpzk6zk9c/2027-01-22/girl-dinner-the-notebook": {
     "image": "https://static.tickster.com/cdn-cgi/image/format=auto,width=960,height=540,fit=scale-down/54/7e26ab4219d10dd4608e94d636e5e82aa3f2d9",
@@ -69805,7 +69805,7 @@
   },
   "https://secure.tickster.com/cgzbgh793fb9gpc": {
     "image": null,
-    "fetchedAt": 1798368235950
+    "fetchedAt": 1798629395099
   },
   "https://www.tickster.com/se/sv/events/vlnzf6xgw59d4v5/2027-01-29/ink": {
     "image": "https://static.tickster.com/cdn-cgi/image/format=auto,width=960,height=540,fit=scale-down/04/a60efe679f2877aed5958d1562822ff74fb7cb",
@@ -69817,7 +69817,7 @@
   },
   "https://secure.tickster.com/vlnzf6xgw59d4v5": {
     "image": null,
-    "fetchedAt": 1798368236973
+    "fetchedAt": 1798629396314
   },
   "https://www.tickster.com/se/sv/events/69gbfx8155k0cd5/2027-02-06/tardeo-reggaeton-old-school": {
     "image": "https://static.tickster.com/cdn-cgi/image/format=auto,width=960,height=540,fit=scale-down/51/9061cc4908cf358701537a801ad23f91addaa1",
@@ -69825,7 +69825,7 @@
   },
   "https://secure.tickster.com/wh23hcf2l6ypxrk": {
     "image": null,
-    "fetchedAt": 1798368237317
+    "fetchedAt": 1798629397395
   },
   "https://www.tickster.com/se/sv/events/n6a637npkb629c9/2027-02-11/full-english-standup-comedy-thursdays": {
     "image": "https://static.tickster.com/cdn-cgi/image/format=auto,width=960,height=540,fit=scale-down/d3/32cd1ce0b3d64863cf52c698434f939c2e54f9",
@@ -69833,7 +69833,7 @@
   },
   "https://secure.tickster.com/69gbfx8155k0cd5": {
     "image": null,
-    "fetchedAt": 1798368237995
+    "fetchedAt": 1798629397696
   },
   "https://www.tickster.com/se/sv/events/hljugc5x5agr55g/2027-02-13/full-english-standup-love-night-with-drzero": {
     "image": "https://static.tickster.com/cdn-cgi/image/format=auto,width=960,height=540,fit=scale-down/44/0a40ec4553cc0c098a0ec85d2b085808795026",
@@ -69841,11 +69841,11 @@
   },
   "https://secure.tickster.com/n6a637npkb629c9": {
     "image": null,
-    "fetchedAt": 1798368238290
+    "fetchedAt": 1798629398590
   },
   "https://secure.tickster.com/hljugc5x5agr55g": {
     "image": null,
-    "fetchedAt": 1798368238734
+    "fetchedAt": 1798629399217
   },
   "https://www.tickster.com/se/sv/events/a1m9fppkygvke94/2027-02-18/full-english-standup-comedy-thursdays": {
     "image": "https://static.tickster.com/cdn-cgi/image/format=auto,width=960,height=540,fit=scale-down/d3/32cd1ce0b3d64863cf52c698434f939c2e54f9",
@@ -69869,7 +69869,7 @@
   },
   "https://secure.tickster.com/a1m9fppkygvke94": {
     "image": null,
-    "fetchedAt": 1798368239430
+    "fetchedAt": 1798629399930
   },
   "https://www.tickster.com/se/sv/events/zzznv3y7gk6hepv/2027-03-04/full-english-standup-comedy-thursdays": {
     "image": "https://static.tickster.com/cdn-cgi/image/format=auto,width=960,height=540,fit=scale-down/d3/32cd1ce0b3d64863cf52c698434f939c2e54f9",
@@ -69877,23 +69877,23 @@
   },
   "https://secure.tickster.com/mxfj0acelndydby": {
     "image": null,
-    "fetchedAt": 1798368239895
+    "fetchedAt": 1798629400115
   },
   "https://secure.tickster.com/w93g5391nh286ea": {
     "image": null,
-    "fetchedAt": 1798368240065
+    "fetchedAt": 1798629400742
   },
   "https://secure.tickster.com/p5187lla01hyh27": {
     "image": null,
-    "fetchedAt": 1798368240140
+    "fetchedAt": 1798629400664
   },
   "https://secure.tickster.com/mncdl84az3n0plb": {
     "image": null,
-    "fetchedAt": 1798368240556
+    "fetchedAt": 1798629400802
   },
   "https://secure.tickster.com/zzznv3y7gk6hepv": {
     "image": null,
-    "fetchedAt": 1798368240803
+    "fetchedAt": 1798629401109
   },
   "https://biblioteket.stockholm.se/evenemang/stickcafe-knitting-cafe-49": {
     "image": "https://biblioteket.stockholm.se/cdn/strapi/large_Tamara_Duda_6190cfba8e.png",
@@ -69933,11 +69933,11 @@
   },
   "https://secure.tickster.com/8jvy0akpeby489l": {
     "image": null,
-    "fetchedAt": 1798368243736
+    "fetchedAt": 1798629404315
   },
   "https://kulturbiljetter.se/varukorg/9401/43306/h%C3%B6kis-visrum-presenterar-rumi-julia-eva-hillered-med-k%C3%B6r/": {
     "image": null,
-    "fetchedAt": 1798368243806
+    "fetchedAt": 1798629404268
   },
   "https://allevents.in/stockholm/fotokurs-för-föräldralediga/200031387681030": {
     "image": "https://cdn-az.allevents.in/events1/banners/2d6ed56205f4e9947b61f467e6628a669262dba7b0eeb65b188d4a11876523d9-rimg-w960-h503-dcf8f8f8-gmir?v=1798421730",
@@ -70302,5 +70302,401 @@
   "https://secure.tickster.com/zz1dw1m0egalpjt": {
     "image": null,
     "fetchedAt": 1798544323744
+  },
+  "https://www.tickster.com/se/sv/events/zer27k0tv0rhnau/2027-01-23/dune-part-three-70mm": {
+    "image": "https://static.tickster.com/cdn-cgi/image/format=auto,width=960,height=540,fit=scale-down/20/11340ef352392cc66cd3b7d7a56ada7c98be66",
+    "fetchedAt": 1798629388235
+  },
+  "https://www.tickster.com/se/sv/events/g75g8075ae4nafy/2027-01-23/secret-cinema-23-1": {
+    "image": "https://static.tickster.com/cdn-cgi/image/format=auto,width=960,height=540,fit=scale-down/17/a3735f8e981f56aec9f0b92ea497a7aec19e4a",
+    "fetchedAt": 1798629388259
+  },
+  "https://secure.tickster.com/g75g8075ae4nafy": {
+    "image": null,
+    "fetchedAt": 1798629389514
+  },
+  "https://secure.tickster.com/zer27k0tv0rhnau": {
+    "image": null,
+    "fetchedAt": 1798629389613
+  },
+  "https://www.eventbrite.se/e/nightlife-tour-vip-entry-to-23-clubs-bar-games-tickets-1999327306795": {
+    "image": "https://www.eventbrite.se/_next/image?url=https%3A%2F%2Fimg.evbuc.com%2Fhttps%253A%252F%252Fcdn.evbuc.com%252Fimages%252F1192328597%252F2908619739531%252F1%252Foriginal.20260901-005501%3Fcrop%3Dfocalpoint%26fit%3Dcrop%26w%3D940%26auto%3Dformat%252Ccompress%26q%3D75%26sharp%3D10%26fp-x%3D0.5%26fp-y%3D0.5%26s%3D83124b5cf8fe08ec91c18f86d285e869&w=940&q=75",
+    "fetchedAt": 1798629390282
+  },
+  "https://www.eventbrite.com/e/stockholm-subway-art-photo-tour-tickets-1984933086294": {
+    "image": "https://www.eventbrite.se/_next/image?url=https%3A%2F%2Fimg.evbuc.com%2Fhttps%253A%252F%252Fcdn.evbuc.com%252Fimages%252F1179537736%252F2989927598151%252F1%252Foriginal.20260310-224747%3Fcrop%3Dfocalpoint%26fit%3Dcrop%26w%3D940%26auto%3Dformat%252Ccompress%26q%3D75%26sharp%3D10%26fp-x%3D0.5%26fp-y%3D0.5%26s%3Dc4064ea6d6b822ce3b229cd084aceed2&w=940&q=75",
+    "fetchedAt": 1798629390582
+  },
+  "https://www.meetup.com/hop-vine-events/events/317775865/": {
+    "image": "https://secure.meetupstatic.com/photos/event/5/f/f/1/600_530484561.jpeg",
+    "fetchedAt": 1798629390604
+  },
+  "https://www.meetup.com/stockholm-riichi/events/317777107/": {
+    "image": "https://secure.meetupstatic.com/photos/event/9/3/2/2/600_535597666.jpeg",
+    "fetchedAt": 1798629390607
+  },
+  "https://www.eventbrite.com/e/stockholm-shuffle-scavenger-hunt-tickets-1996387667254": {
+    "image": "https://www.eventbrite.com/_next/image?url=https%3A%2F%2Fimg.evbuc.com%2Fhttps%253A%252F%252Fcdn.evbuc.com%252Fimages%252F836484469%252F1652628412003%252F1%252Foriginal.20240828-204253%3Fcrop%3Dfocalpoint%26fit%3Dcrop%26w%3D940%26auto%3Dformat%252Ccompress%26q%3D75%26sharp%3D10%26fp-x%3D0.51646090535%26fp-y%3D0.729916779891%26s%3De52df5588e05cc1358995b75b5db3e92&w=940&q=75",
+    "fetchedAt": 1798629390656
+  },
+  "https://www.meetup.com/intercambio/events/317147652/": {
+    "image": "https://secure.meetupstatic.com/photos/event/2/2/f/d/600_529628957.jpeg",
+    "fetchedAt": 1798629390706
+  },
+  "https://www.meetup.com/stockholm-mingle-and-dance/events/317888449/": {
+    "image": "https://secure.meetupstatic.com/photos/event/b/9/b/3/600_537647539.jpeg",
+    "fetchedAt": 1798629390815
+  },
+  "https://www.meetup.com/dinner-with-the-future/events/317933017/": {
+    "image": "https://secure.meetupstatic.com/photos/event/9/3/9/d/600_537697789.jpeg",
+    "fetchedAt": 1798629390949
+  },
+  "https://www.meetup.com/stockholm-fika-group/events/318009228/": {
+    "image": "https://www.meetup.com/images/fallbacks/redesign/group-cover-4-wide.jpeg",
+    "fetchedAt": 1798629391012
+  },
+  "https://www.meetup.com/folkfotboll/events/318003186/": {
+    "image": "https://secure.meetupstatic.com/photos/event/1/f/f/4/600_533468180.jpeg",
+    "fetchedAt": 1798629391055
+  },
+  "https://www.eventbrite.co.uk/e/aethenica-the-transcended-gift-tickets-2007964284227": {
+    "image": "https://www.eventbrite.co.uk/_next/image?url=https%3A%2F%2Fimg.evbuc.com%2Fhttps%253A%252F%252Fcdn.evbuc.com%252Fimages%252F1199779634%252F186950122983%252F1%252Foriginal.20261214-192508%3Fcrop%3Dfocalpoint%26fit%3Dcrop%26w%3D940%26auto%3Dformat%252Ccompress%26q%3D75%26sharp%3D10%26fp-x%3D0.5%26fp-y%3D0.5%26s%3D690649a88bedbb6ac63f0be9b7d7c42d&w=940&q=75",
+    "fetchedAt": 1798629391193
+  },
+  "https://www.meetup.com/folkfotboll/events/318004209/": {
+    "image": "https://secure.meetupstatic.com/photos/event/a/0/c/3/600_537641155.jpeg",
+    "fetchedAt": 1798629391249
+  },
+  "https://www.meetup.com/frescati-badminton-meetup-group/events/317993048/": {
+    "image": "https://secure.meetupstatic.com/photos/event/6/d/9/7/600_519628055.jpeg",
+    "fetchedAt": 1798629391279
+  },
+  "https://www.eventbrite.se/e/aterhamtning-recharge-tickets-2005869158650": {
+    "image": "https://www.eventbrite.se/_next/image?url=https%3A%2F%2Fimg.evbuc.com%2Fhttps%253A%252F%252Fcdn.evbuc.com%252Fimages%252F1199128929%252F3011029276102%252F1%252Foriginal.20261203-123012%3Fcrop%3Dfocalpoint%26fit%3Dcrop%26w%3D940%26auto%3Dformat%252Ccompress%26q%3D75%26sharp%3D10%26fp-x%3D0.5%26fp-y%3D0.5%26s%3Dface8db7f04f98d7bccd9b4d7c81f0a7&w=940&q=75",
+    "fetchedAt": 1798629391383
+  },
+  "https://www.eventbrite.se/e/autentiskt-varumarke-biljetter-2005590233377": {
+    "image": "https://www.eventbrite.se/_next/image?url=https%3A%2F%2Fimg.evbuc.com%2Fhttps%253A%252F%252Fcdn.evbuc.com%252Fimages%252F1199285677%252F2990888793749%252F1%252Foriginal.20261206-161007%3Fcrop%3Dfocalpoint%26fit%3Dcrop%26w%3D940%26auto%3Dformat%252Ccompress%26q%3D75%26sharp%3D10%26fp-x%3D0.499%26fp-y%3D0.348%26s%3Da7001c0d3a194f220bf4594f8b74baee&w=940&q=75",
+    "fetchedAt": 1798629391407
+  },
+  "https://biblioteket.stockholm.se/evenemang/utforsaljning-av-tidskrifter-6": {
+    "image": "https://biblioteket.stockholm.se/cdn/strapi//large_Bild_till_hemsidan_Utstaellningar_8_0480451fd1.png",
+    "fetchedAt": 1798629391576
+  },
+  "https://allevents.in/stockholm/without-a-song-fasching-stockholm/200030955976630": {
+    "image": "https://cdn-az.allevents.in/events6/banners/9df7146194c87455282b4494c486f031dfb8b126dfb1a56e9f79169cfee527e4-rimg-w1200-h628-dc181818-gmir?v=1793632409",
+    "fetchedAt": 1798629391810
+  },
+  "https://www.eventbrite.com/e/stockholm-the-original-pub-crawl-tickets-1970448852561": {
+    "image": "https://www.eventbrite.hk/_next/image?url=https%3A%2F%2Fimg.evbuc.com%2Fhttps%253A%252F%252Fcdn.evbuc.com%252Fimages%252F1170973422%252F1929763502413%252F1%252Foriginal.20251114-152212%3Fcrop%3Dfocalpoint%26fit%3Dcrop%26w%3D940%26auto%3Dformat%252Ccompress%26q%3D75%26sharp%3D10%26fp-x%3D0.5%26fp-y%3D0.5%26s%3D872e99ba1f364d1792b2e205a898183e&w=940&q=75",
+    "fetchedAt": 1798629391894
+  },
+  "https://www.eventbrite.co.uk/e/ai-for-entrepreneurs-and-leaders-session-4-with-mikael-ahlstrom-tickets-2004594335620": {
+    "image": "https://www.eventbrite.co.uk/_next/image?url=https%3A%2F%2Fimg.evbuc.com%2Fhttps%253A%252F%252Fcdn.evbuc.com%252Fimages%252F1197605170%252F1745264295583%252F1%252Foriginal.20261109-163929%3Fcrop%3Dfocalpoint%26fit%3Dcrop%26w%3D940%26auto%3Dformat%252Ccompress%26q%3D75%26sharp%3D10%26fp-x%3D0.5%26fp-y%3D0.5%26s%3De70c98cd969187b4c26b63daf34a24cd&w=940&q=75",
+    "fetchedAt": 1798629392033
+  },
+  "https://biblioteket.stockholm.se/evenemang/barnvagnsbio-6": {
+    "image": "https://biblioteket.stockholm.se/cdn/strapi//large_Namnloes_design_49_1b67dffbbe.png",
+    "fetchedAt": 1798629392055
+  },
+  "https://allevents.in/stockholm/candlelight-the-best-of-joe-hisaishi-stockholm/200030990234232": {
+    "image": "https://cdn-az.allevents.in/events1/banners/2f680e527cab821ace8ea4ffd9cdb3b1d9b21cc6fc2147cbc55af1d93c04dd78-rimg-w768-h768-dc08a8c8-gmir?v=1794008731",
+    "fetchedAt": 1798629392211
+  },
+  "https://biblioteket.stockholm.se/evenemang/bebis-pa-bibblan-37": {
+    "image": "https://biblioteket.stockholm.se/cdn/strapi/large_bvc_mus_8_0934d9aaf4.jpg",
+    "fetchedAt": 1798629392498
+  },
+  "https://www.eventbrite.se/e/berghs-morning-routine-ai-och-forandringsledning-tickets-2007567984885": {
+    "image": "https://www.eventbrite.se/_next/image?url=https%3A%2F%2Fimg.evbuc.com%2Fhttps%253A%252F%252Fcdn.evbuc.com%252Fimages%252F1200210383%252F173065268631%252F1%252Foriginal.20261221-150951%3Fcrop%3Dfocalpoint%26fit%3Dcrop%26w%3D940%26auto%3Dformat%252Ccompress%26q%3D75%26sharp%3D10%26fp-x%3D0.51%26fp-y%3D0.283%26s%3D4a15a07c3fa7c400ea2343cb460e50e7&w=940&q=75",
+    "fetchedAt": 1798629392663
+  },
+  "https://www.tickster.com/se/sv/events/r3lzek1xxa8zkw2/2027-01-20/fem-ar-av-krig-mustafa-can-och-en-krigskronika-f": {
+    "image": "https://static.tickster.com/cdn-cgi/image/format=auto,width=960,height=540,fit=scale-down/fe/36321aedc6434946abd9714ccfabfac92f2d84",
+    "fetchedAt": 1798629392732
+  },
+  "https://www.eventbrite.com/e/from-screens-to-stores-how-physical-ai-is-changing-retail-tickets-2006244211443": {
+    "image": "https://www.eventbrite.com/_next/image?url=https%3A%2F%2Fimg.evbuc.com%2Fhttps%253A%252F%252Fcdn.evbuc.com%252Fimages%252F1199468583%252F2884961049921%252F1%252Foriginal.20261209-091428%3Fcrop%3Dfocalpoint%26fit%3Dcrop%26w%3D940%26auto%3Dformat%252Ccompress%26q%3D75%26sharp%3D10%26fp-x%3D0.038%26fp-y%3D0.509%26s%3D37b50da66be9c5590e3d879e33fa259d&w=940&q=75",
+    "fetchedAt": 1798629393083
+  },
+  "https://www.eventbrite.com/e/the-fifth-phoenix-live-at-funderstruck-2027-tickets-2008044755920": {
+    "image": "https://www.eventbrite.com/_next/image?url=https%3A%2F%2Fimg.evbuc.com%2Fhttps%253A%252F%252Fcdn.evbuc.com%252Fimages%252F1200472044%252F2997600442707%252F1%252Foriginal.20261228-144528%3Fcrop%3Dfocalpoint%26fit%3Dcrop%26w%3D940%26auto%3Dformat%252Ccompress%26q%3D75%26sharp%3D10%26fp-x%3D0.667%26fp-y%3D0.381%26s%3D056f900161c42ec5a60510592050e932&w=940&q=75",
+    "fetchedAt": 1798629393168
+  },
+  "https://www.tickster.com/se/sv/events/wcg1m62antamvfc/2027-01-21/dune-part-three-70mm": {
+    "image": "https://static.tickster.com/cdn-cgi/image/format=auto,width=960,height=540,fit=scale-down/20/11340ef352392cc66cd3b7d7a56ada7c98be66",
+    "fetchedAt": 1798629393547
+  },
+  "https://secure.tickster.com/r3lzek1xxa8zkw2": {
+    "image": null,
+    "fetchedAt": 1798629393647
+  },
+  "https://www.tickster.com/se/sv/events/dkl8dy9n2welubx/2027-01-22/the-debut": {
+    "image": "https://static.tickster.com/cdn-cgi/image/format=auto,width=960,height=540,fit=scale-down/53/092d6512f9cc681e11a1865c05ed859721a646",
+    "fetchedAt": 1798629393762
+  },
+  "https://www.tickster.com/se/sv/events/ed890aztyzrwh3g/2027-01-26/kristin-lavransdotter-ett-litterart-masterverk": {
+    "image": "https://static.tickster.com/cdn-cgi/image/format=auto,width=960,height=540,fit=scale-down/0f/a92bb478fb0434e39c63523bb4be7ecf8ccba4",
+    "fetchedAt": 1798629393935
+  },
+  "https://lu.ma/bsv3fika": {
+    "image": "https://images.lumacdn.com/cdn-cgi/image/format=auto,fit=cover,dpr=1,anim=false,background=white,quality=75,width=800,height=420/event-social/yn/56b2def2-f395-4b9c-be10-569e898f2740.png",
+    "fetchedAt": 1798629393940
+  },
+  "https://www.eventbrite.se/e/filmvisning-exil-tickets-2006054329501": {
+    "image": "https://www.eventbrite.se/_next/image?url=https%3A%2F%2Fimg.evbuc.com%2Fhttps%253A%252F%252Fcdn.evbuc.com%252Fimages%252F1199318096%252F464814315631%252F1%252Foriginal.20261207-080817%3Fcrop%3Dfocalpoint%26fit%3Dcrop%26w%3D940%26auto%3Dformat%252Ccompress%26q%3D75%26sharp%3D10%26fp-x%3D0.5%26fp-y%3D0.5%26s%3D2b2d8ba54c7de82e01e181572ca1e9ef&w=940&q=75",
+    "fetchedAt": 1798629394139
+  },
+  "https://www.tickster.com/se/sv/events/frj860m088a9aaj/2027-01-27/varens-forelasningar-pa-ekonomiska-museet": {
+    "image": "https://static.tickster.com/cdn-cgi/image/format=auto,width=960,height=540,fit=scale-down/1f/c97043fb0ede7f3b68608669363857cd4188fc",
+    "fetchedAt": 1798629394264
+  },
+  "https://www.tickster.com/se/sv/events/llm5n7afhjjhrtw/2027-01-27/vem-bestammer-vad-halsa-far-kosta": {
+    "image": "https://static.tickster.com/cdn-cgi/image/format=auto,width=960,height=540,fit=scale-down/bf/da24d0c2468fb37aa060ff79443e1744a0abef",
+    "fetchedAt": 1798629394322
+  },
+  "https://lu.ma/ouikdd0p": {
+    "image": "https://images.lumacdn.com/cdn-cgi/image/format=auto,fit=cover,dpr=1,anim=false,background=white,quality=75,width=800,height=420/event-social/ls/9a371c98-f39a-470f-9ced-eb5fa8275123.png",
+    "fetchedAt": 1798629394391
+  },
+  "https://secure.tickster.com/llm5n7afhjjhrtw": {
+    "image": null,
+    "fetchedAt": 1798629394704
+  },
+  "https://secure.tickster.com/dkl8dy9n2welubx": {
+    "image": null,
+    "fetchedAt": 1798629394712
+  },
+  "https://secure.tickster.com/frj860m088a9aaj": {
+    "image": null,
+    "fetchedAt": 1798629394715
+  },
+  "https://secure.tickster.com/wcg1m62antamvfc": {
+    "image": null,
+    "fetchedAt": 1798629394720
+  },
+  "https://lu.ma/5vzhc345": {
+    "image": "https://images.lumacdn.com/cdn-cgi/image/format=auto,fit=cover,dpr=1,anim=false,background=white,quality=75,width=800,height=420/event-social/nn/ee41b6f7-92d4-42c9-a604-955d3725f85b.png",
+    "fetchedAt": 1798629394913
+  },
+  "https://www.tickster.com/se/sv/events/bj7k9f5epay6dm1/2027-01-28/stockholms-storsta-nyarsfest-15-2027": {
+    "image": "https://static.tickster.com/cdn-cgi/image/format=auto,width=960,height=540,fit=scale-down/8f/48fc5d9984ad247978dd6962cac88ab770c24a",
+    "fetchedAt": 1798629395016
+  },
+  "https://www.tickster.com/se/sv/events/e09xlh1u5pepn9w/2027-01-29/29-1-afro-desire-debaser-klubben": {
+    "image": "https://static.tickster.com/cdn-cgi/image/format=auto,width=960,height=540,fit=scale-down/e4/d77ba418e39f27ec7b891b1936b796d4891092",
+    "fetchedAt": 1798629395217
+  },
+  "https://secure.tickster.com/ed890aztyzrwh3g": {
+    "image": null,
+    "fetchedAt": 1798629395219
+  },
+  "https://biblioteket.stockholm.se/evenemang/bebis-pa-bibblan-41": {
+    "image": "https://biblioteket.stockholm.se/cdn/strapi/large_bvc_mus_8_0934d9aaf4.jpg",
+    "fetchedAt": 1798629395577
+  },
+  "https://www.eventbrite.com/e/bigfix-connect-nordics-area-user-group-tickets-2004454425144": {
+    "image": "https://www.eventbrite.com/_next/image?url=https%3A%2F%2Fimg.evbuc.com%2Fhttps%253A%252F%252Fcdn.evbuc.com%252Fimages%252F1197382237%252F330495042613%252F1%252Foriginal.20261105-212023%3Fcrop%3Dfocalpoint%26fit%3Dcrop%26w%3D940%26auto%3Dformat%252Ccompress%26q%3D75%26sharp%3D10%26fp-x%3D0.061%26fp-y%3D0.138%26s%3D3bedf2e4f66a8b14169053f130219036&w=940&q=75",
+    "fetchedAt": 1798629395823
+  },
+  "https://www.tickster.com/se/sv/events/2tw508v9bydx3cu/2027-02-03/sodermalms-svenska-standup-komedi-onsdag": {
+    "image": "https://static.tickster.com/cdn-cgi/image/format=auto,width=960,height=540,fit=scale-down/ca/3c6d59e9041bba3c51110341cd68edfd2eace3",
+    "fetchedAt": 1798629395896
+  },
+  "https://biljett.debaser.se/e09xlh1u5pepn9w": {
+    "image": null,
+    "fetchedAt": 1798629396096
+  },
+  "https://www.tickster.com/se/sv/events/ehdn3gpggyh2tdv/2027-02-03/wallenbergarna-makten-och-pengarna": {
+    "image": "https://static.tickster.com/cdn-cgi/image/format=auto,width=960,height=540,fit=scale-down/01/0ac3d5b1c0c62ea543d0a4193155281bc2aa61",
+    "fetchedAt": 1798629396192
+  },
+  "https://www.eventbrite.se/e/oppet-hus-2027-tickets-2004946111792": {
+    "image": "https://www.eventbrite.se/_next/image?url=https%3A%2F%2Fimg.evbuc.com%2Fhttps%253A%252F%252Fcdn.evbuc.com%252Fimages%252F1198148855%252F173065268631%252F1%252Foriginal.20261117-104427%3Fcrop%3Dfocalpoint%26fit%3Dcrop%26w%3D940%26auto%3Dformat%252Ccompress%26q%3D75%26sharp%3D10%26fp-x%3D0.5%26fp-y%3D0.5%26s%3D8308e0d61e155743604bbf6b5568768e&w=940&q=75",
+    "fetchedAt": 1798629396249
+  },
+  "https://secure.tickster.com/ehdn3gpggyh2tdv": {
+    "image": null,
+    "fetchedAt": 1798629396291
+  },
+  "https://www.tickster.com/se/sv/events/9vplg1tbyneyyby/2027-02-04/capris-faglar": {
+    "image": "https://static.tickster.com/cdn-cgi/image/format=auto,width=960,height=540,fit=scale-down/3c/4a1a614b7b6daa95ce2e347dafb2e6420004f6",
+    "fetchedAt": 1798629396503
+  },
+  "https://www.tickster.com/se/sv/events/16ymk37krlrn182/2027-02-06/dodsbabs-och-tuk-tuk-rally": {
+    "image": "https://static.tickster.com/cdn-cgi/image/format=auto,width=960,height=540,fit=scale-down/ad/dd107564568015960b72f8bb176824b55bc5f1",
+    "fetchedAt": 1798629396765
+  },
+  "https://secure.tickster.com/2tw508v9bydx3cu": {
+    "image": null,
+    "fetchedAt": 1798629397007
+  },
+  "https://secure.tickster.com/9vplg1tbyneyyby": {
+    "image": null,
+    "fetchedAt": 1798629397328
+  },
+  "https://www.tickster.com/se/sv/events/lmy8t3v9u6tk9cd/2027-02-10/sodermalms-svenska-standup-komedi-onsdag": {
+    "image": "https://static.tickster.com/cdn-cgi/image/format=auto,width=960,height=540,fit=scale-down/ca/3c6d59e9041bba3c51110341cd68edfd2eace3",
+    "fetchedAt": 1798629397421
+  },
+  "https://secure.tickster.com/16ymk37krlrn182": {
+    "image": null,
+    "fetchedAt": 1798629397666
+  },
+  "https://www.tickster.com/se/sv/events/8b5e9fjj629fcn8/2027-02-11/vernissage-rasmus-linderos": {
+    "image": "https://static.tickster.com/cdn-cgi/image/format=auto,width=960,height=540,fit=scale-down/ae/3d933ec67741efcf737cf0786e7a450b868f6f",
+    "fetchedAt": 1798629397750
+  },
+  "https://secure.tickster.com/lmy8t3v9u6tk9cd": {
+    "image": null,
+    "fetchedAt": 1798629398282
+  },
+  "https://secure.tickster.com/8b5e9fjj629fcn8": {
+    "image": null,
+    "fetchedAt": 1798629398629
+  },
+  "https://www.eventbrite.se/e/whisky-lovers-evening-a-journey-through-aberlour-tickets-2005094045265": {
+    "image": "https://www.eventbrite.se/_next/image?url=https%3A%2F%2Fimg.evbuc.com%2Fhttps%253A%252F%252Fcdn.evbuc.com%252Fimages%252F1198335361%252F2982550019086%252F1%252Foriginal.20261119-173853%3Fcrop%3Dfocalpoint%26fit%3Dcrop%26w%3D940%26auto%3Dformat%252Ccompress%26q%3D75%26sharp%3D10%26fp-x%3D0.527%26fp-y%3D0.553%26s%3D5e6d9700a608c81088b171b1ad115c0e&w=940&q=75",
+    "fetchedAt": 1798629398969
+  },
+  "https://kulturbiljetter.se/evenemang/9392/m%C3%B6rkret-om-v%C3%A5r-tid-om-det-accelererande-vansinnet/": {
+    "image": "https://kulturbiljetter.se/storage/f6dd775991a4d518e7b3-thumb2.png",
+    "fetchedAt": 1798629398992
+  },
+  "https://kulturbiljetter.se/varukorg/9392/43271/m%C3%B6rkret-om-v%C3%A5r-tid-om-det-accelererande-vansinnet/": {
+    "image": null,
+    "fetchedAt": 1798629399335
+  },
+  "https://kulturbiljetter.se/varukorg/9392/43273/m%C3%B6rkret-om-v%C3%A5r-tid-om-det-accelererande-vansinnet/": {
+    "image": null,
+    "fetchedAt": 1798629399469
+  },
+  "https://kulturbiljetter.se/varukorg/9392/43270/m%C3%B6rkret-om-v%C3%A5r-tid-om-det-accelererande-vansinnet/": {
+    "image": null,
+    "fetchedAt": 1798629399594
+  },
+  "https://www.eventbrite.co.uk/e/80s-90s-over-30s-daytime-clubbing-stockholm-tickets-2006245401001": {
+    "image": "https://www.eventbrite.co.uk/_next/image?url=https%3A%2F%2Fimg.evbuc.com%2Fhttps%253A%252F%252Fcdn.evbuc.com%252Fimages%252F1199472797%252F2991232144497%252F1%252Foriginal.20261209-104650%3Fw%3D940%26auto%3Dformat%252Ccompress%26q%3D75%26sharp%3D10%26s%3Dc12b4bfed294b05d3f6e010d9b95bb42&w=940&q=75",
+    "fetchedAt": 1798629399652
+  },
+  "https://kulturbiljetter.se/varukorg/9392/43272/m%C3%B6rkret-om-v%C3%A5r-tid-om-det-accelererande-vansinnet/": {
+    "image": null,
+    "fetchedAt": 1798629399940
+  },
+  "https://kulturbiljetter.se/varukorg/9392/43274/m%C3%B6rkret-om-v%C3%A5r-tid-om-det-accelererande-vansinnet/": {
+    "image": null,
+    "fetchedAt": 1798629399941
+  },
+  "https://biblioteket.stockholm.se/evenemang/bebis-pa-bibblan-32": {
+    "image": "https://biblioteket.stockholm.se/cdn/strapi/large_bvc_mus_8_0934d9aaf4.jpg",
+    "fetchedAt": 1798629400615
+  },
+  "https://www.eventbrite.se/e/forbered-er-infor-eus-tvangsarbetsforordning-en-praktisk-workshop-registrering-2005505290310": {
+    "image": "https://www.eventbrite.se/_next/image?url=https%3A%2F%2Fimg.evbuc.com%2Fhttps%253A%252F%252Fcdn.evbuc.com%252Fimages%252F1198742721%252F443112512002%252F1%252Foriginal.20261126-140029%3Fcrop%3Dfocalpoint%26fit%3Dcrop%26w%3D940%26auto%3Dformat%252Ccompress%26q%3D75%26sharp%3D10%26fp-x%3D0.5%26fp-y%3D0.5%26s%3D8b6be057a0ab2101a2a348068dc20a0c&w=940&q=75",
+    "fetchedAt": 1798629402084
+  },
+  "https://www.tickster.com/se/sv/events/jmj90avn75vw4g9/2027-01-07/ljuva-framtid-forhandsvisning": {
+    "image": "https://static.tickster.com/cdn-cgi/image/format=auto,width=960,height=540,fit=scale-down/4a/945d4fb81800f6c6dd3a37d2dbd538f65bded1",
+    "fetchedAt": 1798629402439
+  },
+  "https://www.eventbrite.com/e/lunchseminarium-sa-tjanar-du-pengar-pa-hallbarhet-i-affarer-tickets-2007555219704": {
+    "image": "https://www.eventbrite.com/_next/image?url=https%3A%2F%2Fimg.evbuc.com%2Fhttps%253A%252F%252Fcdn.evbuc.com%252Fimages%252F1200198174%252F2606212765651%252F1%252Foriginal.20261221-094750%3Fcrop%3Dfocalpoint%26fit%3Dcrop%26w%3D940%26auto%3Dformat%252Ccompress%26q%3D75%26sharp%3D10%26fp-x%3D0.443%26fp-y%3D0.373%26s%3Dae114291662bbc4ca8e2bd022c5037ae&w=940&q=75",
+    "fetchedAt": 1798629402570
+  },
+  "https://biblioteket.stockholm.se/evenemang/bebis-pa-bibblan-42": {
+    "image": "https://biblioteket.stockholm.se/cdn/strapi/large_bvc_mus_8_0934d9aaf4.jpg",
+    "fetchedAt": 1798629402910
+  },
+  "https://kulturbiljetter.se/varukorg/9392/43269/m%C3%B6rkret-om-v%C3%A5r-tid-om-det-accelererande-vansinnet/": {
+    "image": null,
+    "fetchedAt": 1798629403110
+  },
+  "https://www.meetup.com/stockholm-photo/events/317877340/": {
+    "image": "https://secure.meetupstatic.com/photos/event/7/b/e/0/600_537631712.jpeg",
+    "fetchedAt": 1798629403549
+  },
+  "https://www.meetup.com/stockholm-social-life/events/318010439/": {
+    "image": "https://secure.meetupstatic.com/photos/event/a/7/0/3/600_530802755.jpeg",
+    "fetchedAt": 1798629403628
+  },
+  "https://www.meetup.com/nordic-society/events/317252510/": {
+    "image": "https://secure.meetupstatic.com/photos/event/9/3/5/b/600_535177723.jpeg",
+    "fetchedAt": 1798629403822
+  },
+  "https://biblioteket.stockholm.se/evenemang/poetry-jam-4": {
+    "image": "https://biblioteket.stockholm.se/cdn/strapi//large_poetryslam_webb_77d53e56b2.jpg",
+    "fetchedAt": 1798629404411
+  },
+  "https://biblioteket.stockholm.se/evenemang/tisdagshang-pa-punkt127-53": {
+    "image": "https://biblioteket.stockholm.se/cdn/strapi/large_Punkt127_tisdagar_40c7651293.png",
+    "fetchedAt": 1798629404692
+  },
+  "https://biblioteket.stockholm.se/evenemang/kreativ-timme-for-3-6-ar-26": {
+    "image": "https://biblioteket.stockholm.se/cdn/strapi//large_Kreativ_eftermiddag_3_6_ar_ede63ba1e5.png",
+    "fetchedAt": 1798629404891
+  },
+  "https://biblioteket.stockholm.se/evenemang/sprakcafe-pa-svenska-2008": {
+    "image": "https://biblioteket.stockholm.se/cdn/strapi//large_Sprakcafe1_7154d1a56b.png",
+    "fetchedAt": 1798629404923
+  },
+  "https://biblioteket.stockholm.se/evenemang/sprakcafe-pa-svenska-1976": {
+    "image": "https://biblioteket.stockholm.se/cdn/strapi/large_bild_sprakcafe_9aa99164a9.jpg",
+    "fetchedAt": 1798629404991
+  },
+  "https://biblioteket.stockholm.se/evenemang/sprakcafe-pa-franska-146": {
+    "image": "https://biblioteket.stockholm.se/cdn/strapi//large_kategori_sprakcafe_te_a20bd120a6.jpg",
+    "fetchedAt": 1798629405136
+  },
+  "https://biblioteket.stockholm.se/evenemang/radgivning-om-psykisk-halsa-28": {
+    "image": "https://biblioteket.stockholm.se/cdn/strapi/large_Kopia_av_Bild_evenemang_hemsidan_80_e72554bab1.png",
+    "fetchedAt": 1798629405192
+  },
+  "https://biblioteket.stockholm.se/evenemang/after-school-231": {
+    "image": "https://biblioteket.stockholm.se/cdn/strapi/large_after_school_webb_387edffd13.jpg",
+    "fetchedAt": 1798629405237
+  },
+  "https://biblioteket.stockholm.se/evenemang/raknestuga-med-mattecentrum-163": {
+    "image": "https://biblioteket.stockholm.se/cdn/strapi//large_Laexhjaelpen_c735e85d93.jpg",
+    "fetchedAt": 1798629405245
+  },
+  "https://biblioteket.stockholm.se/evenemang/kreativ-eftermiddag-41": {
+    "image": "https://biblioteket.stockholm.se/cdn/strapi/large_Kreativ_eftermiddag_3_6_ar_a0030a962f.png",
+    "fetchedAt": 1798629405422
+  },
+  "https://biblioteket.stockholm.se/evenemang/laxhjalp-1396": {
+    "image": "https://biblioteket.stockholm.se/cdn/strapi//large_laxhjalp_bag_53f2b39093.png",
+    "fetchedAt": 1798629405424
+  },
+  "https://biblioteket.stockholm.se/evenemang/bokcirkel-med-pro-26": {
+    "image": "https://biblioteket.stockholm.se/cdn/strapi/default/bokcirkel.png",
+    "fetchedAt": 1798629405453
+  },
+  "https://biblioteket.stockholm.se/evenemang/laxhjalp-1378": {
+    "image": "https://biblioteket.stockholm.se/cdn/strapi/large_laexhjaelp_webb_1_c3490481f2.png",
+    "fetchedAt": 1798629405486
+  },
+  "https://biblioteket.stockholm.se/evenemang/svenskt-sprakcafe-som-studiecirkel-479": {
+    "image": "https://biblioteket.stockholm.se/cdn/strapi/large_Spraka_3_6a2aeda08d.jpg",
+    "fetchedAt": 1798629405516
+  },
+  "https://biblioteket.stockholm.se/evenemang/tisdagsklubben-for-barn-9-12-ar-11": {
+    "image": "https://biblioteket.stockholm.se/cdn/strapi//large_After_school_skrivarworkshop_3610448b1b.png",
+    "fetchedAt": 1798629405639
+  },
+  "https://biblioteket.stockholm.se/evenemang/basta-biblioteksklubben-77": {
+    "image": "https://biblioteket.stockholm.se/cdn/strapi/large_Kopia_av_Bild_evenemang_hemsidan_81_0fc4a36444.png",
+    "fetchedAt": 1798629405876
+  },
+  "https://biblioteket.stockholm.se/evenemang/tween-klubben-aktiviteter-for-dig-mellan-10-12-ar-65": {
+    "image": "https://biblioteket.stockholm.se/cdn/strapi//large_Webben_evenemang_Skaerholmens_bibliotek_barn_och_ungdom_2025_12_10_T150906_276_b4a314c3b4.png",
+    "fetchedAt": 1798629405923
+  },
+  "https://biblioteket.stockholm.se/evenemang/hantverkscafe-91": {
+    "image": "https://biblioteket.stockholm.se/cdn/strapi/large_Hanverkscafe_foto_LIESELOTTE_VAN_DER_MEIJS_1200x630_kopiera_29116adbc4.jpg",
+    "fetchedAt": 1798629406042
+  },
+  "https://biblioteket.stockholm.se/evenemang/it-handledning-117": {
+    "image": "https://biblioteket.stockholm.se/cdn/strapi//large_kategori_ithandledning_15f3251d68.jpg",
+    "fetchedAt": 1798629406119
   }
 }

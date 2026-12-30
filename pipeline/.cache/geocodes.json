@@ -1897,7 +1897,7 @@
   },
   "Bottom floor of Kulturhuset, Sergels Torg, Stockholm, Sweden": {
     "value": null,
-    "fetchedAt": 1798023240270
+    "fetchedAt": 1798629375642
   },
   "Kafé Plattan, Stockholm, Sweden": {
     "value": {
@@ -2341,7 +2341,7 @@
       "latitude": 59.3347713,
       "longitude": 18.0909854
     },
-    "fetchedAt": 1795004095333
+    "fetchedAt": 1798629379751
   },
   "Tjurbergsgatan 29, Stockholm, Sweden": {
     "value": {
@@ -3281,7 +3281,7 @@
       "latitude": 59.3099757,
       "longitude": 18.0729442
     },
-    "fetchedAt": 1795784804251
+    "fetchedAt": 1798629377223
   },
   "Hornsgatan 32, Stockholm, Sweden": {
     "value": {
@@ -4342,7 +4342,7 @@
       "latitude": 59.3009055,
       "longitude": 18.0901882
     },
-    "fetchedAt": 1794830590569
+    "fetchedAt": 1798629381366
   },
   "Polhemsgatan 20A, Stockholm, Sweden": {
     "value": {
@@ -4435,14 +4435,14 @@
   },
   "Regereringsgatan 74, Stockholm, Sweden": {
     "value": null,
-    "fetchedAt": 1796652774132
+    "fetchedAt": 1798629382519
   },
   "Nalen Restaurang, Stockholm, Sweden": {
     "value": {
       "latitude": 59.3371633,
       "longitude": 18.0675518
     },
-    "fetchedAt": 1795176626343
+    "fetchedAt": 1798629384079
   },
   "s torg 5, Stockholm, Sweden": {
     "value": {
@@ -5001,11 +5001,11 @@
   },
   "Se mer information nedan, Stockholm, Sweden": {
     "value": null,
-    "fetchedAt": 1798368228240
+    "fetchedAt": 1798629386607
   },
   "Flera olika spelplatser, Stockholm, Sweden": {
     "value": null,
-    "fetchedAt": 1798368229766
+    "fetchedAt": 1798629387750
   },
   "Holländargatan 17, Stockholm, Sweden": {
     "value": {
@@ -5163,5 +5163,12 @@
       "longitude": 17.8879201
     },
     "fetchedAt": 1798544317621
+  },
+  "Fjallgatan 23, Stockholm, Sweden": {
+    "value": {
+      "latitude": 59.3174949,
+      "longitude": 18.0833263
+    },
+    "fetchedAt": 1798629378439
   }
 }
