@@ -4940,7 +4940,7 @@
   },
   "Stockholm, Sweden, Stockholm, Sweden": {
     "value": null,
-    "fetchedAt": 1797503501120
+    "fetchedAt": 1798716884777
   },
   "Skånegatan 81, Stockholm, Sweden": {
     "value": {
@@ -5170,5 +5170,19 @@
       "longitude": 18.0833263
     },
     "fetchedAt": 1798629378439
+  },
+  "Artillerigatan 10, Stockholm, Sweden": {
+    "value": {
+      "latitude": 59.3332467,
+      "longitude": 18.0805097
+    },
+    "fetchedAt": 1798716881598
+  },
+  "Kungsgatan 37, Stockholm, Sweden": {
+    "value": {
+      "latitude": 59.3356375,
+      "longitude": 18.0644688
+    },
+    "fetchedAt": 1798716883005
   }
 }
