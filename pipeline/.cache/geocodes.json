@@ -715,7 +715,7 @@
       "latitude": 59.326678,
       "longitude": 18.0254969
     },
-    "fetchedAt": 1795868425931
+    "fetchedAt": 1798886993067
   },
   "Järntorgsgatan 5, Stockholm, Sweden": {
     "value": {
@@ -1128,7 +1128,7 @@
   },
   "Fartyget Vieille Montagne, Stockholm, Sweden": {
     "value": null,
-    "fetchedAt": 1796474205958
+    "fetchedAt": 1798886999143
   },
   "Täby, Stockholm, Sweden": {
     "value": {
@@ -2334,7 +2334,7 @@
   },
   "Söder Mälarstrand kajplats 15, 118 20 Stockholm, Stockholm, Sweden": {
     "value": null,
-    "fetchedAt": 1796474204692
+    "fetchedAt": 1798886997497
   },
   "Narvavägen 17, Stockholm, Sweden": {
     "value": {
@@ -3979,7 +3979,7 @@
       "latitude": 59.3432252,
       "longitude": 18.0638275
     },
-    "fetchedAt": 1796267242256
+    "fetchedAt": 1798887000721
   },
   "s Torg 3, Stockholm, Sweden": {
     "value": {
@@ -4025,7 +4025,7 @@
       "latitude": 59.2669654,
       "longitude": 17.9101328
     },
-    "fetchedAt": 1796267271435
+    "fetchedAt": 1798886995852
   },
   "Strandvägen 19, Stockholm, Sweden": {
     "value": {
@@ -5184,5 +5184,12 @@
       "longitude": 18.0644688
     },
     "fetchedAt": 1798716883005
+  },
+  "Saluvägen 1, Stockholm, Sweden": {
+    "value": {
+      "latitude": 59.460959,
+      "longitude": 18.135221
+    },
+    "fetchedAt": 1798886994611
   }
 }
